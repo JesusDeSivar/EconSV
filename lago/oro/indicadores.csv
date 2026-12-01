@@ -887,11 +887,11 @@ ivae,Serie original,var_anual,2023-09-01,2023-09,0.5111
 ivae,Serie original,var_anual,2023-10-01,2023-10,0.8621
 ivae,Serie original,var_anual,2023-11-01,2023-11,4.84
 ivae,Serie original,var_anual,2023-12-01,2023-12,2.8505
-ivae,Serie original,var_anual,2024-01-01,2024-01,5.3819
+ivae,Serie original,var_anual,2024-01-01,2024-01,5.4688
 ivae,Serie original,var_anual,2024-02-01,2024-02,5.3744
 ivae,Serie original,var_anual,2024-03-01,2024-03,-2.2041
 ivae,Serie original,var_anual,2024-04-01,2024-04,5.331
-ivae,Serie original,var_anual,2024-05-01,2024-05,1.9685
+ivae,Serie original,var_anual,2024-05-01,2024-05,2.0472
 ivae,Serie original,var_anual,2024-06-01,2024-06,-2.6899
 ivae,Serie original,var_anual,2024-07-01,2024-07,2.5748
 ivae,Serie original,var_anual,2024-08-01,2024-08,1.1364
@@ -899,26 +899,27 @@ ivae,Serie original,var_anual,2024-09-01,2024-09,0.1695
 ivae,Serie original,var_anual,2024-10-01,2024-10,5.8974
 ivae,Serie original,var_anual,2024-11-01,2024-11,0.626
 ivae,Serie original,var_anual,2024-12-01,2024-12,2.7715
-ivae,Serie original,var_anual,2025-01-01,2025-01,1.5651
+ivae,Serie original,var_anual,2025-01-01,2025-01,1.4815
 ivae,Serie original,var_anual,2025-02-01,2025-02,0.6689
 ivae,Serie original,var_anual,2025-03-01,2025-03,6.01
 ivae,Serie original,var_anual,2025-04-01,2025-04,1.7143
-ivae,Serie original,var_anual,2025-05-01,2025-05,3.3205
+ivae,Serie original,var_anual,2025-05-01,2025-05,3.2407
 ivae,Serie original,var_anual,2025-06-01,2025-06,4.7967
 ivae,Serie original,var_anual,2025-07-01,2025-07,3.4818
-ivae,Serie original,var_anual,2025-08-01,2025-08,2.8892
-ivae,Serie original,var_anual,2025-09-01,2025-09,6.6836
-ivae,Serie original,var_anual,2025-10-01,2025-10,2.6634
+ivae,Serie original,var_anual,2025-08-01,2025-08,2.9695
+ivae,Serie original,var_anual,2025-09-01,2025-09,6.599
+ivae,Serie original,var_anual,2025-10-01,2025-10,2.5827
 ivae,Serie original,var_anual,2025-11-01,2025-11,4.2768
-ivae,Serie original,var_anual,2025-12-01,2025-12,5.1749
-ivae,Serie original,var_anual,2026-01-01,2026-01,4.1363
-ivae,Serie original,var_anual,2026-02-01,2026-02,3.8206
-ivae,Serie original,var_anual,2026-03-01,2026-03,4.6457
-ivae,Serie original,var_anual,2026-04-01,2026-04,5.2167
+ivae,Serie original,var_anual,2025-12-01,2025-12,5.2478
+ivae,Serie original,var_anual,2026-01-01,2026-01,4.2174
+ivae,Serie original,var_anual,2026-02-01,2026-02,4.0698
+ivae,Serie original,var_anual,2026-03-01,2026-03,4.8819
+ivae,Serie original,var_anual,2026-04-01,2026-04,5.3772
 ivae,Serie original,var_anual,2026-05-01,2026-05,4.7085
-ivae,Serie original,var_anual,2026-06-01,2026-06,5.5857
-ivae,Serie original,var_anual,2026-07-01,2026-07,5.5556
-ivae,Serie original,var_anual,2026-08-01,2026-08,4.2902
+ivae,Serie original,var_anual,2026-06-01,2026-06,5.5081
+ivae,Serie original,var_anual,2026-07-01,2026-07,5.4773
+ivae,Serie original,var_anual,2026-08-01,2026-08,4.3648
+ivae,Serie original,var_anual,2026-09-01,2026-09,4.6032
 ivae,Serie original,nivel,2005-01-01,2005-01,75.9
 ivae,Serie original,nivel,2005-02-01,2005-02,75.8
 ivae,Serie original,nivel,2005-03-01,2005-03,81.8
@@ -1147,11 +1148,11 @@ ivae,Serie original,nivel,2023-09-01,2023-09,118
 ivae,Serie original,nivel,2023-10-01,2023-10,117
 ivae,Serie original,nivel,2023-11-01,2023-11,127.8
 ivae,Serie original,nivel,2023-12-01,2023-12,133.5
-ivae,Serie original,nivel,2024-01-01,2024-01,121.4
+ivae,Serie original,nivel,2024-01-01,2024-01,121.5
 ivae,Serie original,nivel,2024-02-01,2024-02,119.6
 ivae,Serie original,nivel,2024-03-01,2024-03,119.8
 ivae,Serie original,nivel,2024-04-01,2024-04,122.5
-ivae,Serie original,nivel,2024-05-01,2024-05,129.5
+ivae,Serie original,nivel,2024-05-01,2024-05,129.6
 ivae,Serie original,nivel,2024-06-01,2024-06,123
 ivae,Serie original,nivel,2024-07-01,2024-07,123.5
 ivae,Serie original,nivel,2024-08-01,2024-08,124.6
@@ -1166,19 +1167,20 @@ ivae,Serie original,nivel,2025-04-01,2025-04,124.6
 ivae,Serie original,nivel,2025-05-01,2025-05,133.8
 ivae,Serie original,nivel,2025-06-01,2025-06,128.9
 ivae,Serie original,nivel,2025-07-01,2025-07,127.8
-ivae,Serie original,nivel,2025-08-01,2025-08,128.2
-ivae,Serie original,nivel,2025-09-01,2025-09,126.1
-ivae,Serie original,nivel,2025-10-01,2025-10,127.2
+ivae,Serie original,nivel,2025-08-01,2025-08,128.3
+ivae,Serie original,nivel,2025-09-01,2025-09,126
+ivae,Serie original,nivel,2025-10-01,2025-10,127.1
 ivae,Serie original,nivel,2025-11-01,2025-11,134.1
-ivae,Serie original,nivel,2025-12-01,2025-12,144.3
-ivae,Serie original,nivel,2026-01-01,2026-01,128.4
-ivae,Serie original,nivel,2026-02-01,2026-02,125
-ivae,Serie original,nivel,2026-03-01,2026-03,132.9
-ivae,Serie original,nivel,2026-04-01,2026-04,131.1
+ivae,Serie original,nivel,2025-12-01,2025-12,144.4
+ivae,Serie original,nivel,2026-01-01,2026-01,128.5
+ivae,Serie original,nivel,2026-02-01,2026-02,125.3
+ivae,Serie original,nivel,2026-03-01,2026-03,133.2
+ivae,Serie original,nivel,2026-04-01,2026-04,131.3
 ivae,Serie original,nivel,2026-05-01,2026-05,140.1
-ivae,Serie original,nivel,2026-06-01,2026-06,136.1
-ivae,Serie original,nivel,2026-07-01,2026-07,134.9
-ivae,Serie original,nivel,2026-08-01,2026-08,133.7
+ivae,Serie original,nivel,2026-06-01,2026-06,136
+ivae,Serie original,nivel,2026-07-01,2026-07,134.8
+ivae,Serie original,nivel,2026-08-01,2026-08,133.9
+ivae,Serie original,nivel,2026-09-01,2026-09,131.8
 ivae,Desestacionalizada,var_periodo,2005-02-01,2005-02,3.4913
 ivae,Desestacionalizada,var_periodo,2005-03-01,2005-03,0.3614
 ivae,Desestacionalizada,var_periodo,2005-04-01,2005-04,0.8403
@@ -1345,8 +1347,8 @@ ivae,Desestacionalizada,var_periodo,2018-08-01,2018-08,0
 ivae,Desestacionalizada,var_periodo,2018-09-01,2018-09,-1.3562
 ivae,Desestacionalizada,var_periodo,2018-10-01,2018-10,0.4583
 ivae,Desestacionalizada,var_periodo,2018-11-01,2018-11,0.5474
-ivae,Desestacionalizada,var_periodo,2018-12-01,2018-12,0.9982
-ivae,Desestacionalizada,var_periodo,2019-01-01,2019-01,0.2695
+ivae,Desestacionalizada,var_periodo,2018-12-01,2018-12,1.0889
+ivae,Desestacionalizada,var_periodo,2019-01-01,2019-01,0.1795
 ivae,Desestacionalizada,var_periodo,2019-02-01,2019-02,0.0896
 ivae,Desestacionalizada,var_periodo,2019-03-01,2019-03,0
 ivae,Desestacionalizada,var_periodo,2019-04-01,2019-04,0.7162
@@ -1391,8 +1393,8 @@ ivae,Desestacionalizada,var_periodo,2022-06-01,2022-06,0.0845
 ivae,Desestacionalizada,var_periodo,2022-07-01,2022-07,-0.1688
 ivae,Desestacionalizada,var_periodo,2022-08-01,2022-08,1.0989
 ivae,Desestacionalizada,var_periodo,2022-09-01,2022-09,-0.5017
-ivae,Desestacionalizada,var_periodo,2022-10-01,2022-10,1.3445
-ivae,Desestacionalizada,var_periodo,2022-11-01,2022-11,-0.9121
+ivae,Desestacionalizada,var_periodo,2022-10-01,2022-10,1.2605
+ivae,Desestacionalizada,var_periodo,2022-11-01,2022-11,-0.8299
 ivae,Desestacionalizada,var_periodo,2022-12-01,2022-12,-0.5858
 ivae,Desestacionalizada,var_periodo,2023-01-01,2023-01,1.0101
 ivae,Desestacionalizada,var_periodo,2023-02-01,2023-02,-0.5833
@@ -1400,10 +1402,10 @@ ivae,Desestacionalizada,var_periodo,2023-03-01,2023-03,1.425
 ivae,Desestacionalizada,var_periodo,2023-04-01,2023-04,-0.4132
 ivae,Desestacionalizada,var_periodo,2023-05-01,2023-05,1.4938
 ivae,Desestacionalizada,var_periodo,2023-06-01,2023-06,1.39
-ivae,Desestacionalizada,var_periodo,2023-07-01,2023-07,-0.9677
-ivae,Desestacionalizada,var_periodo,2023-08-01,2023-08,-0.9772
-ivae,Desestacionalizada,var_periodo,2023-09-01,2023-09,-0.4112
-ivae,Desestacionalizada,var_periodo,2023-10-01,2023-10,-0.2477
+ivae,Desestacionalizada,var_periodo,2023-07-01,2023-07,-1.0484
+ivae,Desestacionalizada,var_periodo,2023-08-01,2023-08,-0.815
+ivae,Desestacionalizada,var_periodo,2023-09-01,2023-09,-0.5752
+ivae,Desestacionalizada,var_periodo,2023-10-01,2023-10,-0.1653
 ivae,Desestacionalizada,var_periodo,2023-11-01,2023-11,2.9801
 ivae,Desestacionalizada,var_periodo,2023-12-01,2023-12,-1.2058
 ivae,Desestacionalizada,var_periodo,2024-01-01,2024-01,2.1969
@@ -1414,30 +1416,31 @@ ivae,Desestacionalizada,var_periodo,2024-05-01,2024-05,1.6287
 ivae,Desestacionalizada,var_periodo,2024-06-01,2024-06,-1.8429
 ivae,Desestacionalizada,var_periodo,2024-07-01,2024-07,2.1224
 ivae,Desestacionalizada,var_periodo,2024-08-01,2024-08,-0.5596
-ivae,Desestacionalizada,var_periodo,2024-09-01,2024-09,-2.0096
-ivae,Desestacionalizada,var_periodo,2024-10-01,2024-10,4.4299
-ivae,Desestacionalizada,var_periodo,2024-11-01,2024-11,-1.8853
-ivae,Desestacionalizada,var_periodo,2024-12-01,2024-12,1.5212
-ivae,Desestacionalizada,var_periodo,2025-01-01,2025-01,0
+ivae,Desestacionalizada,var_periodo,2024-09-01,2024-09,-2.09
+ivae,Desestacionalizada,var_periodo,2024-10-01,2024-10,4.4335
+ivae,Desestacionalizada,var_periodo,2024-11-01,2024-11,-1.8082
+ivae,Desestacionalizada,var_periodo,2024-12-01,2024-12,1.6013
+ivae,Desestacionalizada,var_periodo,2025-01-01,2025-01,-0.0788
 ivae,Desestacionalizada,var_periodo,2025-02-01,2025-02,-0.1577
-ivae,Desestacionalizada,var_periodo,2025-03-01,2025-03,0.5529
-ivae,Desestacionalizada,var_periodo,2025-04-01,2025-04,0.1571
+ivae,Desestacionalizada,var_periodo,2025-03-01,2025-03,0.4739
+ivae,Desestacionalizada,var_periodo,2025-04-01,2025-04,0.2358
 ivae,Desestacionalizada,var_periodo,2025-05-01,2025-05,0.2353
 ivae,Desestacionalizada,var_periodo,2025-06-01,2025-06,0.1565
 ivae,Desestacionalizada,var_periodo,2025-07-01,2025-07,0.625
-ivae,Desestacionalizada,var_periodo,2025-08-01,2025-08,0.0776
-ivae,Desestacionalizada,var_periodo,2025-09-01,2025-09,1.0861
-ivae,Desestacionalizada,var_periodo,2025-10-01,2025-10,-0.2302
-ivae,Desestacionalizada,var_periodo,2025-11-01,2025-11,1.2308
-ivae,Desestacionalizada,var_periodo,2025-12-01,2025-12,0.3799
-ivae,Desestacionalizada,var_periodo,2026-01-01,2026-01,0.5299
+ivae,Desestacionalizada,var_periodo,2025-08-01,2025-08,0.1553
+ivae,Desestacionalizada,var_periodo,2025-09-01,2025-09,0.9302
+ivae,Desestacionalizada,var_periodo,2025-10-01,2025-10,-0.2304
+ivae,Desestacionalizada,var_periodo,2025-11-01,2025-11,1.3087
+ivae,Desestacionalizada,var_periodo,2025-12-01,2025-12,0.4559
+ivae,Desestacionalizada,var_periodo,2026-01-01,2026-01,0.4539
 ivae,Desestacionalizada,var_periodo,2026-02-01,2026-02,-0.9789
-ivae,Desestacionalizada,var_periodo,2026-03-01,2026-03,0.9886
-ivae,Desestacionalizada,var_periodo,2026-04-01,2026-04,0.5271
-ivae,Desestacionalizada,var_periodo,2026-05-01,2026-05,0.7491
-ivae,Desestacionalizada,var_periodo,2026-06-01,2026-06,0.1487
-ivae,Desestacionalizada,var_periodo,2026-07-01,2026-07,-0.0742
-ivae,Desestacionalizada,var_periodo,2026-08-01,2026-08,0.1486
+ivae,Desestacionalizada,var_periodo,2026-03-01,2026-03,1.0646
+ivae,Desestacionalizada,var_periodo,2026-04-01,2026-04,0.5267
+ivae,Desestacionalizada,var_periodo,2026-05-01,2026-05,0.5988
+ivae,Desestacionalizada,var_periodo,2026-06-01,2026-06,0.2232
+ivae,Desestacionalizada,var_periodo,2026-07-01,2026-07,0
+ivae,Desestacionalizada,var_periodo,2026-08-01,2026-08,0.297
+ivae,Desestacionalizada,var_periodo,2026-09-01,2026-09,0.3701
 ivae,Desestacionalizada,nivel,2005-01-01,2005-01,80.2
 ivae,Desestacionalizada,nivel,2005-02-01,2005-02,83
 ivae,Desestacionalizada,nivel,2005-03-01,2005-03,83.3
@@ -1605,7 +1608,7 @@ ivae,Desestacionalizada,nivel,2018-08-01,2018-08,110.6
 ivae,Desestacionalizada,nivel,2018-09-01,2018-09,109.1
 ivae,Desestacionalizada,nivel,2018-10-01,2018-10,109.6
 ivae,Desestacionalizada,nivel,2018-11-01,2018-11,110.2
-ivae,Desestacionalizada,nivel,2018-12-01,2018-12,111.3
+ivae,Desestacionalizada,nivel,2018-12-01,2018-12,111.4
 ivae,Desestacionalizada,nivel,2019-01-01,2019-01,111.6
 ivae,Desestacionalizada,nivel,2019-02-01,2019-02,111.7
 ivae,Desestacionalizada,nivel,2019-03-01,2019-03,111.7
@@ -1651,7 +1654,7 @@ ivae,Desestacionalizada,nivel,2022-06-01,2022-06,118.5
 ivae,Desestacionalizada,nivel,2022-07-01,2022-07,118.3
 ivae,Desestacionalizada,nivel,2022-08-01,2022-08,119.6
 ivae,Desestacionalizada,nivel,2022-09-01,2022-09,119
-ivae,Desestacionalizada,nivel,2022-10-01,2022-10,120.6
+ivae,Desestacionalizada,nivel,2022-10-01,2022-10,120.5
 ivae,Desestacionalizada,nivel,2022-11-01,2022-11,119.5
 ivae,Desestacionalizada,nivel,2022-12-01,2022-12,118.8
 ivae,Desestacionalizada,nivel,2023-01-01,2023-01,120
@@ -1660,9 +1663,9 @@ ivae,Desestacionalizada,nivel,2023-03-01,2023-03,121
 ivae,Desestacionalizada,nivel,2023-04-01,2023-04,120.5
 ivae,Desestacionalizada,nivel,2023-05-01,2023-05,122.3
 ivae,Desestacionalizada,nivel,2023-06-01,2023-06,124
-ivae,Desestacionalizada,nivel,2023-07-01,2023-07,122.8
-ivae,Desestacionalizada,nivel,2023-08-01,2023-08,121.6
-ivae,Desestacionalizada,nivel,2023-09-01,2023-09,121.1
+ivae,Desestacionalizada,nivel,2023-07-01,2023-07,122.7
+ivae,Desestacionalizada,nivel,2023-08-01,2023-08,121.7
+ivae,Desestacionalizada,nivel,2023-09-01,2023-09,121
 ivae,Desestacionalizada,nivel,2023-10-01,2023-10,120.8
 ivae,Desestacionalizada,nivel,2023-11-01,2023-11,124.4
 ivae,Desestacionalizada,nivel,2023-12-01,2023-12,122.9
@@ -1674,30 +1677,31 @@ ivae,Desestacionalizada,nivel,2024-05-01,2024-05,124.8
 ivae,Desestacionalizada,nivel,2024-06-01,2024-06,122.5
 ivae,Desestacionalizada,nivel,2024-07-01,2024-07,125.1
 ivae,Desestacionalizada,nivel,2024-08-01,2024-08,124.4
-ivae,Desestacionalizada,nivel,2024-09-01,2024-09,121.9
-ivae,Desestacionalizada,nivel,2024-10-01,2024-10,127.3
+ivae,Desestacionalizada,nivel,2024-09-01,2024-09,121.8
+ivae,Desestacionalizada,nivel,2024-10-01,2024-10,127.2
 ivae,Desestacionalizada,nivel,2024-11-01,2024-11,124.9
-ivae,Desestacionalizada,nivel,2024-12-01,2024-12,126.8
+ivae,Desestacionalizada,nivel,2024-12-01,2024-12,126.9
 ivae,Desestacionalizada,nivel,2025-01-01,2025-01,126.8
 ivae,Desestacionalizada,nivel,2025-02-01,2025-02,126.6
-ivae,Desestacionalizada,nivel,2025-03-01,2025-03,127.3
+ivae,Desestacionalizada,nivel,2025-03-01,2025-03,127.2
 ivae,Desestacionalizada,nivel,2025-04-01,2025-04,127.5
 ivae,Desestacionalizada,nivel,2025-05-01,2025-05,127.8
 ivae,Desestacionalizada,nivel,2025-06-01,2025-06,128
 ivae,Desestacionalizada,nivel,2025-07-01,2025-07,128.8
-ivae,Desestacionalizada,nivel,2025-08-01,2025-08,128.9
-ivae,Desestacionalizada,nivel,2025-09-01,2025-09,130.3
-ivae,Desestacionalizada,nivel,2025-10-01,2025-10,130
+ivae,Desestacionalizada,nivel,2025-08-01,2025-08,129
+ivae,Desestacionalizada,nivel,2025-09-01,2025-09,130.2
+ivae,Desestacionalizada,nivel,2025-10-01,2025-10,129.9
 ivae,Desestacionalizada,nivel,2025-11-01,2025-11,131.6
-ivae,Desestacionalizada,nivel,2025-12-01,2025-12,132.1
+ivae,Desestacionalizada,nivel,2025-12-01,2025-12,132.2
 ivae,Desestacionalizada,nivel,2026-01-01,2026-01,132.8
 ivae,Desestacionalizada,nivel,2026-02-01,2026-02,131.5
-ivae,Desestacionalizada,nivel,2026-03-01,2026-03,132.8
-ivae,Desestacionalizada,nivel,2026-04-01,2026-04,133.5
-ivae,Desestacionalizada,nivel,2026-05-01,2026-05,134.5
+ivae,Desestacionalizada,nivel,2026-03-01,2026-03,132.9
+ivae,Desestacionalizada,nivel,2026-04-01,2026-04,133.6
+ivae,Desestacionalizada,nivel,2026-05-01,2026-05,134.4
 ivae,Desestacionalizada,nivel,2026-06-01,2026-06,134.7
-ivae,Desestacionalizada,nivel,2026-07-01,2026-07,134.6
-ivae,Desestacionalizada,nivel,2026-08-01,2026-08,134.8
+ivae,Desestacionalizada,nivel,2026-07-01,2026-07,134.7
+ivae,Desestacionalizada,nivel,2026-08-01,2026-08,135.1
+ivae,Desestacionalizada,nivel,2026-09-01,2026-09,135.6
 ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2006-01-01,2006-01,-6.3715
 ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2006-02-01,2006-02,1.3158
 ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2006-03-01,2006-03,4.4925
@@ -1913,39 +1917,40 @@ ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2023-08-01,2023-08,-2.
 ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2023-09-01,2023-09,-0.5988
 ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2023-10-01,2023-10,2.642
 ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2023-11-01,2023-11,1.6474
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2023-12-01,2023-12,1.2624
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-01-01,2024-01,-4.7059
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-02-01,2024-02,0.9915
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-03-01,2024-03,-0.8824
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-04-01,2024-04,4.0185
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-05-01,2024-05,0.9322
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-06-01,2024-06,-2.3194
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-07-01,2024-07,5.284
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-08-01,2024-08,1.8018
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-09-01,2024-09,1.1188
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-10-01,2024-10,3.3462
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2023-12-01,2023-12,1.1722
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-01-01,2024-01,-4.5989
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-02-01,2024-02,0.8499
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-03-01,2024-03,-1.0294
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-04-01,2024-04,3.864
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-05-01,2024-05,1.0169
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-06-01,2024-06,-2.452
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-07-01,2024-07,5.1519
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-08-01,2024-08,2.0475
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-09-01,2024-09,0.9466
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-10-01,2024-10,3.2175
 ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-11-01,2024-11,-1.2156
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-12-01,2024-12,-0.9795
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-01-01,2025-01,6.8462
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-02-01,2025-02,1.4025
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-03-01,2025-03,3.1157
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-04-01,2025-04,0.8915
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-05-01,2025-05,2.351
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-06-01,2025-06,3.3921
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-07-01,2025-07,-1.0038
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-08-01,2025-08,1.9308
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-09-01,2025-09,1.7872
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-10-01,2025-10,-1.7435
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-11-01,2025-11,0.082
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-12-01,2025-12,3.1475
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2026-01-01,2026-01,-0.8403
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2026-02-01,2026-02,-0.6916
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2026-03-01,2026-03,0.4317
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2026-04-01,2026-04,-0.4418
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2026-05-01,2026-05,-1.8048
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2026-06-01,2026-06,-0.5906
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2026-07-01,2026-07,-0.6337
-ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2026-08-01,2026-08,-0.8682
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2024-12-01,2024-12,-0.6239
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-01-01,2025-01,6.9507
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-02-01,2025-02,1.6854
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-03-01,2025-03,3.2689
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-04-01,2025-04,1.1905
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-05-01,2025-05,2.6846
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-06-01,2025-06,3.3967
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-07-01,2025-07,-1.005
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-08-01,2025-08,2.0064
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-09-01,2025-09,1.6198
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-10-01,2025-10,-1.995
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-11-01,2025-11,-0.3281
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2025-12-01,2025-12,3.139
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2026-01-01,2026-01,-2.4109
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2026-02-01,2026-02,-1.105
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2026-03-01,2026-03,0.2878
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2026-04-01,2026-04,-0.2941
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2026-05-01,2026-05,-2.7778
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2026-06-01,2026-06,-1.8397
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2026-07-01,2026-07,-0.6345
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2026-08-01,2026-08,-0.5507
+ivae_sectores,"Agricultura, ganadería y pesca",var_anual,2026-09-01,2026-09,-0.1678
 ivae_sectores,Producción industrial,var_anual,2006-01-01,2006-01,6.8306
 ivae_sectores,Producción industrial,var_anual,2006-02-01,2006-02,5.1793
 ivae_sectores,Producción industrial,var_anual,2006-03-01,2006-03,5.8884
@@ -2187,13 +2192,14 @@ ivae_sectores,Producción industrial,var_anual,2025-10-01,2025-10,0.2814
 ivae_sectores,Producción industrial,var_anual,2025-11-01,2025-11,2.5046
 ivae_sectores,Producción industrial,var_anual,2025-12-01,2025-12,5.709
 ivae_sectores,Producción industrial,var_anual,2026-01-01,2026-01,4.1431
-ivae_sectores,Producción industrial,var_anual,2026-02-01,2026-02,2.6316
+ivae_sectores,Producción industrial,var_anual,2026-02-01,2026-02,2.7256
 ivae_sectores,Producción industrial,var_anual,2026-03-01,2026-03,4.503
-ivae_sectores,Producción industrial,var_anual,2026-04-01,2026-04,4.461
+ivae_sectores,Producción industrial,var_anual,2026-04-01,2026-04,4.368
 ivae_sectores,Producción industrial,var_anual,2026-05-01,2026-05,1.9784
-ivae_sectores,Producción industrial,var_anual,2026-06-01,2026-06,5.2531
+ivae_sectores,Producción industrial,var_anual,2026-06-01,2026-06,5.3486
 ivae_sectores,Producción industrial,var_anual,2026-07-01,2026-07,4.2534
-ivae_sectores,Producción industrial,var_anual,2026-08-01,2026-08,4.1667
+ivae_sectores,Producción industrial,var_anual,2026-08-01,2026-08,4.2636
+ivae_sectores,Producción industrial,var_anual,2026-09-01,2026-09,4.6183
 ivae_sectores,Construcción,var_anual,2006-01-01,2006-01,8.209
 ivae_sectores,Construcción,var_anual,2006-02-01,2006-02,17.7979
 ivae_sectores,Construcción,var_anual,2006-03-01,2006-03,14.9933
@@ -2416,32 +2422,33 @@ ivae_sectores,Construcción,var_anual,2024-03-01,2024-03,0.5256
 ivae_sectores,Construcción,var_anual,2024-04-01,2024-04,-4.4038
 ivae_sectores,Construcción,var_anual,2024-05-01,2024-05,4.2497
 ivae_sectores,Construcción,var_anual,2024-06-01,2024-06,-16.6259
-ivae_sectores,Construcción,var_anual,2024-07-01,2024-07,-4.2271
+ivae_sectores,Construcción,var_anual,2024-07-01,2024-07,-4.2902
 ivae_sectores,Construcción,var_anual,2024-08-01,2024-08,7.2179
 ivae_sectores,Construcción,var_anual,2024-09-01,2024-09,6.0096
 ivae_sectores,Construcción,var_anual,2024-10-01,2024-10,23.1663
 ivae_sectores,Construcción,var_anual,2024-11-01,2024-11,-1.6554
-ivae_sectores,Construcción,var_anual,2024-12-01,2024-12,-1.4917
+ivae_sectores,Construcción,var_anual,2024-12-01,2024-12,-1.545
 ivae_sectores,Construcción,var_anual,2025-01-01,2025-01,21.2427
 ivae_sectores,Construcción,var_anual,2025-02-01,2025-02,16.586
 ivae_sectores,Construcción,var_anual,2025-03-01,2025-03,31.2418
 ivae_sectores,Construcción,var_anual,2025-04-01,2025-04,27.8526
 ivae_sectores,Construcción,var_anual,2025-05-01,2025-05,31.7834
 ivae_sectores,Construcción,var_anual,2025-06-01,2025-06,23.6804
-ivae_sectores,Construcción,var_anual,2025-07-01,2025-07,28.5244
+ivae_sectores,Construcción,var_anual,2025-07-01,2025-07,28.6091
 ivae_sectores,Construcción,var_anual,2025-08-01,2025-08,22.7451
-ivae_sectores,Construcción,var_anual,2025-09-01,2025-09,30.3099
+ivae_sectores,Construcción,var_anual,2025-09-01,2025-09,30.3855
 ivae_sectores,Construcción,var_anual,2025-10-01,2025-10,6.6627
 ivae_sectores,Construcción,var_anual,2025-11-01,2025-11,23.7531
-ivae_sectores,Construcción,var_anual,2025-12-01,2025-12,29.1509
+ivae_sectores,Construcción,var_anual,2025-12-01,2025-12,29.1667
 ivae_sectores,Construcción,var_anual,2026-01-01,2026-01,23.9612
-ivae_sectores,Construcción,var_anual,2026-02-01,2026-02,9.9585
+ivae_sectores,Construcción,var_anual,2026-02-01,2026-02,10.0178
 ivae_sectores,Construcción,var_anual,2026-03-01,2026-03,3.3865
-ivae_sectores,Construcción,var_anual,2026-04-01,2026-04,19.1242
-ivae_sectores,Construcción,var_anual,2026-05-01,2026-05,11.3581
-ivae_sectores,Construcción,var_anual,2026-06-01,2026-06,10.492
-ivae_sectores,Construcción,var_anual,2026-07-01,2026-07,14.6079
-ivae_sectores,Construcción,var_anual,2026-08-01,2026-08,5.0586
+ivae_sectores,Construcción,var_anual,2026-04-01,2026-04,19.0687
+ivae_sectores,Construcción,var_anual,2026-05-01,2026-05,11.3098
+ivae_sectores,Construcción,var_anual,2026-06-01,2026-06,10.6106
+ivae_sectores,Construcción,var_anual,2026-07-01,2026-07,14.7617
+ivae_sectores,Construcción,var_anual,2026-08-01,2026-08,5.1118
+ivae_sectores,Construcción,var_anual,2026-09-01,2026-09,6.8406
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2006-01-01,2006-01,8.7068
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2006-02-01,2006-02,4.3364
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2006-03-01,2006-03,1.75
@@ -2662,34 +2669,35 @@ ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2024-01-01
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2024-02-01,2024-02,6.1062
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2024-03-01,2024-03,0.937
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2024-04-01,2024-04,10.0337
-ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2024-05-01,2024-05,3.4589
+ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2024-05-01,2024-05,3.5357
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2024-06-01,2024-06,-1.8385
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2024-07-01,2024-07,4.5493
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2024-08-01,2024-08,2.1121
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2024-09-01,2024-09,-1.2552
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2024-10-01,2024-10,7.0742
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2024-11-01,2024-11,-0.3779
-ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2024-12-01,2024-12,3.5286
+ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2024-12-01,2024-12,3.5992
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2025-01-01,2025-01,3.1899
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2025-02-01,2025-02,-0.2502
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2025-03-01,2025-03,4.8101
-ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2025-04-01,2025-04,1.8391
-ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2025-05-01,2025-05,2.2288
+ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2025-04-01,2025-04,1.7625
+ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2025-05-01,2025-05,2.1529
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2025-06-01,2025-06,5.9446
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2025-07-01,2025-07,4.1096
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2025-08-01,2025-08,3.5004
-ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2025-09-01,2025-09,6.5254
+ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2025-09-01,2025-09,6.4407
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2025-10-01,2025-10,4.0783
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2025-11-01,2025-11,6.7527
-ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2025-12-01,2025-12,4.2945
-ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2026-01-01,2026-01,4.0978
-ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2026-02-01,2026-02,4.9331
-ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2026-03-01,2026-03,6.2802
-ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2026-04-01,2026-04,3.4612
+ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2025-12-01,2025-12,4.2234
+ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2026-01-01,2026-01,4.0259
+ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2026-02-01,2026-02,5.0167
+ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2026-03-01,2026-03,6.3607
+ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2026-04-01,2026-04,3.5392
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2026-05-01,2026-05,5.814
 ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2026-06-01,2026-06,4.6118
-ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2026-07-01,2026-07,4.644
-ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2026-08-01,2026-08,4.4581
+ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2026-07-01,2026-07,4.8762
+ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2026-08-01,2026-08,5.073
+ivae_sectores,"Comercio, transporte, alojamiento y comidas",var_anual,2026-09-01,2026-09,6.449
 ivae_sectores,Información y comunicaciones,var_anual,2006-01-01,2006-01,15.0766
 ivae_sectores,Información y comunicaciones,var_anual,2006-02-01,2006-02,-3.8694
 ivae_sectores,Información y comunicaciones,var_anual,2006-03-01,2006-03,1.182
@@ -2930,14 +2938,15 @@ ivae_sectores,Información y comunicaciones,var_anual,2025-09-01,2025-09,1.9688
 ivae_sectores,Información y comunicaciones,var_anual,2025-10-01,2025-10,1.719
 ivae_sectores,Información y comunicaciones,var_anual,2025-11-01,2025-11,1.3025
 ivae_sectores,Información y comunicaciones,var_anual,2025-12-01,2025-12,2.2479
-ivae_sectores,Información y comunicaciones,var_anual,2026-01-01,2026-01,-2.16
-ivae_sectores,Información y comunicaciones,var_anual,2026-02-01,2026-02,4.1359
-ivae_sectores,Información y comunicaciones,var_anual,2026-03-01,2026-03,5.3771
-ivae_sectores,Información y comunicaciones,var_anual,2026-04-01,2026-04,4.9965
-ivae_sectores,Información y comunicaciones,var_anual,2026-05-01,2026-05,4.1237
-ivae_sectores,Información y comunicaciones,var_anual,2026-06-01,2026-06,7.8309
-ivae_sectores,Información y comunicaciones,var_anual,2026-07-01,2026-07,6.4993
-ivae_sectores,Información y comunicaciones,var_anual,2026-08-01,2026-08,3.5303
+ivae_sectores,Información y comunicaciones,var_anual,2026-01-01,2026-01,-2.08
+ivae_sectores,Información y comunicaciones,var_anual,2026-02-01,2026-02,4.2097
+ivae_sectores,Información y comunicaciones,var_anual,2026-03-01,2026-03,5.3025
+ivae_sectores,Información y comunicaciones,var_anual,2026-04-01,2026-04,4.7189
+ivae_sectores,Información y comunicaciones,var_anual,2026-05-01,2026-05,3.9863
+ivae_sectores,Información y comunicaciones,var_anual,2026-06-01,2026-06,8.1081
+ivae_sectores,Información y comunicaciones,var_anual,2026-07-01,2026-07,7.7548
+ivae_sectores,Información y comunicaciones,var_anual,2026-08-01,2026-08,5.2955
+ivae_sectores,Información y comunicaciones,var_anual,2026-09-01,2026-09,0.0805
 ivae_sectores,Actividades financieras y de seguros,var_anual,2006-01-01,2006-01,28.3262
 ivae_sectores,Actividades financieras y de seguros,var_anual,2006-02-01,2006-02,11.3103
 ivae_sectores,Actividades financieras y de seguros,var_anual,2006-03-01,2006-03,28.8793
@@ -3186,6 +3195,7 @@ ivae_sectores,Actividades financieras y de seguros,var_anual,2026-05-01,2026-05,
 ivae_sectores,Actividades financieras y de seguros,var_anual,2026-06-01,2026-06,1.9561
 ivae_sectores,Actividades financieras y de seguros,var_anual,2026-07-01,2026-07,0.2374
 ivae_sectores,Actividades financieras y de seguros,var_anual,2026-08-01,2026-08,3.0704
+ivae_sectores,Actividades financieras y de seguros,var_anual,2026-09-01,2026-09,0.3452
 ivae_sectores,Actividades inmobiliarias,var_anual,2006-01-01,2006-01,6.0159
 ivae_sectores,Actividades inmobiliarias,var_anual,2006-02-01,2006-02,5.6497
 ivae_sectores,Actividades inmobiliarias,var_anual,2006-03-01,2006-03,4.2458
@@ -3416,24 +3426,25 @@ ivae_sectores,Actividades inmobiliarias,var_anual,2024-11-01,2024-11,0.8772
 ivae_sectores,Actividades inmobiliarias,var_anual,2024-12-01,2024-12,0.9692
 ivae_sectores,Actividades inmobiliarias,var_anual,2025-01-01,2025-01,3.1334
 ivae_sectores,Actividades inmobiliarias,var_anual,2025-02-01,2025-02,3.3184
-ivae_sectores,Actividades inmobiliarias,var_anual,2025-03-01,2025-03,4.5914
+ivae_sectores,Actividades inmobiliarias,var_anual,2025-03-01,2025-03,4.4995
 ivae_sectores,Actividades inmobiliarias,var_anual,2025-04-01,2025-04,1.2534
 ivae_sectores,Actividades inmobiliarias,var_anual,2025-05-01,2025-05,0.7958
 ivae_sectores,Actividades inmobiliarias,var_anual,2025-06-01,2025-06,0.9813
-ivae_sectores,Actividades inmobiliarias,var_anual,2025-07-01,2025-07,1.9731
-ivae_sectores,Actividades inmobiliarias,var_anual,2025-08-01,2025-08,2.2341
-ivae_sectores,Actividades inmobiliarias,var_anual,2025-09-01,2025-09,3.7975
-ivae_sectores,Actividades inmobiliarias,var_anual,2025-10-01,2025-10,3.1774
-ivae_sectores,Actividades inmobiliarias,var_anual,2025-11-01,2025-11,3.6522
-ivae_sectores,Actividades inmobiliarias,var_anual,2025-12-01,2025-12,3.4904
-ivae_sectores,Actividades inmobiliarias,var_anual,2026-01-01,2026-01,2.6042
-ivae_sectores,Actividades inmobiliarias,var_anual,2026-02-01,2026-02,3.0382
-ivae_sectores,Actividades inmobiliarias,var_anual,2026-03-01,2026-03,4.302
-ivae_sectores,Actividades inmobiliarias,var_anual,2026-04-01,2026-04,5.5703
-ivae_sectores,Actividades inmobiliarias,var_anual,2026-05-01,2026-05,6.3158
-ivae_sectores,Actividades inmobiliarias,var_anual,2026-06-01,2026-06,6.2721
-ivae_sectores,Actividades inmobiliarias,var_anual,2026-07-01,2026-07,5.9807
-ivae_sectores,Actividades inmobiliarias,var_anual,2026-08-01,2026-08,5.507
+ivae_sectores,Actividades inmobiliarias,var_anual,2025-07-01,2025-07,2.0628
+ivae_sectores,Actividades inmobiliarias,var_anual,2025-08-01,2025-08,2.3235
+ivae_sectores,Actividades inmobiliarias,var_anual,2025-09-01,2025-09,3.7071
+ivae_sectores,Actividades inmobiliarias,var_anual,2025-10-01,2025-10,2.8244
+ivae_sectores,Actividades inmobiliarias,var_anual,2025-11-01,2025-11,3.4783
+ivae_sectores,Actividades inmobiliarias,var_anual,2025-12-01,2025-12,4.014
+ivae_sectores,Actividades inmobiliarias,var_anual,2026-01-01,2026-01,4.2535
+ivae_sectores,Actividades inmobiliarias,var_anual,2026-02-01,2026-02,5.2083
+ivae_sectores,Actividades inmobiliarias,var_anual,2026-03-01,2026-03,6.5026
+ivae_sectores,Actividades inmobiliarias,var_anual,2026-04-01,2026-04,6.7197
+ivae_sectores,Actividades inmobiliarias,var_anual,2026-05-01,2026-05,6.9298
+ivae_sectores,Actividades inmobiliarias,var_anual,2026-06-01,2026-06,6.7138
+ivae_sectores,Actividades inmobiliarias,var_anual,2026-07-01,2026-07,6.6784
+ivae_sectores,Actividades inmobiliarias,var_anual,2026-08-01,2026-08,6.2882
+ivae_sectores,Actividades inmobiliarias,var_anual,2026-09-01,2026-09,5.7541
 ivae_sectores,Servicios profesionales y administrativos,var_anual,2006-01-01,2006-01,2.6012
 ivae_sectores,Servicios profesionales y administrativos,var_anual,2006-02-01,2006-02,3.2258
 ivae_sectores,Servicios profesionales y administrativos,var_anual,2006-03-01,2006-03,6.1798
@@ -3668,20 +3679,21 @@ ivae_sectores,Servicios profesionales y administrativos,var_anual,2025-03-01,202
 ivae_sectores,Servicios profesionales y administrativos,var_anual,2025-04-01,2025-04,0.5579
 ivae_sectores,Servicios profesionales y administrativos,var_anual,2025-05-01,2025-05,0.1975
 ivae_sectores,Servicios profesionales y administrativos,var_anual,2025-06-01,2025-06,2.3726
-ivae_sectores,Servicios profesionales y administrativos,var_anual,2025-07-01,2025-07,4.7455
-ivae_sectores,Servicios profesionales y administrativos,var_anual,2025-08-01,2025-08,2.6298
-ivae_sectores,Servicios profesionales y administrativos,var_anual,2025-09-01,2025-09,6.0948
-ivae_sectores,Servicios profesionales y administrativos,var_anual,2025-10-01,2025-10,4.4128
-ivae_sectores,Servicios profesionales y administrativos,var_anual,2025-11-01,2025-11,4.848
-ivae_sectores,Servicios profesionales y administrativos,var_anual,2025-12-01,2025-12,5.1852
-ivae_sectores,Servicios profesionales y administrativos,var_anual,2026-01-01,2026-01,3.8067
-ivae_sectores,Servicios profesionales y administrativos,var_anual,2026-02-01,2026-02,1.9135
-ivae_sectores,Servicios profesionales y administrativos,var_anual,2026-03-01,2026-03,4.3626
+ivae_sectores,Servicios profesionales y administrativos,var_anual,2025-07-01,2025-07,4.6768
+ivae_sectores,Servicios profesionales y administrativos,var_anual,2025-08-01,2025-08,2.699
+ivae_sectores,Servicios profesionales y administrativos,var_anual,2025-09-01,2025-09,6.1701
+ivae_sectores,Servicios profesionales y administrativos,var_anual,2025-10-01,2025-10,4.1281
+ivae_sectores,Servicios profesionales y administrativos,var_anual,2025-11-01,2025-11,4.9928
+ivae_sectores,Servicios profesionales y administrativos,var_anual,2025-12-01,2025-12,5.3704
+ivae_sectores,Servicios profesionales y administrativos,var_anual,2026-01-01,2026-01,4.0264
+ivae_sectores,Servicios profesionales y administrativos,var_anual,2026-02-01,2026-02,1.9844
+ivae_sectores,Servicios profesionales y administrativos,var_anual,2026-03-01,2026-03,4.5671
 ivae_sectores,Servicios profesionales y administrativos,var_anual,2026-04-01,2026-04,2.9126
-ivae_sectores,Servicios profesionales y administrativos,var_anual,2026-05-01,2026-05,3.3509
-ivae_sectores,Servicios profesionales y administrativos,var_anual,2026-06-01,2026-06,1.9768
-ivae_sectores,Servicios profesionales y administrativos,var_anual,2026-07-01,2026-07,1.9698
-ivae_sectores,Servicios profesionales y administrativos,var_anual,2026-08-01,2026-08,2.1578
+ivae_sectores,Servicios profesionales y administrativos,var_anual,2026-05-01,2026-05,2.8252
+ivae_sectores,Servicios profesionales y administrativos,var_anual,2026-06-01,2026-06,1.1588
+ivae_sectores,Servicios profesionales y administrativos,var_anual,2026-07-01,2026-07,0.657
+ivae_sectores,Servicios profesionales y administrativos,var_anual,2026-08-01,2026-08,1.1456
+ivae_sectores,Servicios profesionales y administrativos,var_anual,2026-09-01,2026-09,3.5436
 ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2006-01-01,2006-01,6.8152
 ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2006-02-01,2006-02,7.3048
 ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2006-03-01,2006-03,8.8561
@@ -3919,17 +3931,18 @@ ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2025-06-0
 ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2025-07-01,2025-07,-7.5353
 ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2025-08-01,2025-08,-3.1509
 ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2025-09-01,2025-09,1.3066
-ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2025-10-01,2025-10,-0.1605
+ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2025-10-01,2025-10,-0.2408
 ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2025-11-01,2025-11,-1.8533
-ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2025-12-01,2025-12,-3.3435
-ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2026-01-01,2026-01,0.1835
-ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2026-02-01,2026-02,3.1001
-ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2026-03-01,2026-03,3.9283
-ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2026-04-01,2026-04,4.1852
-ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2026-05-01,2026-05,4.75
+ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2025-12-01,2025-12,-3.1915
+ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2026-01-01,2026-01,0.5505
+ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2026-02-01,2026-02,3.6315
+ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2026-03-01,2026-03,4.4406
+ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2026-04-01,2026-04,4.6305
+ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2026-05-01,2026-05,5
 ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2026-06-01,2026-06,11.4211
-ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2026-07-01,2026-07,8.5739
-ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2026-08-01,2026-08,7.4486
+ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2026-07-01,2026-07,8.2343
+ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2026-08-01,2026-08,7.0205
+ivae_sectores,"Administración pública, enseñanza y salud",var_anual,2026-09-01,2026-09,5.9329
 inflacion,IPC general,var_anual,2010-12-01,2010-12,2.13
 inflacion,IPC general,var_anual,2011-01-01,2011-01,2.3198
 inflacion,IPC general,var_anual,2011-02-01,2011-02,2.3765
@@ -16673,6 +16686,7 @@ pasajeros,Entrada,suma_anual,2026-05-01,2026-05,2147393
 pasajeros,Entrada,suma_anual,2026-06-01,2026-06,2124700
 pasajeros,Entrada,suma_anual,2026-07-01,2026-07,2113366
 pasajeros,Entrada,suma_anual,2026-08-01,2026-08,2094827
+pasajeros,Entrada,suma_anual,2026-09-01,2026-09,2082094
 pasajeros,Entrada,nivel,2005-01-01,2005-01,57848
 pasajeros,Entrada,nivel,2005-02-01,2005-02,39661
 pasajeros,Entrada,nivel,2005-03-01,2005-03,52930
@@ -16933,6 +16947,7 @@ pasajeros,Entrada,nivel,2026-05-01,2026-05,157377
 pasajeros,Entrada,nivel,2026-06-01,2026-06,166133
 pasajeros,Entrada,nivel,2026-07-01,2026-07,189815
 pasajeros,Entrada,nivel,2026-08-01,2026-08,169285
+pasajeros,Entrada,nivel,2026-09-01,2026-09,123972
 pasajeros,Entrada,var_anual,2006-01-01,2006-01,14.4603
 pasajeros,Entrada,var_anual,2006-02-01,2006-02,44.7266
 pasajeros,Entrada,var_anual,2006-03-01,2006-03,21.8288
@@ -17181,6 +17196,7 @@ pasajeros,Entrada,var_anual,2026-05-01,2026-05,1.6608
 pasajeros,Entrada,var_anual,2026-06-01,2026-06,-12.0179
 pasajeros,Entrada,var_anual,2026-07-01,2026-07,-5.6346
 pasajeros,Entrada,var_anual,2026-08-01,2026-08,-9.8704
+pasajeros,Entrada,var_anual,2026-09-01,2026-09,-9.3142
 pasajeros,Salida,suma_anual,2005-12-01,2005-12,795172
 pasajeros,Salida,suma_anual,2006-01-01,2006-01,792836
 pasajeros,Salida,suma_anual,2006-02-01,2006-02,791167
@@ -17430,6 +17446,7 @@ pasajeros,Salida,suma_anual,2026-05-01,2026-05,2101169
 pasajeros,Salida,suma_anual,2026-06-01,2026-06,2087734
 pasajeros,Salida,suma_anual,2026-07-01,2026-07,2074640
 pasajeros,Salida,suma_anual,2026-08-01,2026-08,2060176
+pasajeros,Salida,suma_anual,2026-09-01,2026-09,2048432
 pasajeros,Salida,nivel,2005-01-01,2005-01,79120
 pasajeros,Salida,nivel,2005-02-01,2005-02,56718
 pasajeros,Salida,nivel,2005-03-01,2005-03,66273
@@ -17690,6 +17707,7 @@ pasajeros,Salida,nivel,2026-05-01,2026-05,158692
 pasajeros,Salida,nivel,2026-06-01,2026-06,149126
 pasajeros,Salida,nivel,2026-07-01,2026-07,181738
 pasajeros,Salida,nivel,2026-08-01,2026-08,190493
+pasajeros,Salida,nivel,2026-09-01,2026-09,133512
 pasajeros,Salida,var_anual,2006-01-01,2006-01,-2.9525
 pasajeros,Salida,var_anual,2006-02-01,2006-02,-2.9426
 pasajeros,Salida,var_anual,2006-03-01,2006-03,-2.4339
@@ -17938,6 +17956,7 @@ pasajeros,Salida,var_anual,2026-05-01,2026-05,-1.3318
 pasajeros,Salida,var_anual,2026-06-01,2026-06,-8.2646
 pasajeros,Salida,var_anual,2026-07-01,2026-07,-6.7207
 pasajeros,Salida,var_anual,2026-08-01,2026-08,-7.0571
+pasajeros,Salida,var_anual,2026-09-01,2026-09,-8.085
 alojamiento,Alojamiento y servicios de comida,var_anual,2006-01-01,2006-T1,5.8935
 alojamiento,Alojamiento y servicios de comida,var_anual,2006-04-01,2006-T2,1.4556
 alojamiento,Alojamiento y servicios de comida,var_anual,2006-07-01,2006-T3,-5.7492
@@ -18328,32 +18347,33 @@ ivae_construccion,Serie original,var_anual,2024-03-01,2024-03,0.5256
 ivae_construccion,Serie original,var_anual,2024-04-01,2024-04,-4.4038
 ivae_construccion,Serie original,var_anual,2024-05-01,2024-05,4.2497
 ivae_construccion,Serie original,var_anual,2024-06-01,2024-06,-16.6259
-ivae_construccion,Serie original,var_anual,2024-07-01,2024-07,-4.2271
+ivae_construccion,Serie original,var_anual,2024-07-01,2024-07,-4.2902
 ivae_construccion,Serie original,var_anual,2024-08-01,2024-08,7.2179
 ivae_construccion,Serie original,var_anual,2024-09-01,2024-09,6.0096
 ivae_construccion,Serie original,var_anual,2024-10-01,2024-10,23.1663
 ivae_construccion,Serie original,var_anual,2024-11-01,2024-11,-1.6554
-ivae_construccion,Serie original,var_anual,2024-12-01,2024-12,-1.4917
+ivae_construccion,Serie original,var_anual,2024-12-01,2024-12,-1.545
 ivae_construccion,Serie original,var_anual,2025-01-01,2025-01,21.2427
 ivae_construccion,Serie original,var_anual,2025-02-01,2025-02,16.586
 ivae_construccion,Serie original,var_anual,2025-03-01,2025-03,31.2418
 ivae_construccion,Serie original,var_anual,2025-04-01,2025-04,27.8526
 ivae_construccion,Serie original,var_anual,2025-05-01,2025-05,31.7834
 ivae_construccion,Serie original,var_anual,2025-06-01,2025-06,23.6804
-ivae_construccion,Serie original,var_anual,2025-07-01,2025-07,28.5244
+ivae_construccion,Serie original,var_anual,2025-07-01,2025-07,28.6091
 ivae_construccion,Serie original,var_anual,2025-08-01,2025-08,22.7451
-ivae_construccion,Serie original,var_anual,2025-09-01,2025-09,30.3099
+ivae_construccion,Serie original,var_anual,2025-09-01,2025-09,30.3855
 ivae_construccion,Serie original,var_anual,2025-10-01,2025-10,6.6627
 ivae_construccion,Serie original,var_anual,2025-11-01,2025-11,23.7531
-ivae_construccion,Serie original,var_anual,2025-12-01,2025-12,29.1509
+ivae_construccion,Serie original,var_anual,2025-12-01,2025-12,29.1667
 ivae_construccion,Serie original,var_anual,2026-01-01,2026-01,23.9612
-ivae_construccion,Serie original,var_anual,2026-02-01,2026-02,9.9585
+ivae_construccion,Serie original,var_anual,2026-02-01,2026-02,10.0178
 ivae_construccion,Serie original,var_anual,2026-03-01,2026-03,3.3865
-ivae_construccion,Serie original,var_anual,2026-04-01,2026-04,19.1242
-ivae_construccion,Serie original,var_anual,2026-05-01,2026-05,11.3581
-ivae_construccion,Serie original,var_anual,2026-06-01,2026-06,10.492
-ivae_construccion,Serie original,var_anual,2026-07-01,2026-07,14.6079
-ivae_construccion,Serie original,var_anual,2026-08-01,2026-08,5.0586
+ivae_construccion,Serie original,var_anual,2026-04-01,2026-04,19.0687
+ivae_construccion,Serie original,var_anual,2026-05-01,2026-05,11.3098
+ivae_construccion,Serie original,var_anual,2026-06-01,2026-06,10.6106
+ivae_construccion,Serie original,var_anual,2026-07-01,2026-07,14.7617
+ivae_construccion,Serie original,var_anual,2026-08-01,2026-08,5.1118
+ivae_construccion,Serie original,var_anual,2026-09-01,2026-09,6.8406
 ivae_construccion,Serie original,nivel,2005-01-01,2005-01,53.6
 ivae_construccion,Serie original,nivel,2005-02-01,2005-02,66.3
 ivae_construccion,Serie original,nivel,2005-03-01,2005-03,74.7
@@ -18588,12 +18608,12 @@ ivae_construccion,Serie original,nivel,2024-03-01,2024-03,153
 ivae_construccion,Serie original,nivel,2024-04-01,2024-04,141.1
 ivae_construccion,Serie original,nivel,2024-05-01,2024-05,157
 ivae_construccion,Serie original,nivel,2024-06-01,2024-06,136.4
-ivae_construccion,Serie original,nivel,2024-07-01,2024-07,151.8
+ivae_construccion,Serie original,nivel,2024-07-01,2024-07,151.7
 ivae_construccion,Serie original,nivel,2024-08-01,2024-08,153
 ivae_construccion,Serie original,nivel,2024-09-01,2024-09,132.3
 ivae_construccion,Serie original,nivel,2024-10-01,2024-10,169.6
 ivae_construccion,Serie original,nivel,2024-11-01,2024-11,160.4
-ivae_construccion,Serie original,nivel,2024-12-01,2024-12,184.9
+ivae_construccion,Serie original,nivel,2024-12-01,2024-12,184.8
 ivae_construccion,Serie original,nivel,2025-01-01,2025-01,144.4
 ivae_construccion,Serie original,nivel,2025-02-01,2025-02,168.7
 ivae_construccion,Serie original,nivel,2025-03-01,2025-03,200.8
@@ -18602,18 +18622,19 @@ ivae_construccion,Serie original,nivel,2025-05-01,2025-05,206.9
 ivae_construccion,Serie original,nivel,2025-06-01,2025-06,168.7
 ivae_construccion,Serie original,nivel,2025-07-01,2025-07,195.1
 ivae_construccion,Serie original,nivel,2025-08-01,2025-08,187.8
-ivae_construccion,Serie original,nivel,2025-09-01,2025-09,172.4
+ivae_construccion,Serie original,nivel,2025-09-01,2025-09,172.5
 ivae_construccion,Serie original,nivel,2025-10-01,2025-10,180.9
 ivae_construccion,Serie original,nivel,2025-11-01,2025-11,198.5
-ivae_construccion,Serie original,nivel,2025-12-01,2025-12,238.8
+ivae_construccion,Serie original,nivel,2025-12-01,2025-12,238.7
 ivae_construccion,Serie original,nivel,2026-01-01,2026-01,179
-ivae_construccion,Serie original,nivel,2026-02-01,2026-02,185.5
+ivae_construccion,Serie original,nivel,2026-02-01,2026-02,185.6
 ivae_construccion,Serie original,nivel,2026-03-01,2026-03,207.6
-ivae_construccion,Serie original,nivel,2026-04-01,2026-04,214.9
-ivae_construccion,Serie original,nivel,2026-05-01,2026-05,230.4
-ivae_construccion,Serie original,nivel,2026-06-01,2026-06,186.4
-ivae_construccion,Serie original,nivel,2026-07-01,2026-07,223.6
-ivae_construccion,Serie original,nivel,2026-08-01,2026-08,197.3
+ivae_construccion,Serie original,nivel,2026-04-01,2026-04,214.8
+ivae_construccion,Serie original,nivel,2026-05-01,2026-05,230.3
+ivae_construccion,Serie original,nivel,2026-06-01,2026-06,186.6
+ivae_construccion,Serie original,nivel,2026-07-01,2026-07,223.9
+ivae_construccion,Serie original,nivel,2026-08-01,2026-08,197.4
+ivae_construccion,Serie original,nivel,2026-09-01,2026-09,184.3
 ivae_construccion,Desestacionalizada,var_periodo,2005-02-01,2005-02,2.6125
 ivae_construccion,Desestacionalizada,var_periodo,2005-03-01,2005-03,5.9406
 ivae_construccion,Desestacionalizada,var_periodo,2005-04-01,2005-04,16.4219
@@ -18740,8 +18761,8 @@ ivae_construccion,Desestacionalizada,var_periodo,2015-04-01,2015-04,0.8782
 ivae_construccion,Desestacionalizada,var_periodo,2015-05-01,2015-05,9.0316
 ivae_construccion,Desestacionalizada,var_periodo,2015-06-01,2015-06,-2.1956
 ivae_construccion,Desestacionalizada,var_periodo,2015-07-01,2015-07,14.5918
-ivae_construccion,Desestacionalizada,var_periodo,2015-08-01,2015-08,-8.3704
-ivae_construccion,Desestacionalizada,var_periodo,2015-09-01,2015-09,2.8183
+ivae_construccion,Desestacionalizada,var_periodo,2015-08-01,2015-08,-8.2814
+ivae_construccion,Desestacionalizada,var_periodo,2015-09-01,2015-09,2.7184
 ivae_construccion,Desestacionalizada,var_periodo,2015-10-01,2015-10,-7.1834
 ivae_construccion,Desestacionalizada,var_periodo,2015-11-01,2015-11,-1.6293
 ivae_construccion,Desestacionalizada,var_periodo,2015-12-01,2015-12,-4.6584
@@ -18754,17 +18775,17 @@ ivae_construccion,Desestacionalizada,var_periodo,2016-06-01,2016-06,7.3651
 ivae_construccion,Desestacionalizada,var_periodo,2016-07-01,2016-07,-0.7729
 ivae_construccion,Desestacionalizada,var_periodo,2016-08-01,2016-08,0.4869
 ivae_construccion,Desestacionalizada,var_periodo,2016-09-01,2016-09,2.5194
-ivae_construccion,Desestacionalizada,var_periodo,2016-10-01,2016-10,3.3081
-ivae_construccion,Desestacionalizada,var_periodo,2016-11-01,2016-11,-5.1235
-ivae_construccion,Desestacionalizada,var_periodo,2016-12-01,2016-12,0.7715
-ivae_construccion,Desestacionalizada,var_periodo,2017-01-01,2017-01,-7.9426
+ivae_construccion,Desestacionalizada,var_periodo,2016-10-01,2016-10,3.4026
+ivae_construccion,Desestacionalizada,var_periodo,2016-11-01,2016-11,-5.2102
+ivae_construccion,Desestacionalizada,var_periodo,2016-12-01,2016-12,0.675
+ivae_construccion,Desestacionalizada,var_periodo,2017-01-01,2017-01,-7.8544
 ivae_construccion,Desestacionalizada,var_periodo,2017-02-01,2017-02,5.7173
 ivae_construccion,Desestacionalizada,var_periodo,2017-03-01,2017-03,5.703
 ivae_construccion,Desestacionalizada,var_periodo,2017-04-01,2017-04,-2.9767
 ivae_construccion,Desestacionalizada,var_periodo,2017-05-01,2017-05,4.9856
 ivae_construccion,Desestacionalizada,var_periodo,2017-06-01,2017-06,-4.0183
-ivae_construccion,Desestacionalizada,var_periodo,2017-07-01,2017-07,9.2293
-ivae_construccion,Desestacionalizada,var_periodo,2017-08-01,2017-08,-7.7526
+ivae_construccion,Desestacionalizada,var_periodo,2017-07-01,2017-07,9.1342
+ivae_construccion,Desestacionalizada,var_periodo,2017-08-01,2017-08,-7.6722
 ivae_construccion,Desestacionalizada,var_periodo,2017-09-01,2017-09,4.8159
 ivae_construccion,Desestacionalizada,var_periodo,2017-10-01,2017-10,1.0811
 ivae_construccion,Desestacionalizada,var_periodo,2017-11-01,2017-11,-1.5152
@@ -18775,104 +18796,105 @@ ivae_construccion,Desestacionalizada,var_periodo,2018-03-01,2018-03,1.2733
 ivae_construccion,Desestacionalizada,var_periodo,2018-04-01,2018-04,-7.544
 ivae_construccion,Desestacionalizada,var_periodo,2018-05-01,2018-05,1.0879
 ivae_construccion,Desestacionalizada,var_periodo,2018-06-01,2018-06,-2.5112
-ivae_construccion,Desestacionalizada,var_periodo,2018-07-01,2018-07,10.5796
-ivae_construccion,Desestacionalizada,var_periodo,2018-08-01,2018-08,-1.5807
-ivae_construccion,Desestacionalizada,var_periodo,2018-09-01,2018-09,-3.5503
-ivae_construccion,Desestacionalizada,var_periodo,2018-10-01,2018-10,0.7011
-ivae_construccion,Desestacionalizada,var_periodo,2018-11-01,2018-11,3.8294
-ivae_construccion,Desestacionalizada,var_periodo,2018-12-01,2018-12,3.1852
+ivae_construccion,Desestacionalizada,var_periodo,2018-07-01,2018-07,10.4876
+ivae_construccion,Desestacionalizada,var_periodo,2018-08-01,2018-08,-1.582
+ivae_construccion,Desestacionalizada,var_periodo,2018-09-01,2018-09,-3.3841
+ivae_construccion,Desestacionalizada,var_periodo,2018-10-01,2018-10,0.613
+ivae_construccion,Desestacionalizada,var_periodo,2018-11-01,2018-11,3.9164
+ivae_construccion,Desestacionalizada,var_periodo,2018-12-01,2018-12,3.0988
 ivae_construccion,Desestacionalizada,var_periodo,2019-01-01,2019-01,3.3306
 ivae_construccion,Desestacionalizada,var_periodo,2019-02-01,2019-02,-5.3459
 ivae_construccion,Desestacionalizada,var_periodo,2019-03-01,2019-03,5.4817
 ivae_construccion,Desestacionalizada,var_periodo,2019-04-01,2019-04,0.1575
 ivae_construccion,Desestacionalizada,var_periodo,2019-05-01,2019-05,-5.3459
-ivae_construccion,Desestacionalizada,var_periodo,2019-06-01,2019-06,5.4817
-ivae_construccion,Desestacionalizada,var_periodo,2019-07-01,2019-07,-4.0157
-ivae_construccion,Desestacionalizada,var_periodo,2019-08-01,2019-08,7.7112
-ivae_construccion,Desestacionalizada,var_periodo,2019-09-01,2019-09,2.4372
-ivae_construccion,Desestacionalizada,var_periodo,2019-10-01,2019-10,-6.2454
-ivae_construccion,Desestacionalizada,var_periodo,2019-11-01,2019-11,1.2688
-ivae_construccion,Desestacionalizada,var_periodo,2019-12-01,2019-12,-0.1566
-ivae_construccion,Desestacionalizada,var_periodo,2020-01-01,2020-01,-2.1176
+ivae_construccion,Desestacionalizada,var_periodo,2019-06-01,2019-06,5.3987
+ivae_construccion,Desestacionalizada,var_periodo,2019-07-01,2019-07,-4.0189
+ivae_construccion,Desestacionalizada,var_periodo,2019-08-01,2019-08,7.7176
+ivae_construccion,Desestacionalizada,var_periodo,2019-09-01,2019-09,2.7439
+ivae_construccion,Desestacionalizada,var_periodo,2019-10-01,2019-10,-6.5282
+ivae_construccion,Desestacionalizada,var_periodo,2019-11-01,2019-11,1.3492
+ivae_construccion,Desestacionalizada,var_periodo,2019-12-01,2019-12,-0.0783
+ivae_construccion,Desestacionalizada,var_periodo,2020-01-01,2020-01,-2.1944
 ivae_construccion,Desestacionalizada,var_periodo,2020-02-01,2020-02,1.2019
 ivae_construccion,Desestacionalizada,var_periodo,2020-03-01,2020-03,-10.8472
 ivae_construccion,Desestacionalizada,var_periodo,2020-04-01,2020-04,-32.9485
 ivae_construccion,Desestacionalizada,var_periodo,2020-05-01,2020-05,-6.755
 ivae_construccion,Desestacionalizada,var_periodo,2020-06-01,2020-06,15.0568
-ivae_construccion,Desestacionalizada,var_periodo,2020-07-01,2020-07,15.9259
-ivae_construccion,Desestacionalizada,var_periodo,2020-08-01,2020-08,6.0703
-ivae_construccion,Desestacionalizada,var_periodo,2020-09-01,2020-09,17.8715
-ivae_construccion,Desestacionalizada,var_periodo,2020-10-01,2020-10,-9.4549
-ivae_construccion,Desestacionalizada,var_periodo,2020-11-01,2020-11,12.794
-ivae_construccion,Desestacionalizada,var_periodo,2020-12-01,2020-12,0.1668
-ivae_construccion,Desestacionalizada,var_periodo,2021-01-01,2021-01,-7.244
+ivae_construccion,Desestacionalizada,var_periodo,2020-07-01,2020-07,15.8025
+ivae_construccion,Desestacionalizada,var_periodo,2020-08-01,2020-08,5.9701
+ivae_construccion,Desestacionalizada,var_periodo,2020-09-01,2020-09,18.4105
+ivae_construccion,Desestacionalizada,var_periodo,2020-10-01,2020-10,-9.7706
+ivae_construccion,Desestacionalizada,var_periodo,2020-11-01,2020-11,12.9002
+ivae_construccion,Desestacionalizada,var_periodo,2020-12-01,2020-12,0.2502
+ivae_construccion,Desestacionalizada,var_periodo,2021-01-01,2021-01,-7.3211
 ivae_construccion,Desestacionalizada,var_periodo,2021-02-01,2021-02,8.6176
 ivae_construccion,Desestacionalizada,var_periodo,2021-03-01,2021-03,-6.6116
 ivae_construccion,Desestacionalizada,var_periodo,2021-04-01,2021-04,-2.8319
-ivae_construccion,Desestacionalizada,var_periodo,2021-05-01,2021-05,-6.0109
-ivae_construccion,Desestacionalizada,var_periodo,2021-06-01,2021-06,19.9612
-ivae_construccion,Desestacionalizada,var_periodo,2021-07-01,2021-07,-15.9128
-ivae_construccion,Desestacionalizada,var_periodo,2021-08-01,2021-08,7.4928
-ivae_construccion,Desestacionalizada,var_periodo,2021-09-01,2021-09,0.1787
-ivae_construccion,Desestacionalizada,var_periodo,2021-10-01,2021-10,-1.6949
-ivae_construccion,Desestacionalizada,var_periodo,2021-11-01,2021-11,-3.902
-ivae_construccion,Desestacionalizada,var_periodo,2021-12-01,2021-12,-1.6997
-ivae_construccion,Desestacionalizada,var_periodo,2022-01-01,2022-01,19.9808
+ivae_construccion,Desestacionalizada,var_periodo,2021-05-01,2021-05,-5.9199
+ivae_construccion,Desestacionalizada,var_periodo,2021-06-01,2021-06,19.7483
+ivae_construccion,Desestacionalizada,var_periodo,2021-07-01,2021-07,-15.9256
+ivae_construccion,Desestacionalizada,var_periodo,2021-08-01,2021-08,7.4038
+ivae_construccion,Desestacionalizada,var_periodo,2021-09-01,2021-09,0.7162
+ivae_construccion,Desestacionalizada,var_periodo,2021-10-01,2021-10,-2.1333
+ivae_construccion,Desestacionalizada,var_periodo,2021-11-01,2021-11,-3.7239
+ivae_construccion,Desestacionalizada,var_periodo,2021-12-01,2021-12,-1.6981
+ivae_construccion,Desestacionalizada,var_periodo,2022-01-01,2022-01,19.8656
 ivae_construccion,Desestacionalizada,var_periodo,2022-02-01,2022-02,-11.5292
-ivae_construccion,Desestacionalizada,var_periodo,2022-03-01,2022-03,1.267
-ivae_construccion,Desestacionalizada,var_periodo,2022-04-01,2022-04,4.5576
+ivae_construccion,Desestacionalizada,var_periodo,2022-03-01,2022-03,1.3575
+ivae_construccion,Desestacionalizada,var_periodo,2022-04-01,2022-04,4.4643
 ivae_construccion,Desestacionalizada,var_periodo,2022-05-01,2022-05,11.1111
-ivae_construccion,Desestacionalizada,var_periodo,2022-06-01,2022-06,-4.1538
-ivae_construccion,Desestacionalizada,var_periodo,2022-07-01,2022-07,-0.0803
-ivae_construccion,Desestacionalizada,var_periodo,2022-08-01,2022-08,5.0602
-ivae_construccion,Desestacionalizada,var_periodo,2022-09-01,2022-09,-4.1284
-ivae_construccion,Desestacionalizada,var_periodo,2022-10-01,2022-10,13.2376
-ivae_construccion,Desestacionalizada,var_periodo,2022-11-01,2022-11,-7.8169
-ivae_construccion,Desestacionalizada,var_periodo,2022-12-01,2022-12,-4.2781
-ivae_construccion,Desestacionalizada,var_periodo,2023-01-01,2023-01,14.4453
-ivae_construccion,Desestacionalizada,var_periodo,2023-02-01,2023-02,-5.5788
-ivae_construccion,Desestacionalizada,var_periodo,2023-03-01,2023-03,0.9601
+ivae_construccion,Desestacionalizada,var_periodo,2022-06-01,2022-06,-4.2308
+ivae_construccion,Desestacionalizada,var_periodo,2022-07-01,2022-07,-0.1606
+ivae_construccion,Desestacionalizada,var_periodo,2022-08-01,2022-08,4.9879
+ivae_construccion,Desestacionalizada,var_periodo,2022-09-01,2022-09,-3.6015
+ivae_construccion,Desestacionalizada,var_periodo,2022-10-01,2022-10,12.6391
+ivae_construccion,Desestacionalizada,var_periodo,2022-11-01,2022-11,-7.4806
+ivae_construccion,Desestacionalizada,var_periodo,2022-12-01,2022-12,-4.3478
+ivae_construccion,Desestacionalizada,var_periodo,2023-01-01,2023-01,14.3541
+ivae_construccion,Desestacionalizada,var_periodo,2023-02-01,2023-02,-5.6485
+ivae_construccion,Desestacionalizada,var_periodo,2023-03-01,2023-03,1.0347
 ivae_construccion,Desestacionalizada,var_periodo,2023-04-01,2023-04,7.6079
-ivae_construccion,Desestacionalizada,var_periodo,2023-05-01,2023-05,-1.7675
-ivae_construccion,Desestacionalizada,var_periodo,2023-06-01,2023-06,17.3702
-ivae_construccion,Desestacionalizada,var_periodo,2023-07-01,2023-07,-8.5495
-ivae_construccion,Desestacionalizada,var_periodo,2023-08-01,2023-08,-7.608
-ivae_construccion,Desestacionalizada,var_periodo,2023-09-01,2023-09,-3.2798
-ivae_construccion,Desestacionalizada,var_periodo,2023-10-01,2023-10,5.4113
-ivae_construccion,Desestacionalizada,var_periodo,2023-11-01,2023-11,9.0349
-ivae_construccion,Desestacionalizada,var_periodo,2023-12-01,2023-12,1.2555
-ivae_construccion,Desestacionalizada,var_periodo,2024-01-01,2024-01,-9.9194
+ivae_construccion,Desestacionalizada,var_periodo,2023-05-01,2023-05,-1.6995
+ivae_construccion,Desestacionalizada,var_periodo,2023-06-01,2023-06,17.1508
+ivae_construccion,Desestacionalizada,var_periodo,2023-07-01,2023-07,-8.6777
+ivae_construccion,Desestacionalizada,var_periodo,2023-08-01,2023-08,-7.6277
+ivae_construccion,Desestacionalizada,var_periodo,2023-09-01,2023-09,-2.4493
+ivae_construccion,Desestacionalizada,var_periodo,2023-10-01,2023-10,4.4476
+ivae_construccion,Desestacionalizada,var_periodo,2023-11-01,2023-11,9.5467
+ivae_construccion,Desestacionalizada,var_periodo,2023-12-01,2023-12,1.2539
+ivae_construccion,Desestacionalizada,var_periodo,2024-01-01,2024-01,-10.031
 ivae_construccion,Desestacionalizada,var_periodo,2024-02-01,2024-02,2.1335
 ivae_construccion,Desestacionalizada,var_periodo,2024-03-01,2024-03,3.2345
 ivae_construccion,Desestacionalizada,var_periodo,2024-04-01,2024-04,-15.7311
-ivae_construccion,Desestacionalizada,var_periodo,2024-05-01,2024-05,9.7599
-ivae_construccion,Desestacionalizada,var_periodo,2024-06-01,2024-06,2.47
-ivae_construccion,Desestacionalizada,var_periodo,2024-07-01,2024-07,1.3085
-ivae_construccion,Desestacionalizada,var_periodo,2024-08-01,2024-08,3.8749
-ivae_construccion,Desestacionalizada,var_periodo,2024-09-01,2024-09,-1.8325
-ivae_construccion,Desestacionalizada,var_periodo,2024-10-01,2024-10,17.6667
-ivae_construccion,Desestacionalizada,var_periodo,2024-11-01,2024-11,-13.3144
-ivae_construccion,Desestacionalizada,var_periodo,2024-12-01,2024-12,5.0327
-ivae_construccion,Desestacionalizada,var_periodo,2025-01-01,2025-01,1.9913
+ivae_construccion,Desestacionalizada,var_periodo,2024-05-01,2024-05,9.8373
+ivae_construccion,Desestacionalizada,var_periodo,2024-06-01,2024-06,2.2567
+ivae_construccion,Desestacionalizada,var_periodo,2024-07-01,2024-07,1.1724
+ivae_construccion,Desestacionalizada,var_periodo,2024-08-01,2024-08,3.7491
+ivae_construccion,Desestacionalizada,var_periodo,2024-09-01,2024-09,-0.7227
+ivae_construccion,Desestacionalizada,var_periodo,2024-10-01,2024-10,16.4792
+ivae_construccion,Desestacionalizada,var_periodo,2024-11-01,2024-11,-12.8977
+ivae_construccion,Desestacionalizada,var_periodo,2024-12-01,2024-12,5.0228
+ivae_construccion,Desestacionalizada,var_periodo,2025-01-01,2025-01,1.8012
 ivae_construccion,Desestacionalizada,var_periodo,2025-02-01,2025-02,7.1385
 ivae_construccion,Desestacionalizada,var_periodo,2025-03-01,2025-03,6.9476
 ivae_construccion,Desestacionalizada,var_periodo,2025-04-01,2025-04,-2.7157
-ivae_construccion,Desestacionalizada,var_periodo,2025-05-01,2025-05,4.5977
-ivae_construccion,Desestacionalizada,var_periodo,2025-06-01,2025-06,-4.7096
-ivae_construccion,Desestacionalizada,var_periodo,2025-07-01,2025-07,2.7457
-ivae_construccion,Desestacionalizada,var_periodo,2025-08-01,2025-08,2.2982
-ivae_construccion,Desestacionalizada,var_periodo,2025-09-01,2025-09,1.4629
-ivae_construccion,Desestacionalizada,var_periodo,2025-10-01,2025-10,-5.7158
-ivae_construccion,Desestacionalizada,var_periodo,2025-11-01,2025-11,8.8476
-ivae_construccion,Desestacionalizada,var_periodo,2025-12-01,2025-12,2.8098
-ivae_construccion,Desestacionalizada,var_periodo,2026-01-01,2026-01,2.001
+ivae_construccion,Desestacionalizada,var_periodo,2025-05-01,2025-05,4.7072
+ivae_construccion,Desestacionalizada,var_periodo,2025-06-01,2025-06,-4.8615
+ivae_construccion,Desestacionalizada,var_periodo,2025-07-01,2025-07,2.4725
+ivae_construccion,Desestacionalizada,var_periodo,2025-08-01,2025-08,2.1984
+ivae_construccion,Desestacionalizada,var_periodo,2025-09-01,2025-09,2.6233
+ivae_construccion,Desestacionalizada,var_periodo,2025-10-01,2025-10,-6.7485
+ivae_construccion,Desestacionalizada,var_periodo,2025-11-01,2025-11,9.4846
+ivae_construccion,Desestacionalizada,var_periodo,2025-12-01,2025-12,2.7541
+ivae_construccion,Desestacionalizada,var_periodo,2026-01-01,2026-01,1.8519
 ivae_construccion,Desestacionalizada,var_periodo,2026-02-01,2026-02,-6.5072
 ivae_construccion,Desestacionalizada,var_periodo,2026-03-01,2026-03,-0.2559
-ivae_construccion,Desestacionalizada,var_periodo,2026-04-01,2026-04,6.2596
-ivae_construccion,Desestacionalizada,var_periodo,2026-05-01,2026-05,1.4969
-ivae_construccion,Desestacionalizada,var_periodo,2026-06-01,2026-06,-4.4244
-ivae_construccion,Desestacionalizada,var_periodo,2026-07-01,2026-07,1.7919
+ivae_construccion,Desestacionalizada,var_periodo,2026-04-01,2026-04,6.2083
+ivae_construccion,Desestacionalizada,var_periodo,2026-05-01,2026-05,1.5459
+ivae_construccion,Desestacionalizada,var_periodo,2026-06-01,2026-06,-4.3768
+ivae_construccion,Desestacionalizada,var_periodo,2026-07-01,2026-07,1.791
 ivae_construccion,Desestacionalizada,var_periodo,2026-08-01,2026-08,-0.0978
+ivae_construccion,Desestacionalizada,var_periodo,2026-09-01,2026-09,-1.1742
 ivae_construccion,Desestacionalizada,nivel,2005-01-01,2005-01,68.9
 ivae_construccion,Desestacionalizada,nivel,2005-02-01,2005-02,70.7
 ivae_construccion,Desestacionalizada,nivel,2005-03-01,2005-03,74.9
@@ -19000,7 +19022,7 @@ ivae_construccion,Desestacionalizada,nivel,2015-04-01,2015-04,91.9
 ivae_construccion,Desestacionalizada,nivel,2015-05-01,2015-05,100.2
 ivae_construccion,Desestacionalizada,nivel,2015-06-01,2015-06,98
 ivae_construccion,Desestacionalizada,nivel,2015-07-01,2015-07,112.3
-ivae_construccion,Desestacionalizada,nivel,2015-08-01,2015-08,102.9
+ivae_construccion,Desestacionalizada,nivel,2015-08-01,2015-08,103
 ivae_construccion,Desestacionalizada,nivel,2015-09-01,2015-09,105.8
 ivae_construccion,Desestacionalizada,nivel,2015-10-01,2015-10,98.2
 ivae_construccion,Desestacionalizada,nivel,2015-11-01,2015-11,96.6
@@ -19014,16 +19036,16 @@ ivae_construccion,Desestacionalizada,nivel,2016-06-01,2016-06,103.5
 ivae_construccion,Desestacionalizada,nivel,2016-07-01,2016-07,102.7
 ivae_construccion,Desestacionalizada,nivel,2016-08-01,2016-08,103.2
 ivae_construccion,Desestacionalizada,nivel,2016-09-01,2016-09,105.8
-ivae_construccion,Desestacionalizada,nivel,2016-10-01,2016-10,109.3
+ivae_construccion,Desestacionalizada,nivel,2016-10-01,2016-10,109.4
 ivae_construccion,Desestacionalizada,nivel,2016-11-01,2016-11,103.7
-ivae_construccion,Desestacionalizada,nivel,2016-12-01,2016-12,104.5
+ivae_construccion,Desestacionalizada,nivel,2016-12-01,2016-12,104.4
 ivae_construccion,Desestacionalizada,nivel,2017-01-01,2017-01,96.2
 ivae_construccion,Desestacionalizada,nivel,2017-02-01,2017-02,101.7
 ivae_construccion,Desestacionalizada,nivel,2017-03-01,2017-03,107.5
 ivae_construccion,Desestacionalizada,nivel,2017-04-01,2017-04,104.3
 ivae_construccion,Desestacionalizada,nivel,2017-05-01,2017-05,109.5
 ivae_construccion,Desestacionalizada,nivel,2017-06-01,2017-06,105.1
-ivae_construccion,Desestacionalizada,nivel,2017-07-01,2017-07,114.8
+ivae_construccion,Desestacionalizada,nivel,2017-07-01,2017-07,114.7
 ivae_construccion,Desestacionalizada,nivel,2017-08-01,2017-08,105.9
 ivae_construccion,Desestacionalizada,nivel,2017-09-01,2017-09,111
 ivae_construccion,Desestacionalizada,nivel,2017-10-01,2017-10,112.2
@@ -19035,104 +19057,105 @@ ivae_construccion,Desestacionalizada,nivel,2018-03-01,2018-03,119.3
 ivae_construccion,Desestacionalizada,nivel,2018-04-01,2018-04,110.3
 ivae_construccion,Desestacionalizada,nivel,2018-05-01,2018-05,111.5
 ivae_construccion,Desestacionalizada,nivel,2018-06-01,2018-06,108.7
-ivae_construccion,Desestacionalizada,nivel,2018-07-01,2018-07,120.2
-ivae_construccion,Desestacionalizada,nivel,2018-08-01,2018-08,118.3
-ivae_construccion,Desestacionalizada,nivel,2018-09-01,2018-09,114.1
+ivae_construccion,Desestacionalizada,nivel,2018-07-01,2018-07,120.1
+ivae_construccion,Desestacionalizada,nivel,2018-08-01,2018-08,118.2
+ivae_construccion,Desestacionalizada,nivel,2018-09-01,2018-09,114.2
 ivae_construccion,Desestacionalizada,nivel,2018-10-01,2018-10,114.9
-ivae_construccion,Desestacionalizada,nivel,2018-11-01,2018-11,119.3
+ivae_construccion,Desestacionalizada,nivel,2018-11-01,2018-11,119.4
 ivae_construccion,Desestacionalizada,nivel,2018-12-01,2018-12,123.1
 ivae_construccion,Desestacionalizada,nivel,2019-01-01,2019-01,127.2
 ivae_construccion,Desestacionalizada,nivel,2019-02-01,2019-02,120.4
 ivae_construccion,Desestacionalizada,nivel,2019-03-01,2019-03,127
 ivae_construccion,Desestacionalizada,nivel,2019-04-01,2019-04,127.2
 ivae_construccion,Desestacionalizada,nivel,2019-05-01,2019-05,120.4
-ivae_construccion,Desestacionalizada,nivel,2019-06-01,2019-06,127
-ivae_construccion,Desestacionalizada,nivel,2019-07-01,2019-07,121.9
-ivae_construccion,Desestacionalizada,nivel,2019-08-01,2019-08,131.3
-ivae_construccion,Desestacionalizada,nivel,2019-09-01,2019-09,134.5
-ivae_construccion,Desestacionalizada,nivel,2019-10-01,2019-10,126.1
+ivae_construccion,Desestacionalizada,nivel,2019-06-01,2019-06,126.9
+ivae_construccion,Desestacionalizada,nivel,2019-07-01,2019-07,121.8
+ivae_construccion,Desestacionalizada,nivel,2019-08-01,2019-08,131.2
+ivae_construccion,Desestacionalizada,nivel,2019-09-01,2019-09,134.8
+ivae_construccion,Desestacionalizada,nivel,2019-10-01,2019-10,126
 ivae_construccion,Desestacionalizada,nivel,2019-11-01,2019-11,127.7
-ivae_construccion,Desestacionalizada,nivel,2019-12-01,2019-12,127.5
+ivae_construccion,Desestacionalizada,nivel,2019-12-01,2019-12,127.6
 ivae_construccion,Desestacionalizada,nivel,2020-01-01,2020-01,124.8
 ivae_construccion,Desestacionalizada,nivel,2020-02-01,2020-02,126.3
 ivae_construccion,Desestacionalizada,nivel,2020-03-01,2020-03,112.6
 ivae_construccion,Desestacionalizada,nivel,2020-04-01,2020-04,75.5
 ivae_construccion,Desestacionalizada,nivel,2020-05-01,2020-05,70.4
 ivae_construccion,Desestacionalizada,nivel,2020-06-01,2020-06,81
-ivae_construccion,Desestacionalizada,nivel,2020-07-01,2020-07,93.9
-ivae_construccion,Desestacionalizada,nivel,2020-08-01,2020-08,99.6
-ivae_construccion,Desestacionalizada,nivel,2020-09-01,2020-09,117.4
-ivae_construccion,Desestacionalizada,nivel,2020-10-01,2020-10,106.3
+ivae_construccion,Desestacionalizada,nivel,2020-07-01,2020-07,93.8
+ivae_construccion,Desestacionalizada,nivel,2020-08-01,2020-08,99.4
+ivae_construccion,Desestacionalizada,nivel,2020-09-01,2020-09,117.7
+ivae_construccion,Desestacionalizada,nivel,2020-10-01,2020-10,106.2
 ivae_construccion,Desestacionalizada,nivel,2020-11-01,2020-11,119.9
-ivae_construccion,Desestacionalizada,nivel,2020-12-01,2020-12,120.1
+ivae_construccion,Desestacionalizada,nivel,2020-12-01,2020-12,120.2
 ivae_construccion,Desestacionalizada,nivel,2021-01-01,2021-01,111.4
 ivae_construccion,Desestacionalizada,nivel,2021-02-01,2021-02,121
 ivae_construccion,Desestacionalizada,nivel,2021-03-01,2021-03,113
 ivae_construccion,Desestacionalizada,nivel,2021-04-01,2021-04,109.8
-ivae_construccion,Desestacionalizada,nivel,2021-05-01,2021-05,103.2
-ivae_construccion,Desestacionalizada,nivel,2021-06-01,2021-06,123.8
-ivae_construccion,Desestacionalizada,nivel,2021-07-01,2021-07,104.1
-ivae_construccion,Desestacionalizada,nivel,2021-08-01,2021-08,111.9
-ivae_construccion,Desestacionalizada,nivel,2021-09-01,2021-09,112.1
-ivae_construccion,Desestacionalizada,nivel,2021-10-01,2021-10,110.2
-ivae_construccion,Desestacionalizada,nivel,2021-11-01,2021-11,105.9
-ivae_construccion,Desestacionalizada,nivel,2021-12-01,2021-12,104.1
+ivae_construccion,Desestacionalizada,nivel,2021-05-01,2021-05,103.3
+ivae_construccion,Desestacionalizada,nivel,2021-06-01,2021-06,123.7
+ivae_construccion,Desestacionalizada,nivel,2021-07-01,2021-07,104
+ivae_construccion,Desestacionalizada,nivel,2021-08-01,2021-08,111.7
+ivae_construccion,Desestacionalizada,nivel,2021-09-01,2021-09,112.5
+ivae_construccion,Desestacionalizada,nivel,2021-10-01,2021-10,110.1
+ivae_construccion,Desestacionalizada,nivel,2021-11-01,2021-11,106
+ivae_construccion,Desestacionalizada,nivel,2021-12-01,2021-12,104.2
 ivae_construccion,Desestacionalizada,nivel,2022-01-01,2022-01,124.9
 ivae_construccion,Desestacionalizada,nivel,2022-02-01,2022-02,110.5
-ivae_construccion,Desestacionalizada,nivel,2022-03-01,2022-03,111.9
+ivae_construccion,Desestacionalizada,nivel,2022-03-01,2022-03,112
 ivae_construccion,Desestacionalizada,nivel,2022-04-01,2022-04,117
 ivae_construccion,Desestacionalizada,nivel,2022-05-01,2022-05,130
-ivae_construccion,Desestacionalizada,nivel,2022-06-01,2022-06,124.6
-ivae_construccion,Desestacionalizada,nivel,2022-07-01,2022-07,124.5
-ivae_construccion,Desestacionalizada,nivel,2022-08-01,2022-08,130.8
-ivae_construccion,Desestacionalizada,nivel,2022-09-01,2022-09,125.4
-ivae_construccion,Desestacionalizada,nivel,2022-10-01,2022-10,142
-ivae_construccion,Desestacionalizada,nivel,2022-11-01,2022-11,130.9
-ivae_construccion,Desestacionalizada,nivel,2022-12-01,2022-12,125.3
+ivae_construccion,Desestacionalizada,nivel,2022-06-01,2022-06,124.5
+ivae_construccion,Desestacionalizada,nivel,2022-07-01,2022-07,124.3
+ivae_construccion,Desestacionalizada,nivel,2022-08-01,2022-08,130.5
+ivae_construccion,Desestacionalizada,nivel,2022-09-01,2022-09,125.8
+ivae_construccion,Desestacionalizada,nivel,2022-10-01,2022-10,141.7
+ivae_construccion,Desestacionalizada,nivel,2022-11-01,2022-11,131.1
+ivae_construccion,Desestacionalizada,nivel,2022-12-01,2022-12,125.4
 ivae_construccion,Desestacionalizada,nivel,2023-01-01,2023-01,143.4
-ivae_construccion,Desestacionalizada,nivel,2023-02-01,2023-02,135.4
+ivae_construccion,Desestacionalizada,nivel,2023-02-01,2023-02,135.3
 ivae_construccion,Desestacionalizada,nivel,2023-03-01,2023-03,136.7
 ivae_construccion,Desestacionalizada,nivel,2023-04-01,2023-04,147.1
-ivae_construccion,Desestacionalizada,nivel,2023-05-01,2023-05,144.5
-ivae_construccion,Desestacionalizada,nivel,2023-06-01,2023-06,169.6
-ivae_construccion,Desestacionalizada,nivel,2023-07-01,2023-07,155.1
-ivae_construccion,Desestacionalizada,nivel,2023-08-01,2023-08,143.3
-ivae_construccion,Desestacionalizada,nivel,2023-09-01,2023-09,138.6
-ivae_construccion,Desestacionalizada,nivel,2023-10-01,2023-10,146.1
-ivae_construccion,Desestacionalizada,nivel,2023-11-01,2023-11,159.3
-ivae_construccion,Desestacionalizada,nivel,2023-12-01,2023-12,161.3
+ivae_construccion,Desestacionalizada,nivel,2023-05-01,2023-05,144.6
+ivae_construccion,Desestacionalizada,nivel,2023-06-01,2023-06,169.4
+ivae_construccion,Desestacionalizada,nivel,2023-07-01,2023-07,154.7
+ivae_construccion,Desestacionalizada,nivel,2023-08-01,2023-08,142.9
+ivae_construccion,Desestacionalizada,nivel,2023-09-01,2023-09,139.4
+ivae_construccion,Desestacionalizada,nivel,2023-10-01,2023-10,145.6
+ivae_construccion,Desestacionalizada,nivel,2023-11-01,2023-11,159.5
+ivae_construccion,Desestacionalizada,nivel,2023-12-01,2023-12,161.5
 ivae_construccion,Desestacionalizada,nivel,2024-01-01,2024-01,145.3
 ivae_construccion,Desestacionalizada,nivel,2024-02-01,2024-02,148.4
 ivae_construccion,Desestacionalizada,nivel,2024-03-01,2024-03,153.2
 ivae_construccion,Desestacionalizada,nivel,2024-04-01,2024-04,129.1
-ivae_construccion,Desestacionalizada,nivel,2024-05-01,2024-05,141.7
-ivae_construccion,Desestacionalizada,nivel,2024-06-01,2024-06,145.2
-ivae_construccion,Desestacionalizada,nivel,2024-07-01,2024-07,147.1
-ivae_construccion,Desestacionalizada,nivel,2024-08-01,2024-08,152.8
-ivae_construccion,Desestacionalizada,nivel,2024-09-01,2024-09,150
-ivae_construccion,Desestacionalizada,nivel,2024-10-01,2024-10,176.5
-ivae_construccion,Desestacionalizada,nivel,2024-11-01,2024-11,153
-ivae_construccion,Desestacionalizada,nivel,2024-12-01,2024-12,160.7
+ivae_construccion,Desestacionalizada,nivel,2024-05-01,2024-05,141.8
+ivae_construccion,Desestacionalizada,nivel,2024-06-01,2024-06,145
+ivae_construccion,Desestacionalizada,nivel,2024-07-01,2024-07,146.7
+ivae_construccion,Desestacionalizada,nivel,2024-08-01,2024-08,152.2
+ivae_construccion,Desestacionalizada,nivel,2024-09-01,2024-09,151.1
+ivae_construccion,Desestacionalizada,nivel,2024-10-01,2024-10,176
+ivae_construccion,Desestacionalizada,nivel,2024-11-01,2024-11,153.3
+ivae_construccion,Desestacionalizada,nivel,2024-12-01,2024-12,161
 ivae_construccion,Desestacionalizada,nivel,2025-01-01,2025-01,163.9
 ivae_construccion,Desestacionalizada,nivel,2025-02-01,2025-02,175.6
 ivae_construccion,Desestacionalizada,nivel,2025-03-01,2025-03,187.8
 ivae_construccion,Desestacionalizada,nivel,2025-04-01,2025-04,182.7
-ivae_construccion,Desestacionalizada,nivel,2025-05-01,2025-05,191.1
-ivae_construccion,Desestacionalizada,nivel,2025-06-01,2025-06,182.1
-ivae_construccion,Desestacionalizada,nivel,2025-07-01,2025-07,187.1
-ivae_construccion,Desestacionalizada,nivel,2025-08-01,2025-08,191.4
-ivae_construccion,Desestacionalizada,nivel,2025-09-01,2025-09,194.2
-ivae_construccion,Desestacionalizada,nivel,2025-10-01,2025-10,183.1
-ivae_construccion,Desestacionalizada,nivel,2025-11-01,2025-11,199.3
-ivae_construccion,Desestacionalizada,nivel,2025-12-01,2025-12,204.9
+ivae_construccion,Desestacionalizada,nivel,2025-05-01,2025-05,191.3
+ivae_construccion,Desestacionalizada,nivel,2025-06-01,2025-06,182
+ivae_construccion,Desestacionalizada,nivel,2025-07-01,2025-07,186.5
+ivae_construccion,Desestacionalizada,nivel,2025-08-01,2025-08,190.6
+ivae_construccion,Desestacionalizada,nivel,2025-09-01,2025-09,195.6
+ivae_construccion,Desestacionalizada,nivel,2025-10-01,2025-10,182.4
+ivae_construccion,Desestacionalizada,nivel,2025-11-01,2025-11,199.7
+ivae_construccion,Desestacionalizada,nivel,2025-12-01,2025-12,205.2
 ivae_construccion,Desestacionalizada,nivel,2026-01-01,2026-01,209
 ivae_construccion,Desestacionalizada,nivel,2026-02-01,2026-02,195.4
 ivae_construccion,Desestacionalizada,nivel,2026-03-01,2026-03,194.9
-ivae_construccion,Desestacionalizada,nivel,2026-04-01,2026-04,207.1
+ivae_construccion,Desestacionalizada,nivel,2026-04-01,2026-04,207
 ivae_construccion,Desestacionalizada,nivel,2026-05-01,2026-05,210.2
-ivae_construccion,Desestacionalizada,nivel,2026-06-01,2026-06,200.9
-ivae_construccion,Desestacionalizada,nivel,2026-07-01,2026-07,204.5
-ivae_construccion,Desestacionalizada,nivel,2026-08-01,2026-08,204.3
+ivae_construccion,Desestacionalizada,nivel,2026-06-01,2026-06,201
+ivae_construccion,Desestacionalizada,nivel,2026-07-01,2026-07,204.6
+ivae_construccion,Desestacionalizada,nivel,2026-08-01,2026-08,204.4
+ivae_construccion,Desestacionalizada,nivel,2026-09-01,2026-09,202
 pib_construccion,Construcción,pct_pib,2005-10-01,2005-T4,4.6701
 pib_construccion,Construcción,pct_pib,2006-01-01,2006-T1,4.749
 pib_construccion,Construcción,pct_pib,2006-04-01,2006-T2,4.6466
@@ -19884,6 +19907,7 @@ cemento,Consumo aparente de cemento,suma_anual,2026-05-01,2026-05,55674.73
 cemento,Consumo aparente de cemento,suma_anual,2026-06-01,2026-06,56211.04
 cemento,Consumo aparente de cemento,suma_anual,2026-07-01,2026-07,56890.92
 cemento,Consumo aparente de cemento,suma_anual,2026-08-01,2026-08,56879.93
+cemento,Consumo aparente de cemento,suma_anual,2026-09-01,2026-09,56996.8
 cemento,Consumo aparente de cemento,nivel,2005-01-01,2005-01,2110.12
 cemento,Consumo aparente de cemento,nivel,2005-02-01,2005-02,2317.03
 cemento,Consumo aparente de cemento,nivel,2005-03-01,2005-03,2605.98
@@ -20144,6 +20168,7 @@ cemento,Consumo aparente de cemento,nivel,2026-05-01,2026-05,5857.81
 cemento,Consumo aparente de cemento,nivel,2026-06-01,2026-06,4618.03
 cemento,Consumo aparente de cemento,nivel,2026-07-01,2026-07,5459.59
 cemento,Consumo aparente de cemento,nivel,2026-08-01,2026-08,3935.99
+cemento,Consumo aparente de cemento,nivel,2026-09-01,2026-09,4446.33
 cemento,Consumo aparente de cemento,var_anual,2006-01-01,2006-01,12.4931
 cemento,Consumo aparente de cemento,var_anual,2006-02-01,2006-02,15.8431
 cemento,Consumo aparente de cemento,var_anual,2006-03-01,2006-03,22.7584
@@ -20392,3 +20417,4 @@ cemento,Consumo aparente de cemento,var_anual,2026-05-01,2026-05,21.5028
 cemento,Consumo aparente de cemento,var_anual,2026-06-01,2026-06,13.1393
 cemento,Consumo aparente de cemento,var_anual,2026-07-01,2026-07,14.2243
 cemento,Consumo aparente de cemento,var_anual,2026-08-01,2026-08,-0.2784
+cemento,Consumo aparente de cemento,var_anual,2026-09-01,2026-09,2.6994

@@ -98,6 +98,27 @@
   {"id": 1120, "title": "Panorama de las sociedades de depósito", "start": "2027-02-26", "url": "Ene.27"},
   {"id": 1124, "title": "Reservas Internacionales y Liquidez en Moneda Extranjera", "start": "2027-02-26", "url": "Ene.27"},
   {"id": 1129, "title": "Índice de Volumen de la Actividad Económica (IVAE). Serie desestacionalizada", "start": "2027-02-26", "url": "Dic.26"},
-  {"id": 1130, "title": "Índice de Tipo de Cambio Efectivo Real - Mensual", "start": "2027-02-26", "url": "Ene.27"}
+  {"id": 1130, "title": "Índice de Tipo de Cambio Efectivo Real - Mensual", "start": "2027-02-26", "url": "Ene.27"},
+  {"id": 1139, "title": "Panorama del Banco Central", "start": "2027-03-05", "url": "Feb.27"},
+  {"id": 1143, "title": "Reservas Internacionales Netas BCR", "start": "2027-03-05", "url": "Feb.27"},
+  {"id": 1146, "title": "Índice de Precios al Consumidor (IPC)", "start": "2027-03-05", "url": "Feb.27"},
+  {"id": 1147, "title": " Índice de Precios al Productor (IPP)", "start": "2027-03-09", "url": "Feb.27"},
+  {"id": 1145, "title": " Índice Subyacente de Inflación (ISI) Base dic. 2009.", "start": "2027-03-10", "url": "Feb.27"},
+  {"id": 1148, "title": "Índice de Producción Industrial (IPI). Serie desestacionalizada", "start": "2027-03-10", "url": "Ene.27"},
+  {"id": 1133, "title": "Balanza Comercial de Mercancías. Valores", "start": "2027-03-19", "url": "Feb.27"},
+  {"id": 1142, "title": "Ingresos mensuales de remesas familiares", "start": "2027-03-19", "url": "Feb.27"},
+  {"id": 1144, "title": "Reservas Internacionales y Liquidez en Moneda Extranjera", "start": "2027-03-19", "url": "Feb.27"},
+  {"id": 1132, "title": "Balanza de Pagos Trimestral", "start": "2027-03-31", "url": "T4-26"},
+  {"id": 1134, "title": "Saldo Bruto de la Deuda Externa Total En Millones de US$", "start": "2027-03-31", "url": "T4-26"},
+  {"id": 1135, "title": "IED: Flujo neto. Desde trimestre I 2010", "start": "2027-03-31", "url": "T4-26"},
+  {"id": 1136, "title": "Gobierno Central Consolidado", "start": "2027-03-31", "url": "Feb.27"},
+  {"id": 1137, "title": "Sector Público No Financiero (Serie 1994-2025)", "start": "2027-03-31", "url": "Feb.27"},
+  {"id": 1138, "title": "Panorama de las sociedades de depósito", "start": "2027-03-31", "url": "Feb.27"},
+  {"id": 1140, "title": "Posición de Inversión Internacional a fin de período", "start": "2027-03-31", "url": "T4-26"},
+  {"id": 1141, "title": "PIB T. Producción y gasto. Índices de volumen encadenados. Serie desestacionalizada (referencia 2014)", "start": "2027-03-31", "url": "T4-26"},
+  {"id": 1149, "title": "Índice de Tipo de Cambio Efectivo Real - Mensual", "start": "2027-03-31", "url": "Feb.27"},
+  {"id": 1150, "title": "Índice de Volumen de la Actividad Económica (IVAE). Serie desestacionalizada", "start": "2027-03-31", "url": "Ene.27"},
+  {"id": 1151, "title": "Índices de Precios del Comercio Exterior - Mensual", "start": "2027-03-31", "url": "Ene.27"},
+  {"id": 1152, "title": "Índices de Precios del Comercio Exterior - Trimestral", "start": "2027-03-31", "url": "T4-26"}
  ]
 }

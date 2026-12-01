@@ -176,36 +176,36 @@ pib_trimestral_volumen_sa,28,17164,26,Formación bruta de capital fijo 2/,Formac
 pib_trimestral_volumen_sa,29,17165,27,Exportaciones de bienes y servicios,Exportaciones de bienes y servicios,Índice,T,2005-T1,2026-T2,86
 pib_trimestral_volumen_sa,30,17166,28,Importaciones de bienes y servicios,Importaciones de bienes y servicios,Índice,T,2005-T1,2026-T2,86
 pib_trimestral_volumen_sa,31,17167,29,Producto Interno Bruto trimestral por el enfoque del gasto,Producto Interno Bruto trimestral por el enfoque del gasto,Índice,T,2005-T1,2026-T2,86
-ivae,1,16456,1,IVAE,IVAE,Índice,M,2005-01,2026-08,260
-ivae,2,16457,2,"Agricultura, ganadería, silvicultura y pesca","Agricultura, ganadería, silvicultura y pesca",Índice,M,2005-01,2026-08,260
-ivae,3,16458,3,"Índice de Producción Industrial (IPI): industrias manufactureras, explotación de minas y canteras y otras actividades industriales","Índice de Producción Industrial (IPI): industrias manufactureras, explotación de minas y canteras y otras actividades industriales",Índice,M,2005-01,2026-08,260
-ivae,4,16459,4,Construcción,Construcción,Índice,M,2005-01,2026-08,260
-ivae,5,16460,5,"Comercio, transporte y almacenamiento, actividades de alojamiento y de servicio de comidas","Comercio, transporte y almacenamiento, actividades de alojamiento y de servicio de comidas",Índice,M,2005-01,2026-08,260
-ivae,6,16461,6,Información y comunicaciones,Información y comunicaciones,Índice,M,2005-01,2026-08,260
-ivae,7,16462,7,Actividades financieras y de seguros,Actividades financieras y de seguros,Índice,M,2005-01,2026-08,260
-ivae,8,16463,8,Actividades inmobiliarias,Actividades inmobiliarias,Índice,M,2005-01,2026-08,260
-ivae,9,16464,9,"Actividades profesionales, científicas, técnicas, administrativas, de apoyo y otros servicios","Actividades profesionales, científicas, técnicas, administrativas, de apoyo y otros servicios",Índice,M,2005-01,2026-08,260
-ivae,10,16465,10,"Actividades de administración pública y defensa, enseñanza, salud y asistencia social","Actividades de administración pública y defensa, enseñanza, salud y asistencia social",Índice,M,2005-01,2026-08,260
-ivae_sa,1,16401,1,IVAE,IVAE,Índice,M,2005-01,2026-08,260
-ivae_sa,2,16402,2,"Agricultura, ganadería, silvicultura y pesca","Agricultura, ganadería, silvicultura y pesca",Índice,M,2005-01,2026-08,260
-ivae_sa,3,16403,3,"Índice de Producción Industrial (IPI): industrias manufactureras, explotación de minas y canteras y otras actividades industriales","Índice de Producción Industrial (IPI): industrias manufactureras, explotación de minas y canteras y otras actividades industriales",Índice,M,2005-01,2026-08,260
-ivae_sa,4,16404,4,Construcción,Construcción,Índice,M,2005-01,2026-08,260
-ivae_sa,5,16405,5,"Comercio, transporte y almacenamiento, actividades de alojamiento y de servicio de comidas","Comercio, transporte y almacenamiento, actividades de alojamiento y de servicio de comidas",Índice,M,2005-01,2026-08,260
-ivae_sa,6,16406,6,Información y comunicaciones,Información y comunicaciones,Índice,M,2005-01,2026-08,260
-ivae_sa,7,16407,7,Actividades financieras y de seguros,Actividades financieras y de seguros,Índice,M,2005-01,2026-08,260
-ivae_sa,8,16408,8,Actividades inmobiliarias,Actividades inmobiliarias,Índice,M,2005-01,2026-08,260
-ivae_sa,9,16409,9,"Actividades profesionales, científicas, técnicas, administrativas, de apoyo y otros servicios","Actividades profesionales, científicas, técnicas, administrativas, de apoyo y otros servicios",Índice,M,2005-01,2026-08,260
-ivae_sa,10,16410,10,"Actividades de administración pública y defensa, enseñanza, salud y asistencia social","Actividades de administración pública y defensa, enseñanza, salud y asistencia social",Índice,M,2005-01,2026-08,260
+ivae,1,16456,1,IVAE,IVAE,Índice,M,2005-01,2026-09,261
+ivae,2,16457,2,"Agricultura, ganadería, silvicultura y pesca","Agricultura, ganadería, silvicultura y pesca",Índice,M,2005-01,2026-09,261
+ivae,3,16458,3,"Índice de Producción Industrial (IPI): industrias manufactureras, explotación de minas y canteras y otras actividades industriales","Índice de Producción Industrial (IPI): industrias manufactureras, explotación de minas y canteras y otras actividades industriales",Índice,M,2005-01,2026-09,261
+ivae,4,16459,4,Construcción,Construcción,Índice,M,2005-01,2026-09,261
+ivae,5,16460,5,"Comercio, transporte y almacenamiento, actividades de alojamiento y de servicio de comidas","Comercio, transporte y almacenamiento, actividades de alojamiento y de servicio de comidas",Índice,M,2005-01,2026-09,261
+ivae,6,16461,6,Información y comunicaciones,Información y comunicaciones,Índice,M,2005-01,2026-09,261
+ivae,7,16462,7,Actividades financieras y de seguros,Actividades financieras y de seguros,Índice,M,2005-01,2026-09,261
+ivae,8,16463,8,Actividades inmobiliarias,Actividades inmobiliarias,Índice,M,2005-01,2026-09,261
+ivae,9,16464,9,"Actividades profesionales, científicas, técnicas, administrativas, de apoyo y otros servicios","Actividades profesionales, científicas, técnicas, administrativas, de apoyo y otros servicios",Índice,M,2005-01,2026-09,261
+ivae,10,16465,10,"Actividades de administración pública y defensa, enseñanza, salud y asistencia social","Actividades de administración pública y defensa, enseñanza, salud y asistencia social",Índice,M,2005-01,2026-09,261
+ivae_sa,1,16401,1,IVAE,IVAE,Índice,M,2005-01,2026-09,261
+ivae_sa,2,16402,2,"Agricultura, ganadería, silvicultura y pesca","Agricultura, ganadería, silvicultura y pesca",Índice,M,2005-01,2026-09,261
+ivae_sa,3,16403,3,"Índice de Producción Industrial (IPI): industrias manufactureras, explotación de minas y canteras y otras actividades industriales","Índice de Producción Industrial (IPI): industrias manufactureras, explotación de minas y canteras y otras actividades industriales",Índice,M,2005-01,2026-09,261
+ivae_sa,4,16404,4,Construcción,Construcción,Índice,M,2005-01,2026-09,261
+ivae_sa,5,16405,5,"Comercio, transporte y almacenamiento, actividades de alojamiento y de servicio de comidas","Comercio, transporte y almacenamiento, actividades de alojamiento y de servicio de comidas",Índice,M,2005-01,2026-09,261
+ivae_sa,6,16406,6,Información y comunicaciones,Información y comunicaciones,Índice,M,2005-01,2026-09,261
+ivae_sa,7,16407,7,Actividades financieras y de seguros,Actividades financieras y de seguros,Índice,M,2005-01,2026-09,261
+ivae_sa,8,16408,8,Actividades inmobiliarias,Actividades inmobiliarias,Índice,M,2005-01,2026-09,261
+ivae_sa,9,16409,9,"Actividades profesionales, científicas, técnicas, administrativas, de apoyo y otros servicios","Actividades profesionales, científicas, técnicas, administrativas, de apoyo y otros servicios",Índice,M,2005-01,2026-09,261
+ivae_sa,10,16410,10,"Actividades de administración pública y defensa, enseñanza, salud y asistencia social","Actividades de administración pública y defensa, enseñanza, salud y asistencia social",Índice,M,2005-01,2026-09,261
 otros_indicadores,1,16669,1,Producción y consumo de energía eléctrica (en miles de kWh) /1,Producción y consumo de energía eléctrica (en miles de kWh) /1,Miles de KW/hora | Miles de bolsas de 42.5 kgrs | Miles de Kgs | Miles de T.M. | Número de personas,M,,,0
-otros_indicadores,2,16670,1.1,Producción,Producción y consumo de energía eléctrica (en miles de kWh) /1 › Producción,Miles de KW/hora | Miles de bolsas de 42.5 kgrs | Miles de Kgs | Miles de T.M. | Número de personas,M,2005-01,2026-08,260
-otros_indicadores,3,16671,1.2,Consumo /2,Producción y consumo de energía eléctrica (en miles de kWh) /1 › Consumo /2,Miles de KW/hora | Miles de bolsas de 42.5 kgrs | Miles de Kgs | Miles de T.M. | Número de personas,M,2005-01,2026-08,260
+otros_indicadores,2,16670,1.1,Producción,Producción y consumo de energía eléctrica (en miles de kWh) /1 › Producción,Miles de KW/hora | Miles de bolsas de 42.5 kgrs | Miles de Kgs | Miles de T.M. | Número de personas,M,2005-01,2026-09,261
+otros_indicadores,3,16671,1.2,Consumo /2,Producción y consumo de energía eléctrica (en miles de kWh) /1 › Consumo /2,Miles de KW/hora | Miles de bolsas de 42.5 kgrs | Miles de Kgs | Miles de T.M. | Número de personas,M,2005-01,2026-09,261
 otros_indicadores,4,16672,2,Consumo aparente de cemento (miles de bolsas de 42.5 kg) /3,Consumo aparente de cemento (miles de bolsas de 42.5 kg) /3,Miles de KW/hora | Miles de bolsas de 42.5 kgrs | Miles de Kgs | Miles de T.M. | Número de personas,M,,,0
-otros_indicadores,5,16673,2.1,Consumo /5,Consumo aparente de cemento (miles de bolsas de 42.5 kg) /3 › Consumo /5,Miles de KW/hora | Miles de bolsas de 42.5 kgrs | Miles de Kgs | Miles de T.M. | Número de personas,M,2005-01,2026-08,260
-otros_indicadores,6,16674,3,Transporte de carga aérea (miles de kg) /4/6,Transporte de carga aérea (miles de kg) /4/6,Miles de KW/hora | Miles de bolsas de 42.5 kgrs | Miles de Kgs | Miles de T.M. | Número de personas,M,2005-01,2026-08,260
-otros_indicadores,7,16675,4,Transporte de carga marítima (miles de toneladas métricas) /4,Transporte de carga marítima (miles de toneladas métricas) /4,Miles de KW/hora | Miles de bolsas de 42.5 kgrs | Miles de Kgs | Miles de T.M. | Número de personas,M,2005-01,2026-08,260
+otros_indicadores,5,16673,2.1,Consumo /5,Consumo aparente de cemento (miles de bolsas de 42.5 kg) /3 › Consumo /5,Miles de KW/hora | Miles de bolsas de 42.5 kgrs | Miles de Kgs | Miles de T.M. | Número de personas,M,2005-01,2026-09,261
+otros_indicadores,6,16674,3,Transporte de carga aérea (miles de kg) /4/6,Transporte de carga aérea (miles de kg) /4/6,Miles de KW/hora | Miles de bolsas de 42.5 kgrs | Miles de Kgs | Miles de T.M. | Número de personas,M,2005-01,2026-09,261
+otros_indicadores,7,16675,4,Transporte de carga marítima (miles de toneladas métricas) /4,Transporte de carga marítima (miles de toneladas métricas) /4,Miles de KW/hora | Miles de bolsas de 42.5 kgrs | Miles de Kgs | Miles de T.M. | Número de personas,M,2005-01,2026-09,261
 otros_indicadores,8,16676,5,Entrada y salida de pasajeros (número de personas),Entrada y salida de pasajeros (número de personas),Miles de KW/hora | Miles de bolsas de 42.5 kgrs | Miles de Kgs | Miles de T.M. | Número de personas,M,,,0
-otros_indicadores,9,16677,5.1,Entrada,Entrada y salida de pasajeros (número de personas) › Entrada,Miles de KW/hora | Miles de bolsas de 42.5 kgrs | Miles de Kgs | Miles de T.M. | Número de personas,M,2005-01,2026-08,260
-otros_indicadores,10,16678,5.2,Salida,Entrada y salida de pasajeros (número de personas) › Salida,Miles de KW/hora | Miles de bolsas de 42.5 kgrs | Miles de Kgs | Miles de T.M. | Número de personas,M,2005-01,2026-08,260
+otros_indicadores,9,16677,5.1,Entrada,Entrada y salida de pasajeros (número de personas) › Entrada,Miles de KW/hora | Miles de bolsas de 42.5 kgrs | Miles de Kgs | Miles de T.M. | Número de personas,M,2005-01,2026-09,261
+otros_indicadores,10,16678,5.2,Salida,Entrada y salida de pasajeros (número de personas) › Salida,Miles de KW/hora | Miles de bolsas de 42.5 kgrs | Miles de Kgs | Miles de T.M. | Número de personas,M,2005-01,2026-09,261
 ipc,1,7358,1,Índice general,Índice general,Indice Diciembre 2009=100,M,2009-12,2026-10,203
 ipc,2,7359,1.1,Alimentos y bebidas no alcohólicas,Índice general › Alimentos y bebidas no alcohólicas,Indice Diciembre 2009=100,M,2009-12,2026-10,203
 ipc,3,7360,1.2,"Bebidas alcohólicas, tabaco","Índice general › Bebidas alcohólicas, tabaco",Indice Diciembre 2009=100,M,2009-12,2026-10,203
