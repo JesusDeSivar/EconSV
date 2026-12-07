@@ -4134,6 +4134,7 @@ inflacion,IPC general,var_anual,2026-07-01,2026-07,2.4831
 inflacion,IPC general,var_anual,2026-08-01,2026-08,3.1955
 inflacion,IPC general,var_anual,2026-09-01,2026-09,3.5984
 inflacion,IPC general,var_anual,2026-10-01,2026-10,3.9083
+inflacion,IPC general,var_anual,2026-11-01,2026-11,4.0332
 inflacion,IPC general,var_periodo,2010-01-01,2010-01,0.44
 inflacion,IPC general,var_periodo,2010-02-01,2010-02,0.1294
 inflacion,IPC general,var_periodo,2010-03-01,2010-03,0.3182
@@ -4336,6 +4337,7 @@ inflacion,IPC general,var_periodo,2026-07-01,2026-07,0.0521
 inflacion,IPC general,var_periodo,2026-08-01,2026-08,0.327
 inflacion,IPC general,var_periodo,2026-09-01,2026-09,0.4519
 inflacion,IPC general,var_periodo,2026-10-01,2026-10,0.5826
+inflacion,IPC general,var_periodo,2026-11-01,2026-11,0.2346
 inflacion,IPC general,nivel,2009-12-01,2009-12,100
 inflacion,IPC general,nivel,2010-01-01,2010-01,100.44
 inflacion,IPC general,nivel,2010-02-01,2010-02,100.57
@@ -4539,6 +4541,7 @@ inflacion,IPC general,nivel,2026-07-01,2026-07,134.55
 inflacion,IPC general,nivel,2026-08-01,2026-08,134.99
 inflacion,IPC general,nivel,2026-09-01,2026-09,135.6
 inflacion,IPC general,nivel,2026-10-01,2026-10,136.39
+inflacion,IPC general,nivel,2026-11-01,2026-11,136.71
 inflacion,Subyacente (ISI),var_anual,2013-01-01,2013-01,1.0238
 inflacion,Subyacente (ISI),var_anual,2013-02-01,2013-02,0.9932
 inflacion,Subyacente (ISI),var_anual,2013-03-01,2013-03,1.0307
@@ -5251,6 +5254,7 @@ ipc_divisiones,Alimentos y bebidas no alcohólicas,var_anual,2026-07-01,2026-07,
 ipc_divisiones,Alimentos y bebidas no alcohólicas,var_anual,2026-08-01,2026-08,3.6516
 ipc_divisiones,Alimentos y bebidas no alcohólicas,var_anual,2026-09-01,2026-09,4.4439
 ipc_divisiones,Alimentos y bebidas no alcohólicas,var_anual,2026-10-01,2026-10,5.0599
+ipc_divisiones,Alimentos y bebidas no alcohólicas,var_anual,2026-11-01,2026-11,4.729
 ipc_divisiones,Bebidas alcohólicas y tabaco,var_anual,2010-12-01,2010-12,17.31
 ipc_divisiones,Bebidas alcohólicas y tabaco,var_anual,2011-01-01,2011-01,13.2332
 ipc_divisiones,Bebidas alcohólicas y tabaco,var_anual,2011-02-01,2011-02,3.8766
@@ -5442,6 +5446,7 @@ ipc_divisiones,Bebidas alcohólicas y tabaco,var_anual,2026-07-01,2026-07,2.113
 ipc_divisiones,Bebidas alcohólicas y tabaco,var_anual,2026-08-01,2026-08,2.6139
 ipc_divisiones,Bebidas alcohólicas y tabaco,var_anual,2026-09-01,2026-09,2.4984
 ipc_divisiones,Bebidas alcohólicas y tabaco,var_anual,2026-10-01,2026-10,3.043
+ipc_divisiones,Bebidas alcohólicas y tabaco,var_anual,2026-11-01,2026-11,2.8418
 ipc_divisiones,Prendas de vestir y calzado,var_anual,2010-12-01,2010-12,0.67
 ipc_divisiones,Prendas de vestir y calzado,var_anual,2011-01-01,2011-01,0.8915
 ipc_divisiones,Prendas de vestir y calzado,var_anual,2011-02-01,2011-02,1.1641
@@ -5633,6 +5638,7 @@ ipc_divisiones,Prendas de vestir y calzado,var_anual,2026-07-01,2026-07,0.0401
 ipc_divisiones,Prendas de vestir y calzado,var_anual,2026-08-01,2026-08,-0.3197
 ipc_divisiones,Prendas de vestir y calzado,var_anual,2026-09-01,2026-09,-0.6389
 ipc_divisiones,Prendas de vestir y calzado,var_anual,2026-10-01,2026-10,-1.0478
+ipc_divisiones,Prendas de vestir y calzado,var_anual,2026-11-01,2026-11,-0.7694
 ipc_divisiones,"Alojamiento, agua, electricidad y gas",var_anual,2010-12-01,2010-12,-2.53
 ipc_divisiones,"Alojamiento, agua, electricidad y gas",var_anual,2011-01-01,2011-01,-0.4603
 ipc_divisiones,"Alojamiento, agua, electricidad y gas",var_anual,2011-02-01,2011-02,-0.3708
@@ -5824,6 +5830,7 @@ ipc_divisiones,"Alojamiento, agua, electricidad y gas",var_anual,2026-07-01,2026
 ipc_divisiones,"Alojamiento, agua, electricidad y gas",var_anual,2026-08-01,2026-08,1.8948
 ipc_divisiones,"Alojamiento, agua, electricidad y gas",var_anual,2026-09-01,2026-09,2.1204
 ipc_divisiones,"Alojamiento, agua, electricidad y gas",var_anual,2026-10-01,2026-10,2.1409
+ipc_divisiones,"Alojamiento, agua, electricidad y gas",var_anual,2026-11-01,2026-11,2.3472
 ipc_divisiones,Muebles y artículos para el hogar,var_anual,2010-12-01,2010-12,1.39
 ipc_divisiones,Muebles y artículos para el hogar,var_anual,2011-01-01,2011-01,1.6567
 ipc_divisiones,Muebles y artículos para el hogar,var_anual,2011-02-01,2011-02,1.9604
@@ -6015,6 +6022,7 @@ ipc_divisiones,Muebles y artículos para el hogar,var_anual,2026-07-01,2026-07,0
 ipc_divisiones,Muebles y artículos para el hogar,var_anual,2026-08-01,2026-08,0.5366
 ipc_divisiones,Muebles y artículos para el hogar,var_anual,2026-09-01,2026-09,0.2316
 ipc_divisiones,Muebles y artículos para el hogar,var_anual,2026-10-01,2026-10,0.2675
+ipc_divisiones,Muebles y artículos para el hogar,var_anual,2026-11-01,2026-11,0.4901
 ipc_divisiones,Salud,var_anual,2010-12-01,2010-12,1.01
 ipc_divisiones,Salud,var_anual,2011-01-01,2011-01,0.8687
 ipc_divisiones,Salud,var_anual,2011-02-01,2011-02,0.9983
@@ -6206,6 +6214,7 @@ ipc_divisiones,Salud,var_anual,2026-07-01,2026-07,2.5666
 ipc_divisiones,Salud,var_anual,2026-08-01,2026-08,2.9133
 ipc_divisiones,Salud,var_anual,2026-09-01,2026-09,2.8839
 ipc_divisiones,Salud,var_anual,2026-10-01,2026-10,2.7638
+ipc_divisiones,Salud,var_anual,2026-11-01,2026-11,2.4597
 ipc_divisiones,Transporte,var_anual,2010-12-01,2010-12,3.42
 ipc_divisiones,Transporte,var_anual,2011-01-01,2011-01,3.6522
 ipc_divisiones,Transporte,var_anual,2011-02-01,2011-02,4.5288
@@ -6397,6 +6406,7 @@ ipc_divisiones,Transporte,var_anual,2026-07-01,2026-07,4.945
 ipc_divisiones,Transporte,var_anual,2026-08-01,2026-08,8.2305
 ipc_divisiones,Transporte,var_anual,2026-09-01,2026-09,9.6391
 ipc_divisiones,Transporte,var_anual,2026-10-01,2026-10,10.6364
+ipc_divisiones,Transporte,var_anual,2026-11-01,2026-11,12.3391
 ipc_divisiones,Comunicaciones,var_anual,2010-12-01,2010-12,-11.41
 ipc_divisiones,Comunicaciones,var_anual,2011-01-01,2011-01,-8.6087
 ipc_divisiones,Comunicaciones,var_anual,2011-02-01,2011-02,-7.2174
@@ -6588,6 +6598,7 @@ ipc_divisiones,Comunicaciones,var_anual,2026-07-01,2026-07,-0.9088
 ipc_divisiones,Comunicaciones,var_anual,2026-08-01,2026-08,-0.9211
 ipc_divisiones,Comunicaciones,var_anual,2026-09-01,2026-09,-0.9334
 ipc_divisiones,Comunicaciones,var_anual,2026-10-01,2026-10,-0.698
+ipc_divisiones,Comunicaciones,var_anual,2026-11-01,2026-11,-0.5859
 ipc_divisiones,Recreación y cultura,var_anual,2010-12-01,2010-12,-2.1
 ipc_divisiones,Recreación y cultura,var_anual,2011-01-01,2011-01,-1.5873
 ipc_divisiones,Recreación y cultura,var_anual,2011-02-01,2011-02,-1.8809
@@ -6779,6 +6790,7 @@ ipc_divisiones,Recreación y cultura,var_anual,2026-07-01,2026-07,3.6567
 ipc_divisiones,Recreación y cultura,var_anual,2026-08-01,2026-08,3.2979
 ipc_divisiones,Recreación y cultura,var_anual,2026-09-01,2026-09,3.5043
 ipc_divisiones,Recreación y cultura,var_anual,2026-10-01,2026-10,3.1966
+ipc_divisiones,Recreación y cultura,var_anual,2026-11-01,2026-11,3.4306
 ipc_divisiones,Educación,var_anual,2010-12-01,2010-12,1.06
 ipc_divisiones,Educación,var_anual,2011-01-01,2011-01,0.8142
 ipc_divisiones,Educación,var_anual,2011-02-01,2011-02,0.8142
@@ -6970,6 +6982,7 @@ ipc_divisiones,Educación,var_anual,2026-07-01,2026-07,0
 ipc_divisiones,Educación,var_anual,2026-08-01,2026-08,0
 ipc_divisiones,Educación,var_anual,2026-09-01,2026-09,0.7944
 ipc_divisiones,Educación,var_anual,2026-10-01,2026-10,0.7944
+ipc_divisiones,Educación,var_anual,2026-11-01,2026-11,0.7944
 ipc_divisiones,Restaurantes y hoteles,var_anual,2010-12-01,2010-12,2.57
 ipc_divisiones,Restaurantes y hoteles,var_anual,2011-01-01,2011-01,2.8805
 ipc_divisiones,Restaurantes y hoteles,var_anual,2011-02-01,2011-02,2.7006
@@ -7161,6 +7174,7 @@ ipc_divisiones,Restaurantes y hoteles,var_anual,2026-07-01,2026-07,4.5093
 ipc_divisiones,Restaurantes y hoteles,var_anual,2026-08-01,2026-08,4.5393
 ipc_divisiones,Restaurantes y hoteles,var_anual,2026-09-01,2026-09,4.3742
 ipc_divisiones,Restaurantes y hoteles,var_anual,2026-10-01,2026-10,4.6084
+ipc_divisiones,Restaurantes y hoteles,var_anual,2026-11-01,2026-11,4.4974
 ipc_divisiones,Bienes y servicios diversos,var_anual,2010-12-01,2010-12,0.63
 ipc_divisiones,Bienes y servicios diversos,var_anual,2011-01-01,2011-01,0.5899
 ipc_divisiones,Bienes y servicios diversos,var_anual,2011-02-01,2011-02,0.6497
@@ -7352,6 +7366,7 @@ ipc_divisiones,Bienes y servicios diversos,var_anual,2026-07-01,2026-07,1.9603
 ipc_divisiones,Bienes y servicios diversos,var_anual,2026-08-01,2026-08,2.1364
 ipc_divisiones,Bienes y servicios diversos,var_anual,2026-09-01,2026-09,2.231
 ipc_divisiones,Bienes y servicios diversos,var_anual,2026-10-01,2026-10,2.258
+ipc_divisiones,Bienes y servicios diversos,var_anual,2026-11-01,2026-11,2.4243
 ipp,IPP general,var_anual,2010-12-01,2010-12,1.33
 ipp,IPP general,var_anual,2011-01-01,2011-01,2.5916
 ipp,IPP general,var_anual,2011-02-01,2011-02,3.439
@@ -14943,6 +14958,7 @@ reservas,Reservas internacionales netas,nivel,2026-07-01,2026-07,5097.83
 reservas,Reservas internacionales netas,nivel,2026-08-01,2026-08,5142.45
 reservas,Reservas internacionales netas,nivel,2026-09-01,2026-09,5031.93
 reservas,Reservas internacionales netas,nivel,2026-10-01,2026-10,4818.22
+reservas,Reservas internacionales netas,nivel,2026-11-01,2026-11,4983.44
 reservas,Reservas internacionales netas,meses_importacion,1997-12-01,1997-12,4.6857
 reservas,Reservas internacionales netas,meses_importacion,1998-01-01,1998-01,4.6562
 reservas,Reservas internacionales netas,meses_importacion,1998-02-01,1998-02,5.7386
@@ -15625,6 +15641,7 @@ reservas,Reservas internacionales netas,var_anual,2026-07-01,2026-07,8.9566
 reservas,Reservas internacionales netas,var_anual,2026-08-01,2026-08,17.9672
 reservas,Reservas internacionales netas,var_anual,2026-09-01,2026-09,5.2223
 reservas,Reservas internacionales netas,var_anual,2026-10-01,2026-10,3.623
+reservas,Reservas internacionales netas,var_anual,2026-11-01,2026-11,10.2843
 viajes,Ingresos por viajes (crédito),suma_anual,1999-10-01,1999-T4,222.3
 viajes,Ingresos por viajes (crédito),suma_anual,2000-01-01,2000-T1,229.5
 viajes,Ingresos por viajes (crédito),suma_anual,2000-04-01,2000-T2,227

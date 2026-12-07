@@ -33,7 +33,7 @@ otros_indicadores,"Otros indicadores de producción: energía, cemento, carga y 
 otros_indicadores,"Otros indicadores de producción: energía, cemento, carga y pasajeros",M,2027-01,2027-03-31,bcr,no
 ipc,Índice de Precios al Consumidor (IPC),M,2026-09,2026-10-07,bcr,si
 ipc,Índice de Precios al Consumidor (IPC),M,2026-10,2026-11-09,bcr,si
-ipc,Índice de Precios al Consumidor (IPC),M,2026-11,2026-12-07,bcr,no
+ipc,Índice de Precios al Consumidor (IPC),M,2026-11,2026-12-07,bcr,si
 ipc,Índice de Precios al Consumidor (IPC),M,2026-12,2027-01-08,bcr,no
 ipc,Índice de Precios al Consumidor (IPC),M,2027-01,2027-02-05,bcr,no
 ipc,Índice de Precios al Consumidor (IPC),M,2027-02,2027-03-05,bcr,no
@@ -65,7 +65,7 @@ balanza_comercial,"Balanza comercial de mercancías, valores",M,2027-01,2027-02-
 balanza_comercial,"Balanza comercial de mercancías, valores",M,2027-02,2027-03-19,bcr,no
 reservas,Reservas internacionales netas del BCR,M,2026-09,2026-10-07,bcr,si
 reservas,Reservas internacionales netas del BCR,M,2026-10,2026-11-06,bcr,si
-reservas,Reservas internacionales netas del BCR,M,2026-11,2026-12-07,bcr,no
+reservas,Reservas internacionales netas del BCR,M,2026-11,2026-12-07,bcr,si
 reservas,Reservas internacionales netas del BCR,M,2026-12,2027-01-07,bcr,no
 reservas,Reservas internacionales netas del BCR,M,2027-01,2027-02-05,bcr,no
 reservas,Reservas internacionales netas del BCR,M,2027-02,2027-03-05,bcr,no

@@ -356,6 +356,7 @@ fecha,periodo,variable_id,codigo,variable,valor,estado,marca
 2026-08-01,2026-08,18089,1,Reservas Internacionales Netas,5142.45,,
 2026-09-01,2026-09,18089,1,Reservas Internacionales Netas,5031.93,,
 2026-10-01,2026-10,18089,1,Reservas Internacionales Netas,4818.22,,
+2026-11-01,2026-11,18089,1,Reservas Internacionales Netas,4983.44,,
 1997-02-01,1997-02,18090,1.1,Activos de Reserva,,,ND
 1997-03-01,1997-03,18090,1.1,Activos de Reserva,,,ND
 1997-04-01,1997-04,18090,1.1,Activos de Reserva,,,ND
@@ -713,6 +714,7 @@ fecha,periodo,variable_id,codigo,variable,valor,estado,marca
 2026-08-01,2026-08,18090,1.1,Activos de Reserva,5379.64,,
 2026-09-01,2026-09,18090,1.1,Activos de Reserva,5403.74,,
 2026-10-01,2026-10,18090,1.1,Activos de Reserva,5548.25,,
+2026-11-01,2026-11,18090,1.1,Activos de Reserva,5766.79,,
 1997-02-01,1997-02,18091,1.1.1,Reservas en moneda extranjera,,,ND
 1997-03-01,1997-03,18091,1.1.1,Reservas en moneda extranjera,,,ND
 1997-04-01,1997-04,18091,1.1.1,Reservas en moneda extranjera,,,ND
@@ -1070,6 +1072,7 @@ fecha,periodo,variable_id,codigo,variable,valor,estado,marca
 2026-08-01,2026-08,18091,1.1.1,Reservas en moneda extranjera,4856.48,,
 2026-09-01,2026-09,18091,1.1.1,Reservas en moneda extranjera,4907.53,,
 2026-10-01,2026-10,18091,1.1.1,Reservas en moneda extranjera,5069.65,,
+2026-11-01,2026-11,18091,1.1.1,Reservas en moneda extranjera,5309.13,,
 1997-02-01,1997-02,18092,1.1.2,Posición de Reserva en el FMI,,,ND
 1997-03-01,1997-03,18092,1.1.2,Posición de Reserva en el FMI,,,ND
 1997-04-01,1997-04,18092,1.1.2,Posición de Reserva en el FMI,,,ND
@@ -1427,6 +1430,7 @@ fecha,periodo,variable_id,codigo,variable,valor,estado,marca
 2026-08-01,2026-08,18092,1.1.2,Posición de Reserva en el FMI,0,,
 2026-09-01,2026-09,18092,1.1.2,Posición de Reserva en el FMI,0,,
 2026-10-01,2026-10,18092,1.1.2,Posición de Reserva en el FMI,0,,
+2026-11-01,2026-11,18092,1.1.2,Posición de Reserva en el FMI,0,,
 1997-02-01,1997-02,18093,1.1.3,Tenencias de DEG 3/,,,ND
 1997-03-01,1997-03,18093,1.1.3,Tenencias de DEG 3/,,,ND
 1997-04-01,1997-04,18093,1.1.3,Tenencias de DEG 3/,,,ND
@@ -1784,6 +1788,7 @@ fecha,periodo,variable_id,codigo,variable,valor,estado,marca
 2026-08-01,2026-08,18093,1.1.3,Tenencias de DEG 3/,215.1,,
 2026-09-01,2026-09,18093,1.1.3,Tenencias de DEG 3/,213.67,,
 2026-10-01,2026-10,18093,1.1.3,Tenencias de DEG 3/,213.23,,
+2026-11-01,2026-11,18093,1.1.3,Tenencias de DEG 3/,210.87,,
 1997-02-01,1997-02,18094,1.1.4,Oro 1/ 2/ 3/,,,ND
 1997-03-01,1997-03,18094,1.1.4,Oro 1/ 2/ 3/,,,ND
 1997-04-01,1997-04,18094,1.1.4,Oro 1/ 2/ 3/,,,ND
@@ -2141,6 +2146,7 @@ fecha,periodo,variable_id,codigo,variable,valor,estado,marca
 2026-08-01,2026-08,18094,1.1.4,Oro 1/ 2/ 3/,307.54,,
 2026-09-01,2026-09,18094,1.1.4,Oro 1/ 2/ 3/,281.5,,
 2026-10-01,2026-10,18094,1.1.4,Oro 1/ 2/ 3/,263.76,,
+2026-11-01,2026-11,18094,1.1.4,Oro 1/ 2/ 3/,246.24,,
 1997-02-01,1997-02,18095,1.1.5,Valores en tránsito e Intereses devengados por Activos Externos,,,ND
 1997-03-01,1997-03,18095,1.1.5,Valores en tránsito e Intereses devengados por Activos Externos,,,ND
 1997-04-01,1997-04,18095,1.1.5,Valores en tránsito e Intereses devengados por Activos Externos,,,ND
@@ -2498,6 +2504,7 @@ fecha,periodo,variable_id,codigo,variable,valor,estado,marca
 2026-08-01,2026-08,18095,1.1.5,Valores en tránsito e Intereses devengados por Activos Externos,0.52,,
 2026-09-01,2026-09,18095,1.1.5,Valores en tránsito e Intereses devengados por Activos Externos,1.04,,
 2026-10-01,2026-10,18095,1.1.5,Valores en tránsito e Intereses devengados por Activos Externos,1.61,,
+2026-11-01,2026-11,18095,1.1.5,Valores en tránsito e Intereses devengados por Activos Externos,0.55,,
 1997-02-01,1997-02,18096,1.2,PASIVOS EXTERNOS DE CORTO PLAZO,,,ND
 1997-03-01,1997-03,18096,1.2,PASIVOS EXTERNOS DE CORTO PLAZO,,,ND
 1997-04-01,1997-04,18096,1.2,PASIVOS EXTERNOS DE CORTO PLAZO,,,ND
@@ -2855,6 +2862,7 @@ fecha,periodo,variable_id,codigo,variable,valor,estado,marca
 2026-08-01,2026-08,18096,1.2,PASIVOS EXTERNOS DE CORTO PLAZO,237.19,,
 2026-09-01,2026-09,18096,1.2,PASIVOS EXTERNOS DE CORTO PLAZO,371.82,,
 2026-10-01,2026-10,18096,1.2,PASIVOS EXTERNOS DE CORTO PLAZO,730.03,,
+2026-11-01,2026-11,18096,1.2,PASIVOS EXTERNOS DE CORTO PLAZO,783.34,,
 1997-02-01,1997-02,18097,1.2.1,Intereses por Pagar por Pasivos Externos,,,ND
 1997-03-01,1997-03,18097,1.2.1,Intereses por Pagar por Pasivos Externos,,,ND
 1997-04-01,1997-04,18097,1.2.1,Intereses por Pagar por Pasivos Externos,,,ND
@@ -3212,6 +3220,7 @@ fecha,periodo,variable_id,codigo,variable,valor,estado,marca
 2026-08-01,2026-08,18097,1.2.1,Intereses por Pagar por Pasivos Externos,1.51,,
 2026-09-01,2026-09,18097,1.2.1,Intereses por Pagar por Pasivos Externos,2.98,,
 2026-10-01,2026-10,18097,1.2.1,Intereses por Pagar por Pasivos Externos,4.52,,
+2026-11-01,2026-11,18097,1.2.1,Intereses por Pagar por Pasivos Externos,1.54,,
 1997-02-01,1997-02,18098,1.2.2,Intereses por pagar a No Residentes,,,ND
 1997-03-01,1997-03,18098,1.2.2,Intereses por pagar a No Residentes,,,ND
 1997-04-01,1997-04,18098,1.2.2,Intereses por pagar a No Residentes,,,ND
@@ -3569,6 +3578,7 @@ fecha,periodo,variable_id,codigo,variable,valor,estado,marca
 2026-08-01,2026-08,18098,1.2.2,Intereses por pagar a No Residentes,0,,
 2026-09-01,2026-09,18098,1.2.2,Intereses por pagar a No Residentes,0,,
 2026-10-01,2026-10,18098,1.2.2,Intereses por pagar a No Residentes,0,,
+2026-11-01,2026-11,18098,1.2.2,Intereses por pagar a No Residentes,0,,
 1997-02-01,1997-02,18099,1.2.3,Otros Pasivos de Corto Plazo,,,ND
 1997-03-01,1997-03,18099,1.2.3,Otros Pasivos de Corto Plazo,,,ND
 1997-04-01,1997-04,18099,1.2.3,Otros Pasivos de Corto Plazo,,,ND
@@ -3926,3 +3936,4 @@ fecha,periodo,variable_id,codigo,variable,valor,estado,marca
 2026-08-01,2026-08,18099,1.2.3,Otros Pasivos de Corto Plazo,235.68,,
 2026-09-01,2026-09,18099,1.2.3,Otros Pasivos de Corto Plazo,368.84,,
 2026-10-01,2026-10,18099,1.2.3,Otros Pasivos de Corto Plazo,725.51,,
+2026-11-01,2026-11,18099,1.2.3,Otros Pasivos de Corto Plazo,781.81,,

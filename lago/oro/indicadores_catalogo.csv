@@ -23,24 +23,24 @@ ivae_sectores,Actividades financieras y de seguros,var_anual,actividad,IVAE por 
 ivae_sectores,Actividades inmobiliarias,var_anual,actividad,IVAE por actividad,M,%,indice,ranking,ivae,16463,2006-01,2026-09,5.7541,"Variación anual del último mes publicado, serie original."
 ivae_sectores,Servicios profesionales y administrativos,var_anual,actividad,IVAE por actividad,M,%,indice,ranking,ivae,16464,2006-01,2026-09,3.5436,"Variación anual del último mes publicado, serie original."
 ivae_sectores,"Administración pública, enseñanza y salud",var_anual,actividad,IVAE por actividad,M,%,indice,ranking,ivae,16465,2006-01,2026-09,5.9329,"Variación anual del último mes publicado, serie original."
-inflacion,IPC general,var_anual,precios,Inflación al consumidor,M,%,indice,lineas,ipc,7358,2010-12,2026-10,3.9083,IPC base diciembre 2009 = 100 e Índice Subyacente de Inflación (ISI).
-inflacion,IPC general,var_periodo,precios,Inflación al consumidor,M,%,indice,lineas,ipc,7358,2010-01,2026-10,0.5826,IPC base diciembre 2009 = 100 e Índice Subyacente de Inflación (ISI).
-inflacion,IPC general,nivel,precios,Inflación al consumidor,M,Índice,indice,lineas,ipc,7358,2009-12,2026-10,136.39,IPC base diciembre 2009 = 100 e Índice Subyacente de Inflación (ISI).
+inflacion,IPC general,var_anual,precios,Inflación al consumidor,M,%,indice,lineas,ipc,7358,2010-12,2026-11,4.0332,IPC base diciembre 2009 = 100 e Índice Subyacente de Inflación (ISI).
+inflacion,IPC general,var_periodo,precios,Inflación al consumidor,M,%,indice,lineas,ipc,7358,2010-01,2026-11,0.2346,IPC base diciembre 2009 = 100 e Índice Subyacente de Inflación (ISI).
+inflacion,IPC general,nivel,precios,Inflación al consumidor,M,Índice,indice,lineas,ipc,7358,2009-12,2026-11,136.71,IPC base diciembre 2009 = 100 e Índice Subyacente de Inflación (ISI).
 inflacion,Subyacente (ISI),var_anual,precios,Inflación al consumidor,M,%,indice,lineas,isi,17698,2013-01,2026-10,1.6899,IPC base diciembre 2009 = 100 e Índice Subyacente de Inflación (ISI).
 inflacion,Subyacente (ISI),var_periodo,precios,Inflación al consumidor,M,%,indice,lineas,isi,17698,2012-02,2026-10,0.1325,IPC base diciembre 2009 = 100 e Índice Subyacente de Inflación (ISI).
 inflacion,Subyacente (ISI),nivel,precios,Inflación al consumidor,M,Índice,indice,lineas,isi,17698,2012-01,2026-10,120.95,IPC base diciembre 2009 = 100 e Índice Subyacente de Inflación (ISI).
-ipc_divisiones,Alimentos y bebidas no alcohólicas,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7359,2010-12,2026-10,5.0599,Variación anual del último mes publicado.
-ipc_divisiones,Bebidas alcohólicas y tabaco,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7360,2010-12,2026-10,3.043,Variación anual del último mes publicado.
-ipc_divisiones,Prendas de vestir y calzado,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7361,2010-12,2026-10,-1.0478,Variación anual del último mes publicado.
-ipc_divisiones,"Alojamiento, agua, electricidad y gas",var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7362,2010-12,2026-10,2.1409,Variación anual del último mes publicado.
-ipc_divisiones,Muebles y artículos para el hogar,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7363,2010-12,2026-10,0.2675,Variación anual del último mes publicado.
-ipc_divisiones,Salud,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7364,2010-12,2026-10,2.7638,Variación anual del último mes publicado.
-ipc_divisiones,Transporte,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7365,2010-12,2026-10,10.6364,Variación anual del último mes publicado.
-ipc_divisiones,Comunicaciones,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7366,2010-12,2026-10,-0.698,Variación anual del último mes publicado.
-ipc_divisiones,Recreación y cultura,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7367,2010-12,2026-10,3.1966,Variación anual del último mes publicado.
-ipc_divisiones,Educación,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7368,2010-12,2026-10,0.7944,Variación anual del último mes publicado.
-ipc_divisiones,Restaurantes y hoteles,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7369,2010-12,2026-10,4.6084,Variación anual del último mes publicado.
-ipc_divisiones,Bienes y servicios diversos,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7370,2010-12,2026-10,2.258,Variación anual del último mes publicado.
+ipc_divisiones,Alimentos y bebidas no alcohólicas,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7359,2010-12,2026-11,4.729,Variación anual del último mes publicado.
+ipc_divisiones,Bebidas alcohólicas y tabaco,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7360,2010-12,2026-11,2.8418,Variación anual del último mes publicado.
+ipc_divisiones,Prendas de vestir y calzado,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7361,2010-12,2026-11,-0.7694,Variación anual del último mes publicado.
+ipc_divisiones,"Alojamiento, agua, electricidad y gas",var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7362,2010-12,2026-11,2.3472,Variación anual del último mes publicado.
+ipc_divisiones,Muebles y artículos para el hogar,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7363,2010-12,2026-11,0.4901,Variación anual del último mes publicado.
+ipc_divisiones,Salud,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7364,2010-12,2026-11,2.4597,Variación anual del último mes publicado.
+ipc_divisiones,Transporte,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7365,2010-12,2026-11,12.3391,Variación anual del último mes publicado.
+ipc_divisiones,Comunicaciones,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7366,2010-12,2026-11,-0.5859,Variación anual del último mes publicado.
+ipc_divisiones,Recreación y cultura,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7367,2010-12,2026-11,3.4306,Variación anual del último mes publicado.
+ipc_divisiones,Educación,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7368,2010-12,2026-11,0.7944,Variación anual del último mes publicado.
+ipc_divisiones,Restaurantes y hoteles,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7369,2010-12,2026-11,4.4974,Variación anual del último mes publicado.
+ipc_divisiones,Bienes y servicios diversos,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7370,2010-12,2026-11,2.4243,Variación anual del último mes publicado.
 ipp,IPP general,var_anual,precios,Inflación al productor,M,%,indice,lineas,ipp,7371,2010-12,2026-10,4.0444,"Índice de Precios al Productor (IPP), base diciembre 2009 = 100."
 ipp,IPP general,var_periodo,precios,Inflación al productor,M,%,indice,lineas,ipp,7371,2010-01,2026-10,0.1997,"Índice de Precios al Productor (IPP), base diciembre 2009 = 100."
 ipp,IPP general,nivel,precios,Inflación al productor,M,Índice,indice,lineas,ipp,7371,2009-12,2026-10,140.46,"Índice de Precios al Productor (IPP), base diciembre 2009 = 100."
@@ -82,9 +82,9 @@ pii_activos_pasivos,Activos,nivel,externo,Activos y pasivos externos,T,Millones 
 pii_activos_pasivos,Activos,pct_pib,externo,Activos y pasivos externos,T,% del PIB,saldo,lineas,pii,8764,2005-T4,2026-T2,53.2505,Las dos caras de la posición de inversión internacional.
 pii_activos_pasivos,Pasivos,nivel,externo,Activos y pasivos externos,T,Millones de US$,saldo,lineas,pii,8784,2002-T1,2026-T2,42001.65,Las dos caras de la posición de inversión internacional.
 pii_activos_pasivos,Pasivos,pct_pib,externo,Activos y pasivos externos,T,% del PIB,saldo,lineas,pii,8784,2005-T4,2026-T2,109.8488,Las dos caras de la posición de inversión internacional.
-reservas,Reservas internacionales netas,nivel,externo,Reservas internacionales netas,M,Millones de US$,saldo,lineas,reservas,18089,1997-12,2026-10,4818.22,"Activos de reserva del BCR menos sus pasivos externos de corto plazo, a fin de mes."
+reservas,Reservas internacionales netas,nivel,externo,Reservas internacionales netas,M,Millones de US$,saldo,lineas,reservas,18089,1997-12,2026-11,4983.44,"Activos de reserva del BCR menos sus pasivos externos de corto plazo, a fin de mes."
 reservas,Reservas internacionales netas,meses_importacion,externo,Reservas internacionales netas,M,Meses de importación de mercancías,saldo,lineas,reservas,18089,1997-12,2026-10,2.9707,"Activos de reserva del BCR menos sus pasivos externos de corto plazo, a fin de mes."
-reservas,Reservas internacionales netas,var_anual,externo,Reservas internacionales netas,M,%,saldo,lineas,reservas,18089,1998-12,2026-10,3.623,"Activos de reserva del BCR menos sus pasivos externos de corto plazo, a fin de mes."
+reservas,Reservas internacionales netas,var_anual,externo,Reservas internacionales netas,M,%,saldo,lineas,reservas,18089,1998-12,2026-11,10.2843,"Activos de reserva del BCR menos sus pasivos externos de corto plazo, a fin de mes."
 viajes,Ingresos por viajes (crédito),suma_anual,turismo,Ingresos y gastos por viajes,T,"Millones de US$, suma de 4 trimestres",flujo,lineas,balanza_pagos,15195,1999-T4,2026-T2,3941.61,"Balanza de pagos, servicios de viajes: el crédito es lo que gastan en el país los visitantes no residentes; el débito, lo que gastan fuera los residentes."
 viajes,Ingresos por viajes (crédito),nivel,turismo,Ingresos y gastos por viajes,T,Millones de US$,flujo,lineas,balanza_pagos,15195,1999-T1,2026-T2,1263.75,"Balanza de pagos, servicios de viajes: el crédito es lo que gastan en el país los visitantes no residentes; el débito, lo que gastan fuera los residentes."
 viajes,Ingresos por viajes (crédito),var_anual,turismo,Ingresos y gastos por viajes,T,%,flujo,lineas,balanza_pagos,15195,2000-T1,2026-T2,10.1058,"Balanza de pagos, servicios de viajes: el crédito es lo que gastan en el país los visitantes no residentes; el débito, lo que gastan fuera los residentes."

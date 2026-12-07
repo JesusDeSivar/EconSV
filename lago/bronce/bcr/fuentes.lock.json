@@ -56,15 +56,15 @@
   "ipc": {
    "url": "https://estadisticas.bcr.gob.sv/serie/indice-de-precios-al-consumidor-ipc",
    "archivo": "ipc.json",
-   "sha256": "b2cc6f1dae876bf2c9d72488e4391fd1e6e07d21369f3ffc753039feb43b18db",
-   "bytes": 30215,
+   "sha256": "a6f729db3e654f29c622b472da91ea40d858d8be351a9cb6144698019fbb9b57",
+   "bytes": 30334,
    "modo": "tabla",
    "variables": 13,
-   "periodos": 214,
-   "observaciones": 2639,
+   "periodos": 215,
+   "observaciones": 2652,
    "desde": "2009-12",
-   "hasta": "2026-10",
-   "tomado": "2026-11-12"
+   "hasta": "2026-11",
+   "tomado": "2026-12-07"
   },
   "ipp": {
    "url": "https://estadisticas.bcr.gob.sv/serie/indice-de-precios-al-productor-ipp",
@@ -225,15 +225,15 @@
   "reservas": {
    "url": "https://estadisticas.bcr.gob.sv/serie/reservas-internacionales-netas-bcr",
    "archivo": "reservas.json",
-   "sha256": "abf0483e67ff3d5c4cd059a7a84eda8692d976900968e1b123d3a0d86bfdb0be",
-   "bytes": 59278,
+   "sha256": "89fc67ddeb71657e8010e9dd2e4cee305d806602c57079fec0e1cbcc59c1ed27",
+   "bytes": 59446,
    "modo": "grafica",
    "variables": 11,
-   "periodos": 358,
-   "observaciones": 3817,
+   "periodos": 359,
+   "observaciones": 3828,
    "desde": "1997-12",
-   "hasta": "2026-10",
-   "tomado": "2026-11-12"
+   "hasta": "2026-11",
+   "tomado": "2026-12-07"
   }
  }
 }
