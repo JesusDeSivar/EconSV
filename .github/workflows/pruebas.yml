@@ -30,3 +30,5 @@ jobs:
           node --check sitio/app.js
       - name: El script de Google Sheets, con el lago del repositorio
         run: node pruebas/prueba_sheets.js
+      - name: El resumen de la mañana en Gmail, con el lago del repositorio
+        run: node pruebas/prueba_gmail.js

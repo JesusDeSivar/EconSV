@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<base target="_blank">
+<style>
+:root {
+  color-scheme: light;
+  --plano: #f9f9f7; --sup: #fcfcfb; --tinta: #0b0b0b; --tinta2: #52514e; --muda: #6b6a66;
+  --rejilla: #e1e0d9; --lavado: #f2f2ee; --s1: #2a78d6; --marca: #1c5cab; --boton: #1c5cab; --sobre-boton: #ffffff;
+  --enlace: #184f95; --sombra: 0 1px 2px rgba(11, 11, 11, 0.05);
+  --fuente: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --plano: #0d0d0d; --sup: #1a1a19; --tinta: #f0efec; --tinta2: #c3c2b7; --muda: #9c9a93;
+    --rejilla: #2c2c2a; --lavado: #222220; --s1: #3987e5; --marca: #3987e5; --boton: #2f6fc0; --sobre-boton: #ffffff;
+    --enlace: #86b6ef; --sombra: none;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--plano); color: var(--tinta); font: 16px/1.5 var(--fuente); }
+a { color: var(--enlace); text-underline-offset: 2px; }
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid var(--s1); outline-offset: 2px; border-radius: 4px; }
+button { font: inherit; }
+.ancho { max-width: 1200px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+.cab { background: var(--sup); border-bottom: 1px solid var(--rejilla); }
+.cab .ancho { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 24px; padding-top: 6px; padding-bottom: 6px; }
+.marca { display: flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 700; font-size: 18px; color: var(--tinta); text-decoration: none; }
+.marca svg rect { fill: var(--marca); }
+.marca span { font-weight: 400; color: var(--tinta2); }
+.cab nav { display: flex; flex-wrap: wrap; gap: 0 20px; font-size: 15px; }
+.cab nav a { color: var(--tinta2); text-decoration: none; padding: 10px 0; }
+.cab nav a:hover { color: var(--tinta); text-decoration: underline; }
+main { padding-top: 32px; padding-bottom: 64px; display: flex; flex-direction: column; gap: 40px; }
+.intro { display: flex; flex-direction: column; gap: 8px; }
+.kicker { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; color: var(--tinta2); }
+h1 { margin: 0; font-size: 34px; line-height: 1.15; letter-spacing: -0.01em; max-width: 900px; }
+.bajada { margin: 0; max-width: 720px; font-size: 17px; color: var(--tinta2); }
+.aviso { margin: 0; padding: 12px 16px; border-radius: 10px; background: var(--lavado); max-width: 720px; }
+section { display: flex; flex-direction: column; gap: 16px; }
+.titulo-sec { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
+h2 { margin: 0; font-size: 22px; }
+h3 { margin: 0; font-size: 16px; }
+.nota-sec { margin: 0; font-size: 14px; color: var(--muda); }
+.fila { display: flex; flex-wrap: wrap; gap: 16px; }
+.caja { background: var(--sup); border: 1px solid var(--rejilla); border-radius: 12px; box-shadow: var(--sombra); }
+.cifra { flex: 1 1 320px; min-width: 0; padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+.cifra h3 { font-size: 14px; font-weight: 600; color: var(--tinta2); }
+.valor { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.valor b { font-size: 38px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.valor span, .cifra .delta2 { font-size: 15px; color: var(--tinta2); }
+.chispa { display: block; width: 100%; height: 56px; overflow: visible; }
+.chispa polyline { fill: none; stroke: var(--s1); stroke-width: 2px; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.extremos { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; color: var(--muda); }
+.cifra p { margin: 0; font-size: 15px; }
+.cifra .medios { font-size: 14px; color: var(--tinta2); }
+.viene { flex: 1 1 320px; min-width: 0; padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+.viene h3 { font-size: 14px; font-weight: 600; color: var(--tinta2); }
+.viene ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; font-size: 15px; }
+.viene li { display: flex; gap: 14px; }
+.viene .cuando { flex: none; width: 84px; font-weight: 700; }
+.viene .estado { color: var(--muda); }
+.acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.cuenta { font-size: 15px; color: var(--tinta2); font-variant-numeric: tabular-nums; }
+.boton { min-height: 44px; padding: 0 20px; border-radius: 8px; border: 0; background: var(--boton); color: var(--sobre-boton); font-weight: 600; cursor: pointer; }
+.boton[disabled] { opacity: 0.6; cursor: progress; }
+.boton.sec { background: transparent; color: var(--tinta); border: 1px solid var(--rejilla); }
+#estado { margin: 0; font-size: 14px; color: var(--tinta2); min-height: 21px; }
+.cols { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px; }
+.principal { flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+aside { flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+aside .caja { padding: 18px 20px; display: flex; flex-direction: column; gap: 8px; }
+aside p { margin: 0; font-size: 15px; color: var(--tinta2); }
+.seccion { overflow: hidden; }
+.seccion > header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 12px 20px; background: var(--lavado); border-bottom: 1px solid var(--rejilla); }
+.seccion > header span { font-size: 13px; color: var(--muda); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.notas { list-style: none; margin: 0; padding: 4px 0; }
+.notas li { display: flex; align-items: flex-start; gap: 2px; padding: 4px 20px 6px 6px; }
+.notas label { flex: none; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+.notas input { width: 20px; height: 20px; margin: 0; accent-color: var(--marca); cursor: pointer; }
+.notas .texto { min-width: 0; padding-top: 10px; display: flex; flex-direction: column; gap: 2px; }
+.notas .tit { color: var(--tinta); font-weight: 600; line-height: 1.35; text-decoration: none; overflow-wrap: anywhere; }
+.notas .tit:hover { text-decoration: underline; }
+.notas .meta { font-size: 13px; color: var(--muda); }
+.notas li.fuera .tit { color: var(--muda); text-decoration: line-through; }
+details { border-top: 1px solid var(--rejilla); }
+summary { cursor: pointer; padding: 12px 20px; font-size: 14px; color: var(--enlace); min-height: 44px; }
+@media (max-width: 600px) {
+  .ancho { padding-left: 16px; padding-right: 16px; }
+  h1 { font-size: 27px; }
+  .notas li { padding-right: 14px; }
+  .seccion > header, summary { padding-left: 14px; padding-right: 14px; }
+}
+</style>
+</head>
+<body>
+<header class="cab"><div class="ancho">
+<a class="marca" id="marca"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26"><rect width="26" height="26" rx="6"></rect><polyline points="4,14 9,14 11.5,8 15,19 17.5,12 22,12" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"></polyline></svg>EconSV <span>Hoy</span></a>
+<nav aria-label="EconSV"><a id="ir-sitio">El sitio</a><a id="ir-noticias">Edición completa</a></nav>
+</div></header>
+<main class="ancho" id="vista"></main>
+<script>
+const D = <?!= datos ?>;
+(function () {
+  "use strict";
+  const NS = "http://www.w3.org/2000/svg";
+  const vista = document.getElementById("vista");
+  const elegidas = new Set();
+  const propuestas = new Set();
+  D.secciones.forEach((s) => s.notas.forEach((n) => { if (n.propuesta) { elegidas.add(n.url); propuestas.add(n.url); } }));
+  const segura = (u) => (/^https?:\/\//i.test(u || "") ? u : null);
+
+  // h("p", {class: "x"}, "texto", otroNodo): los textos entran como nodos de texto, nunca como HTML
+  function h(tag, attrs, ...hijos) {
+    const e = document.createElement(tag);
+    Object.entries(attrs || {}).forEach(([k, v]) => {
+      if (v == null || v === false) return;
+      if (k === "class") e.className = v;
+      else if (k === "href") { const u = segura(v); if (u) e.setAttribute("href", u); }
+      else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+      else e.setAttribute(k, v === true ? "" : v);
+    });
+    hijos.flat(Infinity).forEach((x) => { if (x != null && x !== false) e.append(x instanceof Node ? x : document.createTextNode(String(x))); });
+    return e;
+  }
+
+  document.getElementById("marca").setAttribute("href", D.sitio);
+  document.getElementById("ir-sitio").setAttribute("href", D.sitio);
+  document.getElementById("ir-noticias").setAttribute("href", D.sitio + "#noticias");
+
+  function chispa(c) {
+    const xs = c.serie, lo = Math.min(...xs), hi = Math.max(...xs), r = hi - lo || 1;
+    const svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("class", "chispa"); svg.setAttribute("viewBox", "0 0 200 48"); svg.setAttribute("preserveAspectRatio", "none");
+    svg.setAttribute("role", "img"); svg.setAttribute("aria-label", c.aria);
+    const pl = document.createElementNS(NS, "polyline");
+    pl.setAttribute("points", xs.map((v, i) => (i * 200 / (xs.length - 1)).toFixed(1) + "," + (44 - (v - lo) / r * 40).toFixed(1)).join(" "));
+    svg.append(pl);
+    return svg;
+  }
+
+  function tarjeta(c) {
+    const medios = c.noticias.length ? h("p", { class: "medios" }, "En las noticias: ",
+      c.noticias.map((x, i) => [i ? " · " : "", h("a", { href: x.url, title: x.titular, rel: "noopener" }, x.fuente)])) : null;
+    return h("article", { class: "caja cifra" },
+      h("h3", {}, c.nombre + " · " + c.periodo),
+      h("div", { class: "valor" }, h("b", {}, c.cifra), h("span", {}, [c.contexto, c.delta].filter(Boolean).join(" · "))),
+      chispa(c),
+      h("div", { class: "extremos" }, h("span", {}, c.desde), h("span", {}, c.hasta)),
+      c.delta2 ? h("p", { class: "delta2" }, c.delta2) : null,
+      (c.frase || c.ranking) ? h("p", {}, [c.frase, c.ranking].filter(Boolean).join(" ")) : null,
+      medios);
+  }
+
+  function viene() {
+    return h("article", { class: "caja viene" },
+      h("h3", {}, "Lo que viene"),
+      D.proximas.length ? h("ul", {}, D.proximas.map((q) => h("li", {},
+        h("span", { class: "cuando" }, q.cuando),
+        h("span", {}, q.texto, q.atrasada ? h("span", { class: "estado" }, " · atrasado") : null,
+          q.estimada ? h("span", { class: "estado" }, " · fecha estimada") : null))))
+        : h("p", { class: "nota-sec" }, "El calendario del BCR no anuncia nada por ahora."),
+      h("a", { href: D.sitio + "#calendario", rel: "noopener" }, "Calendario completo"));
+  }
+
+  const contador = h("span", { class: "cuenta" });
+  const estado = h("p", { id: "estado", role: "status", "aria-live": "polite" });
+  const cambios = h("p", {});
+  const porSeccion = [];
+
+  function nota(n, s) {
+    const li = h("li", {});
+    const caja = h("input", { type: "checkbox", "aria-label": "Incluir en el borrador: " + n.titular });
+    caja.checked = elegidas.has(n.url);
+    li.classList.toggle("fuera", !caja.checked && n.propuesta);
+    caja.addEventListener("change", () => {
+      if (caja.checked) elegidas.add(n.url); else elegidas.delete(n.url);
+      li.classList.toggle("fuera", !caja.checked && n.propuesta);
+      contar();
+    });
+    li.append(h("label", {}, caja), h("div", { class: "texto" },
+      h("a", { class: "tit", href: n.url, rel: "noopener" }, n.titular),
+      h("span", { class: "meta" }, n.fuente + (n.hora ? " · " + n.hora : ""))));
+    return li;
+  }
+
+  function seccion(s) {
+    const cuenta = h("span", {});
+    porSeccion.push({ s, cuenta });
+    const suyas = s.notas.filter((n) => n.propuesta), otras = s.notas.filter((n) => !n.propuesta);
+    return h("div", { class: "caja seccion" },
+      h("header", {}, h("h3", {}, s.nombre), cuenta),
+      suyas.length ? h("ul", { class: "notas" }, suyas.map((n) => nota(n, s))) : null,
+      otras.length ? h("details", {}, h("summary", {}, "Ver " + otras.length + (otras.length === 1 ? " nota más" : " notas más")),
+        h("ul", { class: "notas" }, otras.map((n) => nota(n, s)))) : null);
+  }
+
+  function contar() {
+    contador.textContent = elegidas.size + (elegidas.size === 1 ? " nota" : " notas") + " en el borrador";
+    porSeccion.forEach(({ s, cuenta }) => {
+      const k = s.notas.filter((n) => elegidas.has(n.url)).length;
+      cuenta.textContent = k + " en el borrador";
+    });
+    const quitadas = [...propuestas].filter((u) => !elegidas.has(u)).length;
+    const agregadas = [...elegidas].filter((u) => !propuestas.has(u)).length;
+    cambios.textContent = !quitadas && !agregadas ? "Aún no cambias nada del borrador propuesto."
+      : [quitadas ? "Quitaste " + quitadas : "", agregadas ? (quitadas ? "agregaste " : "Agregaste ") + agregadas : ""].filter(Boolean).join(" y ") + ".";
+  }
+
+  function texto() {
+    return D.secciones.map((s) => {
+      const van = s.notas.filter((n) => elegidas.has(n.url)).sort((a, b) => a.orden - b.orden);
+      return van.length ? s.nombre.toUpperCase() + "\n" + van.map((n) => "• " + n.titular + " (" + n.fuente + ")\n  " + n.url).join("\n") : "";
+    }).filter(Boolean).join("\n\n");
+  }
+
+  function copiar() {
+    const t = texto();
+    const listo = () => { estado.textContent = "Copiado: " + elegidas.size + " notas, listas para pegar."; };
+    const aMano = () => {
+      const area = h("textarea", { "aria-hidden": "true", style: "position:fixed;left:-9999px" });
+      area.value = t; document.body.append(area); area.select();
+      let ok = false; try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      area.remove();
+      if (ok) listo(); else estado.textContent = "El navegador no dejó copiar. Usa «Crear borrador en Gmail».";
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(listo, aMano); else aMano();
+  }
+
+  function crear(boton) {
+    if (!elegidas.size) { estado.textContent = "Marca al menos una nota."; return; }
+    if (!(window.google && google.script && google.script.run)) { estado.textContent = "Esta vista no está conectada a Gmail."; return; }
+    boton.disabled = true;
+    estado.textContent = "Creando el borrador en Gmail…";
+    google.script.run
+      .withSuccessHandler((r) => {
+        boton.disabled = false;
+        estado.replaceChildren(h("span", {}, "Listo: borrador con " + r.notas + (r.notas === 1 ? " nota" : " notas") + " en Gmail. ",
+          h("a", { href: r.gmail, rel: "noopener" }, "Abrir borradores"),
+          r.registro ? [" · ", h("a", { href: r.registro, rel: "noopener" }, "Ver tu hoja de elecciones")] : null));
+      })
+      .withFailureHandler((e) => { boton.disabled = false; estado.textContent = "No se pudo crear el borrador: " + (e && e.message ? e.message : e); })
+      .crearBorrador({ edicion: D.edicion, urls: [...elegidas] });
+  }
+
+  const botonGmail = h("button", { type: "button", class: "boton", onclick: (ev) => crear(ev.currentTarget) }, "Crear borrador en Gmail");
+
+  vista.append(
+    h("div", { class: "intro" },
+      h("p", { class: "kicker" }, D.fechaLarga.toUpperCase()),
+      h("h1", {}, D.titular),
+      h("p", { class: "bajada" }, "Lo que llegó del BCR desde el último resumen, lo que viene en su calendario y el borrador de tu reporte."),
+      D.edicionDeHoy ? null : h("p", { class: "aviso" }, "La edición de hoy aún no sale; abajo está la del " + D.edicionLarga + ".")),
+    h("section", { "aria-labelledby": "bcr" },
+      h("div", { class: "titulo-sec" }, h("h2", { id: "bcr" }, "Lo que publicó el BCR"), h("p", { class: "nota-sec" }, "Cifras del Banco Central de Reserva")),
+      h("div", { class: "fila" },
+        D.cifras.length ? D.cifras.map(tarjeta)
+          : h("article", { class: "caja viene" }, h("h3", {}, "Sin cifras nuevas"), h("p", { class: "nota-sec" }, "No llegaron cifras nuevas del BCR desde el último resumen.")),
+        viene())),
+    h("section", { "aria-labelledby": "borrador" },
+      h("div", { class: "titulo-sec" },
+        h("div", { style: "display:flex;flex-direction:column;gap:4px;max-width:680px" },
+          h("h2", { id: "borrador" }, "Borrador del reporte"),
+          h("p", { class: "nota-sec" }, "Las notas de mayor puntaje de cada sección, en el orden de la edición. Desmarca las que no van y agrega las que falten.")),
+        h("div", { class: "acciones" }, contador, botonGmail,
+          h("button", { type: "button", class: "boton sec", onclick: copiar }, "Copiar"))),
+      estado,
+      h("div", { class: "cols" },
+        h("div", { class: "principal" }, D.secciones.length ? D.secciones.map(seccion) : h("p", { class: "nota-sec" }, "La edición no trae notas.")),
+        h("aside", { "aria-label": "Sobre el borrador" },
+          h("div", { class: "caja" }, h("h3", {}, "Tus elecciones"), cambios,
+            h("p", {}, "Al crear el borrador se anota, en tu hoja privada «EconSV — mis elecciones», qué notas propuso y cuáles dejaste. Nunca entra al repositorio público."),
+            D.registro ? h("a", { href: D.registro, rel: "noopener" }, "Abrir tu hoja") : null),
+          h("div", { class: "caja" }, h("h3", {}, "Cómo se eligió"),
+            h("p", {}, "En lo nacional, un modelo de lenguaje lee cada nota con el criterio de tu reporte y le da un puntaje de 0 a 100; en lo internacional mandan el medio y el tema. La misma historia en dos medios cuenta una vez.")),
+          h("div", { class: "caja" }, h("h3", {}, "La edición completa"),
+            h("p", {}, D.totalNotas + " notas en la edición del " + D.edicionLarga + "."),
+            h("a", { href: D.sitio + "#noticias", rel: "noopener" }, "Verla en el sitio")))))
+  );
+  contar();
+})();
+</script>
+</body>
+</html>

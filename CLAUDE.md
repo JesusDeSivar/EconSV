@@ -94,14 +94,21 @@ else. If you are that session:
 
 ## What reads the gold layer from outside
 
-`lago/oro/indicadores.csv` and `lago/oro/indicadores_catalogo.csv` are read straight from `main` by
-the Apps Script in `integraciones/google_sheets/` (through raw.githubusercontent.com), and people keep
-that script pasted in their own spreadsheets. So the column names of those two files, of
-`lago/plata/calendario.csv` and of `lago/oro/noticias/<day>.csv` are a contract: add columns at the
-end if you must, never rename or reorder them without changing `EconSV.gs` and saying so.
-`node pruebas/prueba_sheets.js` runs that script against the lake in the repo with a strict stand-in
-for the sheet. Text that comes from outside (headlines, names) must land in columns set to plain text
-before writing, so nothing fetched can run as a formula.
+`lago/oro/indicadores.csv` and `lago/oro/indicadores_catalogo.csv` are read straight from `main`
+(through raw.githubusercontent.com) by two Apps Scripts that people keep pasted in their own Google
+projects: `integraciones/google_sheets/EconSV.gs` and `integraciones/gmail/Resumen.gs`. So the column
+names of those two files, of `lago/plata/calendario.csv` and of `lago/oro/noticias/<day>.csv` are a
+contract: add columns at the end if you must, never rename or reorder them without changing both
+scripts and saying so. `node pruebas/prueba_sheets.js` and `node pruebas/prueba_gmail.js` run them
+against the lake in the repo with strict stand-ins for Google. Text that comes from outside (headlines,
+names) must land in columns set to plain text before writing, so nothing fetched can run as a formula.
+
+The Gmail script (the morning email at 7:15, the «Hoy» web app, a button that leaves the report as a
+Gmail draft) also names keys: `CIFRAS` maps each BCR series to the indicator, line and view of its
+card on the site's front page (`portada = true`), and `NOMBRES` names each calendar series. If the
+catalogue renames one, `prueba_gmail.js` says which. Like the site, it takes the notes' order from
+`puntaje` and `orden` and does not re-derive it. It logs which notes the draft proposed and which the
+owner kept to a sheet in the owner's own Drive: that log never comes into this repository.
 
 ## The news taste: which notes enter, and in what order
 
@@ -244,6 +251,10 @@ scheduled tasks: they follow their own prompts. Delete each item once it is sett
    the words filed as national stays national with puntaje 0 (a World Bank global-poverty note from a
    Salvadoran outlet ends under Fiscales' «Más notas»). A fourth code, I, could move it abroad. Careful:
    the gate fails if a note that names El Salvador lands in an international category.
-3. **Running the gate on Windows.** `verificar.py` decodes its child processes with the locale code
+3. **The Gmail app has not run inside Google yet** (2026-12-08: built and tested only with
+   `prueba_gmail.js` and a browser). Once the owner installs it, check that the 7:15 email arrives
+   once, that «Crear borrador en Gmail» leaves a draft that Gmail renders well, and that the private
+   sheet fills.
+4. **Running the gate on Windows.** `verificar.py` decodes its child processes with the locale code
    page and crashes on UTF-8 output unless run with `PYTHONUTF8=1`; it also needs `requests` and, in a
    fresh virtualenv, `tzdata`. GitHub's Linux runners and the cloud tasks are not affected.

@@ -23,6 +23,11 @@ Estados Unidos.
 **En Google Sheets.** [`integraciones/google_sheets`](integraciones/google_sheets) tiene un script de
 Apps Script que trae la capa oro a una hoja de cálculo y la mantiene al día.
 
+**En Gmail.** [`integraciones/gmail`](integraciones/gmail) es una aplicación web de Apps Script, solo
+para quien la instala. Cada mañana hacia las 7:15 envía un correo con lo que publicó el BCR desde el
+anterior, lo que viene en su calendario y el borrador del reporte de noticias. Su página permite
+ajustar ese borrador y dejarlo en Gmail, listo para enviar.
+
 Cada gráfica ofrece varias vistas (nivel, variación anual o del período, suma de 12 meses o 4
 trimestres, % del PIB), su tabla y su descarga.
 
@@ -85,7 +90,8 @@ tuberias/verificar.py           la compuerta
 tuberias/sitio.py               el lago → sitio/datos/
 sitio/                          index.html, app.js, estilo.css (sin bibliotecas externas)
 integraciones/google_sheets/    el script de Apps Script que lleva la capa oro a Google Sheets
-pruebas/                        pruebas sin red (Python) y prueba_sheets.js (Node) para ese script
+integraciones/gmail/            el resumen de la mañana: correo, página «Hoy» y borrador en Gmail
+pruebas/                        pruebas sin red (Python); prueba_sheets.js y prueba_gmail.js (Node) para los scripts
 ```
 
 Reglas que sostienen las cifras:
@@ -125,6 +131,7 @@ python tuberias/noticias.py                   # el resumen de noticias
 python tuberias/verificar.py                  # la compuerta
 python -m unittest discover -s pruebas        # pruebas sin red
 node pruebas/prueba_sheets.js                 # el script de Google Sheets, con el lago del repositorio
+node pruebas/prueba_gmail.js                  # el resumen de la mañana en Gmail, igual
 
 python tuberias/sitio.py                      # arma sitio/datos/
 python -m http.server --directory sitio 8000  # y se ve en http://localhost:8000
