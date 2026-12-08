@@ -238,8 +238,8 @@ scheduled tasks: they follow their own prompts. Delete each item once it is sett
 
 1. **The next few mornings.** The first scored run (2026-12-08) went through: 111 notes of three
    editions scored at the first try, gate 21 of 21, pushed. From now on each run should score only
-   that day's new notes (a few dozen), not the whole window again. If a day's run did not score, its edition went out with the rules: see why in its
-   log. The owner judges the order against his own reports; his picks never come into this repository.
+   that day's new notes (a few dozen), not the whole window again. If a day's run did not score, its
+   edition went out with the rules: see why in its log. The owner judges the order against his own reports; his picks never come into this repository.
 2. **Open idea: an «international» section.** Today `X` means «not in the national part», and a note
    the words filed as national stays national with puntaje 0 (a World Bank global-poverty note from a
    Salvadoran outlet ends under Fiscales' «Más notas»). A fourth code, I, could move it abroad. Careful:
