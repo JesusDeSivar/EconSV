@@ -751,6 +751,17 @@ class ElMundo(unittest.TestCase):
         self.assertEqual(notas[0][2].strftime("%Y-%m-%d %H:%M"), "2026-11-09 04:50")
         self.assertEqual(notas[1][2].strftime("%Y-%m-%d %H:%M"), "2026-11-12 12:07")
 
+    def test_comillas_sin_escapar_en_el_title(self):
+        # así lo publicó el medio el 2026-12-08: el atributo daba «El Salvador llevará una», y
+        # «"El país no ha cambiado…"» daba un titular vacío y la nota se perdía
+        portada = '''<article><div class="article-title"><a href="https://diario.elmundo.sv/politica/sica" title="El Salvador llevará una "agenda pragmática" cuando asuma la presidencia del SICA">El Salvador llevará una "agenda pragmática" cuando asuma la presidencia del SICA</a></div>
+          <div class="article-date"> lunes 7, diciembre 2026 - 6:10 p. m. </div></article>
+          <article><div class="article-title"><a href="https://diario.elmundo.sv/politica/cita" title=""El país no ha cambiado"">"El país no ha cambiado"</a></div>
+          <div class="article-date"> lunes 7, diciembre 2026 - 5:00 p. m. </div></article>'''
+        self.assertEqual([t for _, t, _ in noticias.portada_elmundo(portada)],
+                         ['El Salvador llevará una "agenda pragmática" cuando asuma la presidencia del SICA',
+                          '"El país no ha cambiado"'])
+
     def test_fechas(self):
         self.assertEqual(noticias.fecha_elmundo("jueves 12, noviembre 2026 - 5:47 p. m.").hour, 17)
         self.assertEqual(noticias.fecha_elmundo("jueves 12, noviembre 2026 - 12:30 a. m.").hour, 0)

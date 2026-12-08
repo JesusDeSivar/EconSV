@@ -633,10 +633,12 @@ def fecha_elmundo(x):
 
 
 def portada_elmundo(pagina):
-    """Las notas que lista una sección de diario.elmundo.sv: (url, titular, fecha)."""
+    """Las notas que lista una sección de diario.elmundo.sv: (url, titular, fecha). El titular sale del
+    texto del enlace, no de su atributo `title`: el medio escribe ahí las comillas sin escapar
+    (title="… una "agenda pragmática" cuando…"), y el atributo se corta en la primera."""
     out = []
     for art in re.findall(r"<article[\s\S]*?</article>", pagina):
-        m = re.search(r'class="article-title">\s*<a\s+href="([^"]+)"\s+title="([^"]*)"', art)
+        m = re.search(r'class="article-title">\s*<a\s+href="([^"]+)"[^>]*>([\s\S]*?)</a>', art)
         d = re.search(r'class="article-date">\s*([^<]+?)\s*<', art)
         if m:
             out.append((m.group(1), sin_html(m.group(2)), fecha_elmundo(d.group(1)) if d else None))
