@@ -13,7 +13,8 @@ Qué revisa:
   calendario  cada serie tiene un próximo período con fecha esperada
   noticias    categorías válidas, sin texto largo, y ninguna nota que mencione El Salvador en una
               categoría internacional; ningún medio de
-              [medios] fuera, y `orden` de 1 en adelante en cada (edición, categoría)
+              [medios] fuera, y `orden` de 1 en adelante en cada (edición, categoría); los puntajes del
+              modelo (noticias_modelo.csv), uno por nota, de 0 a 100, con sección F, N o X
 
 Las cifras del BCR vienen redondeadas, así que una suma de n de ellas puede diferir medio último
 decimal por cada una solo por redondeo: la tolerancia de una identidad es (n + 1) medios decimales.
@@ -149,6 +150,20 @@ def main():
              not (vetadas or mal_orden),
              f"{len(lugares)} subsecciones" if not (vetadas or mal_orden)
              else "; ".join(filter(None, [", ".join(vetadas), "orden roto en " + ", ".join(mal_orden[:4]) if mal_orden else ""])))
+
+    p = rutas.PLATA / "noticias_modelo.csv"
+    if p.exists():
+        import noticias
+        with open(p, encoding="utf-8", newline="") as fh:
+            lector = csv.DictReader(fh)
+            filas, columnas = list(lector), lector.fieldnames
+        ids = [r["id"] for r in filas]
+        malas = [r["id"] for r in filas if not r["puntaje"].isdigit() or int(r["puntaje"]) > 100
+                 or r["seccion"] not in noticias.SECCIONES or not r["modelo"]]
+        paso("noticias: los puntajes del modelo, uno por nota, de 0 a 100 y con sección F, N o X",
+             columnas == noticias.COL_MODELO and len(set(ids)) == len(ids) and not malas,
+             f"{len(filas)} notas puntuadas" if columnas == noticias.COL_MODELO and len(set(ids)) == len(ids) and not malas
+             else f"columnas {columnas}; {len(ids) - len(set(ids))} repetidas; mal: {', '.join(malas[:4])}")
 
     print(f"\n{n - len(fallas)} de {n} revisiones pasan" + ("" if not fallas else "; fallan: " + "; ".join(fallas)))
     sys.exit(1 if fallas else 0)

@@ -7,6 +7,9 @@
                                                       (después de cambiar una lista, un peso o un tema)
     python tuberias/noticias.py excel                 escribe el Excel de la última edición
     python tuberias/noticias.py excel --edicion 2026-11-12 --destino resumen.xlsx
+    python tuberias/noticias.py pendientes --destino p.csv   las notas nacionales que el modelo aún no puntuó
+    python tuberias/noticias.py puntuar s.csv --modelo M     guarda sus puntajes (id,puntaje,sección) y vuelve
+                                                             a priorizar la base
 
 Las fuentes y las palabras están en catalogo/noticias_fuentes.toml. De cada nota se guarda solo lo que
 su medio publica en su feed —titular, extracto, fecha y enlace—, nunca el texto completo.
@@ -14,12 +17,15 @@ su medio publica en su feed —titular, extracto, fecha y enlace—, nunca el te
   lago/plata/noticias.csv            todas las notas de los últimos `conservar_dias`, una por fila
   lago/oro/noticias/AAAA-MM-DD.csv   la edición de cada día: lo publicado de las 7:00 del día anterior
                                      a las 7:00 de ese día (hora de El Salvador), ordenado por categoría
+  lago/plata/noticias_modelo.csv     el puntaje (0 a 100) y la sección (F, N o X) que el modelo dio a cada
+                                     nota nacional, con el criterio de catalogo/noticias_criterio.md
 
 Tres columnas dicen la prioridad de cada nota, y se recalculan enteras en cada corrida (dependen del
 catálogo, de las otras notas de su edición y del calendario del BCR, no de cuándo entró la nota):
 
   puntaje   cuánto merece estar entre las elegidas de su subsección (palabras, peso del medio, dato del
-            BCR recién publicado); 0 o menos si repite una historia que ya trae un medio de más peso
+            BCR recién publicado; en la nota nacional que el modelo leyó, su puntaje de 0 a 100); 0 o
+            menos si repite una historia que ya trae un medio de más peso
   tema      en las dos subsecciones nacionales, su tema («Deuda pública», «Sector externo»…)
   orden     su lugar en la subsección: 1 es la primera. El sitio y la hoja de Google ordenan por aquí
 
@@ -160,10 +166,12 @@ def al_inicio(lista, titular, palabras=4):
 
 def _de_aqui(texto, titular):
     """En un medio salvadoreño, ¿la nota es del país? Lo es si no nombra otra región, o si la nombra pero
-    habla de algo de aquí (la cooperación alemana, el MOP, una alcaldía), o si el combustible o el petróleo
-    es el sujeto del titular («El petróleo sube…»): abre «Económicas». «ONU denuncia que carestía de
-    combustibles…» no lo es: el dueño la puso en lo internacional."""
-    if cuenta("ancla_sv", texto) or not any(cuenta(r, texto) for r in ("eua", "latam", "resto")):
+    habla de algo de aquí (la cooperación alemana, el MOP, una alcaldía, Centroamérica), o si el combustible
+    o el petróleo es el sujeto del titular («El petróleo sube…»): abre «Económicas». «ONU denuncia que
+    carestía de combustibles…» no lo es: el dueño la puso en lo internacional. Quien financia no cuenta como
+    región cuando pone dinero: «la Unión Europea financiará…», «crédito del Fondo OPEP» son de aquí."""
+    regiones = _regex("financiador").sub(" ", texto) if cumple(["financiador", "financiamiento"], texto) else texto
+    if cuenta("ancla_sv", texto) or not any(cuenta(r, regiones) for r in ("eua", "latam", "resto")):
         return True
     return al_inicio("combustibles", titular)
 
@@ -326,6 +334,31 @@ def repetida(hoy, antes, peso=None):
     return suma(comunes) >= cfg()["general"]["repeticion_sin_cifra"] * min(suma(hoy), suma(antes))
 
 
+def etapa(titular):
+    """En qué etapa está lo que cuenta un titular ([general] etapas: se pide, se dictamina, se aprueba, se
+    firma, se ejecuta); None si no nombra ninguna. Pedir y dictaminar mandan sobre lo que se pide («Gobierno
+    pide ratificar…» es un pedido); si no, vale la etapa más avanzada que nombra («Firman el préstamo
+    aprobado» es una firma)."""
+    t = sin_figuras(titular)
+    hay = [i for i, lista in enumerate(cfg()["general"].get("etapas", [])) if cuenta(lista, t)]
+    if not hay:
+        return None
+    return hay[0] if hay[0] < 2 else hay[-1]
+
+
+def avanza(hoy, antes):
+    """¿La historia avanzó de una nota a otra? Las dos nombran una etapa y la de hoy es posterior."""
+    return hoy is not None and antes is not None and hoy > antes
+
+
+def ya_salio(n, antes, peso=None):
+    """¿La nota nacional repite una historia que ya fue principal (`antes`: (edición, fichas, peso del medio,
+    etapa) de cada una)? Vuelve si la trae un medio que pesa más que el que la dio, o si avanzó de etapa."""
+    hoy = etapa(n["titular"])
+    mio = peso_de(n["fuente"], n["categoria"])
+    return any(repetida(n["_f"], f, peso) and mio <= p and not avanza(hoy, e) for _, f, p, e in antes)
+
+
 def misma_historia(a, b, peso=None):
     """Dos juegos de fichas son la misma historia si comparten al menos tres y lo que comparten es la
     parte `misma_historia` de lo que dice el titular más corto, con cada palabra pesada por su rareza
@@ -363,14 +396,29 @@ def _comunes():
     return _COMUNES
 
 
-def priorizar(notas, publicado=None):
+def del_modelo(n, modelo):
+    """Lo que el modelo dijo de una nota nacional (de `lago/plata/noticias_modelo.csv`): (puntaje, sección),
+    o None si no la puntuó. Una nota de un medio salvadoreño que las palabras dejaron en lo internacional
+    pasa a lo nacional si el modelo le da sección; si dice que no entra («X»), se queda donde estaba."""
+    m = (modelo or {}).get(n["id"])
+    if not m or (n["categoria"] not in NACIONALES and m["seccion"] == "X"):
+        return None
+    return int(m["puntaje"]), m["seccion"]
+
+
+def priorizar(notas, publicado=None, modelo=None):
     """Pone en cada nota su `puntaje`, su `tema` y su `orden` dentro de (edición, categoría).
+
+    El puntaje sale de las reglas del catálogo (`puntaje()`) o, en la nota nacional que el modelo ya leyó
+    (`modelo`, {id: fila de noticias_modelo.csv}), del modelo: su puntaje de 0 a 100 y su sección, que
+    manda sobre la de las palabras; la que el modelo deja fuera («X») queda con puntaje 0.
 
     Principales son las notas que traen algo de lo que se busca (puntaje sobre 0) y cuentan una historia
     por primera vez:
       · de varias notas con la misma historia en una edición, queda la del medio que más pesa;
       · en lo nacional, la historia que ya fue principal en una de las `repeticion_ediciones` ediciones
-        anteriores no vuelve («ya salió»);
+        anteriores no vuelve («ya salió»), salvo que la traiga un medio que pesa más que todos los que ya la
+        dieron, o que avance de etapa (`etapa()`: se pidió y ahora se aprueba);
       · en lo internacional, de un mismo sujeto (una empresa, una persona) no más de `por_sujeto` notas;
       · de medios sin peso, no más de `otras_por_subseccion`, y de un tema, no más de su `maximo`.
     Van primero, por tema y dentro del tema por puntaje; la segunda de un tema pierde `paso_mismo_tema`
@@ -382,16 +430,23 @@ def priorizar(notas, publicado=None):
     peso = rareza(notas)
     por_edicion = {}
     for n in notas:
-        n["puntaje"] = puntaje(n, publicado)
+        m = del_modelo(n, modelo)
+        if m is None:
+            n["puntaje"] = puntaje(n, publicado)
+        elif m[1] == "X":
+            n["puntaje"] = 0                                     # el modelo la deja fuera del reporte
+        else:
+            n["categoria"] = "El Salvador – Fiscales" if m[1] == "F" else "El Salvador – Nacionales"
+            n["puntaje"] = max(m[0], 1)
         n["_tema"], n["tema"] = tema(n)
         n["_f"] = fichas(n["titular"])
         por_edicion.setdefault(n["edicion"], []).append(n)
     reciente = lambda n: [-ord(c) for c in n["fecha_hora"]]
     bajan = {n["id"] for n in notas if n["puntaje"] <= 0}        # la que no trae nada de lo que se busca
-    salieron = []                                                # (edición, fichas) de las principales nacionales
+    salieron = []                                                # (edición, fichas, peso, etapa) de las principales nacionales
     for edicion in sorted(por_edicion):
         dia = dt.date.fromisoformat(edicion)
-        antes = [f for e, f in salieron if 0 < (dia - e).days <= g_["repeticion_ediciones"]]
+        antes = [s for s in salieron if 0 < (dia - s[0]).days <= g_["repeticion_ediciones"]]
         ambitos, grupos = {}, {}
         for n in por_edicion[edicion]:
             ambitos.setdefault(n["categoria"] in NACIONALES, []).append(n)
@@ -402,7 +457,7 @@ def priorizar(notas, publicado=None):
                                               reciente(n), n["id"])):
                 if n["id"] in bajan:
                     continue
-                if nacional and any(repetida(n["_f"], f, peso) for f in antes):
+                if nacional and ya_salio(n, antes, peso):
                     bajan.add(n["id"])                           # ya salió en una edición anterior
                 elif any(misma_historia(n["_f"], c, peso) for c in cabezas):
                     bajan.add(n["id"])
@@ -439,7 +494,7 @@ def priorizar(notas, publicado=None):
                 elif n["puntaje"] > 0:                           # nunca por debajo de 1: sigue siendo principal
                     n["puntaje"] = max(n["puntaje"] - g_["paso_mismo_tema"] * n.get("_puesto", 0), 1)
                     if categoria in NACIONALES:
-                        salieron.append((dia, n["_f"]))
+                        salieron.append((dia, n["_f"], peso_de(n["fuente"], categoria), etapa(n["titular"])))
     for n in notas:
         n.pop("_puesto", None)
         del n["_tema"], n["_f"]
@@ -667,6 +722,114 @@ def leer_plata():
         return list(csv.DictReader(fh))
 
 
+# ------------------------------------------------------------------ el modelo
+# Cada mañana la sesión programada de Claude lee las notas nacionales que nadie ha puntuado
+# (`pendientes`), les da un puntaje de 0 a 100 y una sección con el criterio de
+# catalogo/noticias_criterio.md, y los guarda (`puntuar`). Se puntúa cada nota una vez; el puntaje queda
+# en lago/plata/noticias_modelo.csv y `priorizar` lo usa en cada corrida. Sin él vale el de las reglas.
+COL_MODELO = ["id", "edicion", "puntaje", "seccion", "modelo", "fecha"]
+COL_PENDIENTES = ["id", "edicion", "fecha_hora", "fuente", "titular", "resumen", "dato_bcr"]
+SECCIONES = {"F", "N", "X"}
+
+
+def leer_modelo():
+    p = rutas.PLATA / "noticias_modelo.csv"
+    if not p.exists():
+        return {}
+    with open(p, encoding="utf-8", newline="") as fh:
+        return {r["id"]: r for r in csv.DictReader(fh)}
+
+
+def medios_nacionales():
+    """Los medios de las fuentes salvadoreñas del catálogo: de ellos, el modelo lee también lo que las
+    palabras dejaron en lo internacional."""
+    return {f.get("medio") or f["nombre"] for f in cfg()["fuente"]
+            if f["categoria"].startswith("El Salvador") and (f.get("medio") or f["nombre"]) != "Google News"}
+
+
+def pendientes(notas, modelo, desde):
+    """Las notas de las ediciones desde `desde` que el modelo todavía no puntuó: las nacionales y las de un
+    medio salvadoreño. `notas` vienen de `al_dia`, con la categoría de las palabras."""
+    medios = medios_nacionales()
+    return [n for n in notas if n["edicion"] >= desde and n["id"] not in modelo
+            and (n["categoria"] in NACIONALES or medio_de(n["fuente"]) in medios)]
+
+
+def leer_puntajes(texto, validos):
+    """Las líneas «id,puntaje,sección» que escribió el modelo → ({id: (puntaje, sección)}, [errores]).
+    Se saltan el encabezado, las líneas vacías y las cercas de código; un id que no está en `validos`, un
+    puntaje fuera de 0–100 o una sección que no es F, N o X es un error."""
+    out, errores = {}, []
+    for k, linea in enumerate(texto.splitlines(), 1):
+        linea = linea.strip().lstrip("\ufeff")
+        if not linea or linea.startswith("```") or linea.lower().replace(" ", "").startswith("id,"):
+            continue
+        partes = [x.strip() for x in linea.split(",")]
+        if len(partes) != 3:
+            errores.append(f"línea {k}: no es «id,puntaje,sección»: {linea[:60]}")
+        elif partes[0] not in validos:
+            errores.append(f"línea {k}: {partes[0]} no es una nota pendiente")
+        elif not re.fullmatch(r"\d{1,3}", partes[1]) or int(partes[1]) > 100:
+            errores.append(f"línea {k}: puntaje {partes[1]!r} fuera de 0–100")
+        elif partes[2].upper() not in SECCIONES:
+            errores.append(f"línea {k}: sección {partes[2]!r} no es F, N ni X")
+        else:
+            out[partes[0]] = (int(partes[1]), partes[2].upper())
+    return out, errores
+
+
+def _desde(ahora, dias):
+    return edicion_de(ahora - dt.timedelta(days=dias))
+
+
+def cmd_pendientes(destino=None, desde=None, ahora=None):
+    """Escribe las notas pendientes de puntuar (o las muestra) y dice cuántas son."""
+    ahora = ahora or dt.datetime.now(SV)
+    desde = desde or _desde(ahora, cfg()["general"]["dias_modelo"])
+    notas = al_dia(leer_plata())
+    publicado = publicaciones()
+    filas = sorted(pendientes(notas, leer_modelo(), desde), key=lambda n: (n["edicion"], n["fecha_hora"], n["id"]))
+    for n in filas:
+        n["dato_bcr"] = "sí" if dato_reciente(n, publicado) else ""
+    texto = texto_csv(COL_PENDIENTES, filas)
+    if destino:
+        Path(destino).write_text(texto, encoding="utf-8", newline="")
+    else:
+        sys.stdout.reconfigure(encoding="utf-8")
+        sys.stdout.write(texto)
+    print(f"noticias: {len(filas)} notas pendientes de puntuar, ediciones desde {desde}", file=sys.stderr)
+    return 0
+
+
+def cmd_puntuar(archivo, nombre_modelo, desde=None, ahora=None):
+    """Guarda en lago/plata/noticias_modelo.csv los puntajes del modelo y vuelve a priorizar la base. Si
+    alguna línea está mal no se guarda nada: el modelo tiene que volver a escribirla."""
+    ahora = ahora or dt.datetime.now(SV)
+    desde = desde or _desde(ahora, cfg()["general"]["dias_modelo"])
+    notas = al_dia(leer_plata())
+    modelo = leer_modelo()
+    validos = {n["id"]: n for n in pendientes(notas, modelo, desde)}
+    nuevos, errores = leer_puntajes(Path(archivo).read_text(encoding="utf-8"), validos)
+    if errores:
+        print("noticias: no se guardó ningún puntaje:\n  " + "\n  ".join(errores[:20]), file=sys.stderr)
+        return 1
+    if not nuevos:
+        print("noticias: el archivo no trae puntajes", file=sys.stderr)
+        return 1
+    fecha = ahora.strftime("%Y-%m-%dT%H:%M")
+    for i, (p, s) in nuevos.items():
+        modelo[i] = {"id": i, "edicion": validos[i]["edicion"], "puntaje": p, "seccion": s, "modelo": nombre_modelo,
+                     "fecha": fecha}
+    base = {n["id"] for n in notas}
+    filas = sorted((r for r in modelo.values() if r["id"] in base), key=lambda r: (r["edicion"], r["id"]))
+    (rutas.PLATA / "noticias_modelo.csv").write_text(texto_csv(COL_MODELO, filas), encoding="utf-8", newline="")
+    faltan = len(validos) - len(nuevos)
+    cuenta_s = collections.Counter(s for _, s in nuevos.values())
+    print(f"noticias: {len(nuevos)} notas puntuadas por {nombre_modelo} (F {cuenta_s['F']}, N {cuenta_s['N']}, "
+          f"X {cuenta_s['X']})" + (f"; {faltan} quedan sin puntaje y valen las reglas" if faltan else ""))
+    return traer(sin_red=True, ahora=ahora)
+
+
 def _salio_de(n, f):
     """¿Esta nota guardada salió de esa fuente? Se sabe por su dirección, donde va la sección del diario."""
     if f["metodo"] == "elmundo":
@@ -769,7 +932,7 @@ def traer(seco=False, ahora=None, sin_red=False):
         ids.add(n["id"])
         titulares.add((n["edicion"], k))
         agregadas.append(n)
-    todas = priorizar(previas + agregadas, publicaciones())      # puntaje, tema y orden, de nuevo para todas
+    todas = priorizar(previas + agregadas, publicaciones(), leer_modelo())   # puntaje, tema y orden, de nuevo para todas
     todas.sort(key=orden)
     por_cat = {c: sum(1 for n in agregadas if n["categoria"] == c) for c in CATEGORIAS}
     print(f"noticias: {len(agregadas)} nuevas de {len(nuevas)} leídas — " + " · ".join(f"{c}: {v}" for c, v in por_cat.items()))
@@ -839,12 +1002,21 @@ def ediciones():
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("orden", nargs="?", choices=["excel"])
+    ap.add_argument("orden", nargs="?", choices=["excel", "pendientes", "puntuar"])
+    ap.add_argument("archivo", nargs="?", help="puntuar: el archivo con las líneas id,puntaje,sección")
     ap.add_argument("--seco", action="store_true")
     ap.add_argument("--sin-red", action="store_true")
     ap.add_argument("--edicion")
     ap.add_argument("--destino")
+    ap.add_argument("--desde", help="pendientes y puntuar: la primera edición (por omisión, las de los últimos `dias_modelo`)")
+    ap.add_argument("--modelo", help="puntuar: el modelo que puntuó, como se anota en noticias_modelo.csv")
     a = ap.parse_args()
+    if a.orden == "pendientes":
+        sys.exit(cmd_pendientes(a.destino, a.desde))
+    if a.orden == "puntuar":
+        if not a.archivo or not a.modelo:
+            ap.error("puntuar pide el archivo y --modelo")
+        sys.exit(cmd_puntuar(a.archivo, a.modelo, a.desde))
     if a.orden == "excel":
         por = ediciones()
         cerradas = sorted(p.stem for p in (rutas.ORO / "noticias").glob("*.csv"))

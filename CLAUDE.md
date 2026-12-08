@@ -141,8 +141,16 @@ notes.
   Headlines are compared word by word with each word weighted by how rare it is in the base («wall
   street» is in a hundred headlines, «$860 millones» in two). At home, a story that was a main note in
   one of the previous `repeticion_ediciones` editions does not come back; without a shared figure they
-  must overlap more (`repeticion_sin_cifra`), so the daily oil price is not a repeat. Abroad, one
+  must overlap more (`repeticion_sin_cifra`), so the daily oil price is not a repeat. It does come back
+  when a heavier outlet than every one that already ran it carries it, or when it advances a stage
+  (`etapas`: asked, reported out of committee, approved, signed, carried out — «ingresa a la Asamblea un
+  préstamo» and then «diputados aprueban el préstamo» are two stories). Abroad, one
   company or person gets at most `por_sujeto` main notes (the 18 November US section was eight Nvidia).
+- **What is from here though it names another country.** In a Salvadoran outlet (`ancla_sv`): Central
+  America (the region the country is compared with), remittances (they come from the US), places of the
+  country the outlet does not tag with «El Salvador», and a funder putting money in («la Unión Europea
+  financiará…», «crédito del Fondo OPEP»: the funder's name is not a region). A note about one other
+  country or about Latin America as a whole stays international.
 - **Other sources weigh little.** An outlet with no weight scores half and only `otras_por_subseccion`
   of its notes stay main. The multilaterals' own sites (BCIE, BID…) weigh 1: they are the primary source.
 - **National noise** (`evita_nacional`, national categories only): traffic notices, raffles,
@@ -158,6 +166,22 @@ note's place in its subsection — main notes first, theme by theme. The site an
 by `orden`; nothing else should re-derive the order. `tema` and `orden` were added at the end of the
 news files, as the column contract requires.
 
+**The model pass (since 2026-12-08).** Keyword rules read words, not notes. On 2026-12-08 Claude models
+scoring blind from his stated taste (no picks shown) put clearly more of his national picks at the top
+of each subsection than the rules did, out of sample (20 Nov–7 Dec). So the 7:05 task, which is already
+a Claude session and needs no API key, also scores the national notes: `noticias.py pendientes` lists
+the national notes, and those of Salvadoran outlets the words filed abroad, of the last `dias_modelo`
+editions that have no score yet; the session scores each one against `catalogo/noticias_criterio.md`
+(0–100 and a section: F, N, or X for «not in the national part»), and `noticias.py puntuar` checks
+the lines, stores them in `lago/plata/noticias_modelo.csv` (one row per note, kept as long as the note)
+and re-prioritises the base. In `priorizar` a stored score replaces the rules' `puntaje` and its section
+replaces the words' category; X leaves a national note with puntaje 0 and an international one where the
+words put it. Everything structural stays the code's: one story one note, the repetition rule, other
+sources, `maximo`, themes and `orden`. A note without a score keeps the rules, so a day the task does not
+run, or the GitHub fallback, still publishes. `noticias_criterio.md` repeats the catalogue in prose:
+change both together, and never put his picks in it. The scores are public data like the rest of the
+lake; his reports are not (see «This repository is public»).
+
 elEconomista.net and laprensagrafica.com answer automated readers with an AWS WAF challenge (HTTP 202,
 empty body) and a closed robots.txt. That is a block and is not worked around: their headlines come
 through Google News `site:` searches, headline and link only.
@@ -166,10 +190,13 @@ through Google News `site:` searches, headline and link only.
 
 Because GitHub fires `noticias.yml` 5 to 9 hours late, the task «EconSV: noticias 7:05 AM» (created
 2026-11-19, approved in the plan of 2026-11-13) publishes the edition at 7:05 El Salvador time: it runs
-`python tuberias/noticias.py` and `verificar.py` and pushes only `lago/plata/noticias.csv` and
-`lago/oro/noticias/`. Its prompt is self-contained. Like the BCR task, it can only push if the owner has
-attached the repository to it. The GitHub slots remain as a fallback and end at once when the day's
-edition is already there.
+`python tuberias/noticias.py`, scores the pending national notes (the model pass above: `pendientes`,
+its own reading against `catalogo/noticias_criterio.md`, `puntuar --modelo <its model id>`), runs
+`verificar.py` and pushes only `lago/plata/noticias.csv`, `lago/plata/noticias_modelo.csv` and
+`lago/oro/noticias/`. If `puntuar` refuses the lines it says which; the session fixes them and tries
+again, and if it cannot, the edition goes out with the rules. Its prompt is self-contained. Like the BCR
+task, it can only push if the owner has attached the repository to it. The GitHub slots remain as a
+fallback and end at once when the day's edition is already there; they do not score.
 
 ## Schedules
 

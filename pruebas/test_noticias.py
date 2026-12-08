@@ -40,6 +40,28 @@ class Reparto(unittest.TestCase):
     def test_un_diario_salvadoreno_con_nota_extranjera(self):
         self.assertEqual(noticias.clasificar("China anuncia estímulos a su economía", NAC), RESTO)
 
+    def test_centroamerica_es_de_aqui_en_un_diario_de_aqui(self):
+        """La región con que el país se compara: en un diario salvadoreño va en lo nacional."""
+        for t in ["Centroamérica crecerá 3.5 % el próximo año, según el Consejo Monetario",
+                  "La inflación de la región centroamericana baja en noviembre"]:
+            self.assertIn(noticias.clasificar(t, NAC), (NAC, FIS), t)
+        self.assertEqual(noticias.clasificar("Centroamérica crecerá 3.5 % el próximo año", LATAM), LATAM,
+                         "en un medio de fuera sigue siendo LATAM")
+        self.assertEqual(noticias.clasificar("América Latina crecerá 2 % el próximo año", NAC), LATAM,
+                         "América Latina entera no es la región de aquí")
+
+    def test_quien_financia_no_es_una_region(self):
+        self.assertEqual(noticias.clasificar("La Unión Europea financiará con $5 millones el transporte público", NAC), FIS)
+        self.assertEqual(noticias.clasificar("Asamblea autoriza crédito del Fondo OPEP para ampliar un bulevar", NAC), FIS)
+        self.assertEqual(noticias.clasificar("El BID aprueba $500 millones para Honduras", NAC), LATAM,
+                         "el país que recibe sí es región")
+        self.assertEqual(noticias.clasificar("La cooperación estadounidense dona $25,000 a un hogar de ancianos", NAC), FIS)
+
+    def test_lo_de_aqui_aunque_nombre_otro_pais(self):
+        self.assertEqual(noticias.clasificar("Las remesas crecerán menos en 2027, según un centro de estudios de Washington", NAC), NAC)
+        self.assertEqual(noticias.clasificar("Precio del gas propano baja por mayor oferta en EE. UU.", NAC), NAC)
+        self.assertEqual(noticias.clasificar("Las remesas a Guatemala crecen 20 %", LATAM), LATAM)
+
     def test_tildes_y_mayusculas_no_importan(self):
         self.assertTrue(noticias.menciona_sv("EL SALVADOR crece"))
         self.assertTrue(noticias.menciona_sv("la economía salvadoreña"))
@@ -605,6 +627,38 @@ class Prioridad(unittest.TestCase):
         self.assertGreater(luego["puntaje"], 0, "seis días después ya no cuenta como repetida")
         self.assertTrue(all(n["puntaje"] > 0 for n in afuera), "lo internacional de cada día es otra jornada")
 
+    def test_vuelve_en_un_medio_que_pesa_mas(self):
+        t = "BID aprueba $250 millones para vivienda social en El Salvador"
+        menor = self.nota(FIS, t, "Diario El Salvador", edicion="2026-11-13")
+        mayor = self.nota(FIS, t, "Diario El Mundo", edicion="2026-11-15")
+        luego = self.nota(FIS, t, "La Prensa Gráfica", edicion="2026-11-16")
+        noticias.priorizar([menor, mayor, luego])
+        self.assertGreater(menor["puntaje"], 0)
+        self.assertGreater(mayor["puntaje"], 0, "la trae un medio que pesa más: vuelve")
+        self.assertLessEqual(luego["puntaje"], 0, "ya la dio un medio que pesa más")
+
+    def test_vuelve_si_avanza(self):
+        pide = self.nota(FIS, "Ingresa a la Asamblea un préstamo de $30 millones para pasos a desnivel", edicion="2026-11-13")
+        aprueba = self.nota(FIS, "Diputados aprueban el préstamo de $30 millones para pasos a desnivel", "El Diario de Hoy",
+                            edicion="2026-11-15")
+        otra_vez = self.nota(FIS, "Asamblea aprueba préstamo de $30 millones para pasos a desnivel", "La Prensa Gráfica",
+                             edicion="2026-11-16")
+        noticias.priorizar([pide, aprueba, otra_vez])
+        self.assertGreater(pide["puntaje"], 0)
+        self.assertGreater(aprueba["puntaje"], 0, "se pidió y ahora se aprueba: es otra noticia")
+        self.assertLessEqual(otra_vez["puntaje"], 0, "la misma aprobación no vuelve")
+
+    def test_las_etapas(self):
+        self.assertEqual(noticias.etapa("Gobierno pide ratificar préstamo del BID"), 0, "pedir manda sobre lo que se pide")
+        self.assertEqual(noticias.etapa("Comisión emite dictamen para aprobar préstamo"), 1)
+        self.assertEqual(noticias.etapa("Asamblea ratifica préstamo de $50 millones"), 2)
+        self.assertEqual(noticias.etapa("Firman el préstamo aprobado por la Asamblea"), 3, "vale la más avanzada")
+        self.assertIsNone(noticias.etapa("Las remesas crecen 9 %"))
+        self.assertIsNone(noticias.etapa("Hacienda reporta más ingresos"), "«ingresos» no es «ingresa»")
+        self.assertTrue(noticias.avanza(2, 0))
+        self.assertFalse(noticias.avanza(2, 2))
+        self.assertFalse(noticias.avanza(2, None))
+
     def test_de_un_mismo_sujeto_pocas_en_lo_internacional(self):
         titulares = ["Las acciones de Nvidia caen tras la renuncia de su director", "Nvidia supera las expectativas del mercado",
                      "Cómo afecta a los fondos la caída de Nvidia", "Nvidia Eleva su Pronóstico de Ingresos y los Futuros Suben",
@@ -623,6 +677,64 @@ class Prioridad(unittest.TestCase):
         self.assertEqual(notas[0]["tema"], "")
         self.assertTrue(all(set(n) == {"id", "edicion", "fecha_hora", "categoria", "fuente", "titular", "resumen",
                                        "puntaje", "tema", "orden"} for n in notas))
+
+
+class Modelo(unittest.TestCase):
+    """El puntaje y la sección que da el modelo mandan sobre las reglas en lo nacional."""
+    n = 0
+
+    def nota(self, categoria, titular, fuente="Diario El Mundo", edicion="2026-11-13", hora="06:00"):
+        Modelo.n += 1
+        return {"id": f"m{Modelo.n:03d}", "edicion": edicion, "fecha_hora": f"2026-11-12T{hora}", "categoria": categoria,
+                "fuente": fuente, "titular": titular, "resumen": ""}
+
+    def m(self, puntaje, seccion):
+        return {"puntaje": str(puntaje), "seccion": seccion}
+
+    def test_el_modelo_da_puntaje_y_seccion(self):
+        a = self.nota(NAC, "Las remesas crecen 9 % en octubre")
+        b = self.nota(NAC, "Hacienda licita la compra de vehículos por $3 millones")
+        c = self.nota(NAC, "Inauguran feria navideña en un centro comercial")
+        d = self.nota(NAC, "La banca sube el crédito 8 %")                     # sin puntaje del modelo: valen las reglas
+        reglas = noticias.puntaje(dict(d))
+        noticias.priorizar([a, b, c, d], modelo={a["id"]: self.m(80, "N"), b["id"]: self.m(65, "F"), c["id"]: self.m(10, "X")})
+        self.assertEqual((a["categoria"], a["puntaje"]), (NAC, 80))
+        self.assertEqual((b["categoria"], b["puntaje"]), (FIS, 65), "la sección del modelo manda")
+        self.assertEqual(c["puntaje"], 0, "la que el modelo deja fuera baja")
+        self.assertEqual(d["puntaje"], reglas)
+        self.assertEqual(sorted(n["orden"] for n in (a, c, d)), [1, 2, 3])
+        self.assertEqual(c["orden"], 3, "la que baja va al final")
+
+    def test_lo_internacional_de_un_diario_de_aqui(self):
+        intl = self.nota(LATAM, "América Latina crecerá 2 % el próximo año")
+        fuera = self.nota(LATAM, "Argentina coloca bonos por US$1.000 millones")
+        reglas = noticias.puntaje(dict(fuera))
+        noticias.priorizar([intl, fuera], modelo={intl["id"]: self.m(55, "N"), fuera["id"]: self.m(5, "X")})
+        self.assertEqual((intl["categoria"], intl["puntaje"]), (NAC, 55), "el modelo la trae a lo nacional")
+        self.assertEqual((fuera["categoria"], fuera["puntaje"]), (LATAM, reglas), "una «X» no saca de lo internacional")
+
+    def test_una_historia_sigue_siendo_una_nota(self):
+        a = self.nota(FIS, "BID aprueba $250 millones para vivienda social en El Salvador", "Diario El Salvador")
+        b = self.nota(FIS, "El BID aprueba $250 millones para vivienda social", "Diario El Mundo")
+        noticias.priorizar([a, b], modelo={a["id"]: self.m(90, "F"), b["id"]: self.m(70, "F")})
+        self.assertGreater(b["puntaje"], 0, "queda la del medio que más pesa")
+        self.assertLessEqual(a["puntaje"], 0)
+
+    def test_pendientes(self):
+        notas = [self.nota(NAC, "Las remesas crecen 9 %", edicion="2026-11-13"),
+                 self.nota(NAC, "El turismo crece 8 %", edicion="2026-11-10"),               # vieja
+                 self.nota(FIS, "Hacienda coloca LETES", edicion="2026-11-14"),              # ya puntuada
+                 self.nota(LATAM, "Centroamérica crece 3 %", "La Prensa Gráfica", edicion="2026-11-14"),
+                 self.nota(EUA, "La Fed sube las tasas", "Bloomberg Línea", edicion="2026-11-14")]
+        ids = [n["id"] for n in noticias.pendientes(notas, {notas[2]["id"]: {}}, "2026-11-12")]
+        self.assertEqual(ids, [notas[0]["id"], notas[3]["id"]])
+
+    def test_leer_puntajes(self):
+        validos = {"a1b2c3d4e5f6", "0123456789ab"}
+        ok, errores = noticias.leer_puntajes("id,puntaje,sub\n```\na1b2c3d4e5f6, 80, n\n0123456789ab,0,X\n```\n", validos)
+        self.assertEqual((ok, errores), ({"a1b2c3d4e5f6": (80, "N"), "0123456789ab": (0, "X")}, []))
+        for mala in ["zzzzzzzzzzzz,50,N", "a1b2c3d4e5f6,101,N", "a1b2c3d4e5f6,50,Q", "a1b2c3d4e5f6,50", "a1b2c3d4e5f6,-5,N"]:
+            self.assertEqual(len(noticias.leer_puntajes(mala, validos)[1]), 1, mala)
 
 
 class ElMundo(unittest.TestCase):

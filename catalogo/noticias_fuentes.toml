@@ -30,6 +30,8 @@
 # lo deciden sus palabras, no la sección de donde vino. Si no menciona El Salvador, las palabras de región deciden
 # entre EUA, LATAM y resto del mundo; sin palabras de región, vale la `categoria` de la fuente. Son
 # coincidencias de palabras, no una lectura de la nota: sirven para ordenar, y se equivocan a veces.
+# Por eso, en lo nacional, un modelo lee además cada nota con el criterio de catalogo/noticias_criterio.md
+# (que dice lo mismo que este archivo) y su puntaje y su sección mandan cuando los hay.
 
 [general]
 agente = "Mozilla/5.0 (compatible; lector-de-titulares)"
@@ -43,10 +45,16 @@ paso_mismo_tema = 0         # puntos que pierde la segunda nota de un mismo tema
 misma_historia = 0.5        # dos titulares son la misma historia si comparten esta parte de lo que dice el más corto (cada palabra pesa según lo rara que es)
 repeticion_ediciones = 5    # en lo nacional, una historia que fue principal en una de estas ediciones anteriores no vuelve a serlo (con 7, «Asamblea ratifica préstamo de $50 millones» del 18 pasaba por repetida de «Gobierno pide ratificar…» del 11)
 repeticion_sin_cifra = 0.75 # … y si no comparten una cifra, tienen que coincidir en esta parte (el petróleo de cada día no es repetido)
+# … salvo que vuelva en un medio que pesa más que todos los que ya la dieron como principal, o que avance:
+# que su titular esté en una etapa posterior de esta lista (se pide, se dictamina, se aprueba, se firma, se
+# ejecuta). «Ingresa a la Asamblea un préstamo de $30 millones» y días después «Diputados aprueban el préstamo
+# de $30 millones» son dos noticias.
+etapas = ["etapa_pedido", "etapa_dictamen", "etapa_aprobacion", "etapa_firma", "etapa_ejecucion"]
 por_sujeto = 3              # en lo internacional, cuántas notas principales puede tener un mismo sujeto (Nvidia, Milei…)
 bono_dato_bcr = 6           # puntos que suma una nota nacional que recoge un dato que el BCR acaba de publicar
 dias_dato_bcr = 2           # … durante cuántos días después de la fecha del calendario del BCR
 bono_bcr = 4                # puntos que suma una nota nacional que cita al BCR («según datos del BCR»), sea cuando sea
+dias_modelo = 3             # el modelo puntúa las notas nacionales de las ediciones de estos últimos días que aún no tienen puntaje (tuberias/noticias.py pendientes)
 
 # ------------------------------------------------------------------ Internacional – EUA
 [[fuente]]
@@ -404,7 +412,8 @@ financiador = ["bcie", "banco centroamericano de integracion economica", "bid", 
                "cooperacion espanola", "aecid", "cooperacion italiana", "aics", "cooperacion japonesa", "jica",
                "cooperacion coreana", "koica", "cooperacion internacional", "cooperacion china", "cooperacion estadounidense",
                "cooperacion francesa", "cooperacion suiza", "cooperacion canadiense", "cooperacion europea", "union europea",
-               "luxemburgo", "usaid", "fida", "ofid", "opep fund", "banco europeo de inversiones"]
+               "luxemburgo", "usaid", "fida", "ofid", "opep fund", "fondo opep", "fondo de la opep",
+               "banco europeo de inversiones"]
 
 ejecutor = ["mop", "ministerio de obras publicas", "fovial", "fondo de conservacion vial", "dom",
             "direccion de obras municipales", "inversion publica", "obra* publica*", "proyecto* de inversion", "paip",
@@ -427,7 +436,15 @@ ancla_sv = ["mop", "ministerio de obras publicas", "fovial", "dom", "direccion d
             "cooperacion japonesa", "cooperacion coreana", "cooperacion estadounidense", "cooperacion francesa",
             "cooperacion suiza", "cooperacion canadiense", "cooperacion europea", "cooperacion china",
             "cooperacion internacional", "asamblea legislativa", "ministerio de hacienda",
-            "alcaldia*", "diputados", "comision de hacienda", "cepa", "acajutla", "puerto de la union", "anda"]
+            "alcaldia*", "diputados", "comision de hacienda", "cepa", "acajutla", "puerto de la union", "anda",
+            # Centroamérica es la región con que el país se compara: en un diario de aquí, su crecimiento, su
+            # inflación o lo que el FMI le recomienda van en lo nacional. Lo de América Latina entera, no.
+            "centroamerica*", "region centroamericana", "istmo", "secmca", "consejo monetario centroamericano", "sica",
+            # las remesas llegan de Estados Unidos: nombrar Washington no hace extranjera la nota
+            "remesa*",
+            # lugares del país que el diario no acompaña de «El Salvador»
+            "ilopango", "soyapango", "santa tecla", "apopa", "mejicanos", "antiguo cuscatlan", "nuevo cuscatlan",
+            "zacatecoluca", "cojutepeque", "metapan", "comalapa", "los proceres", "amss", "opamss"]
 
 # Quién gasta dinero público y cómo se nombra ese dinero. Ninguna de las dos listas basta sola: «alcaldía»
 # está en la nota de una perrita rescatada y «millones» en la de 5.4 millones de consultas médicas. Juntas
@@ -459,7 +476,7 @@ aprobacion = ["ratific*", "aprob*", "aprueba*", "asamblea", "diputad*", "pleno l
 # «ONU denuncia que carestía de combustibles…» no, esa él la puso en lo internacional. En Bloomberg Línea
 # el petróleo es internacional.
 combustibles = ["combustible*", "gasolina*", "diesel", "petroleo", "crudo", "barril", "brent", "wti", "gas licuado",
-                "glp", "hidrocarburos", "galon"]
+                "glp", "propano", "hidrocarburos", "galon"]
 
 # Lo económico que se le exige, junto con lo fiscal, a una sección general de un diario (DePaís,
 # Política, Nacionales, Social): términos que por sí solos dicen economía. «Empresa», «precio» o
@@ -488,6 +505,17 @@ bitcoin = ["bitcoin", "btc"]
 precio = ["$cifra", "precio*", "cotiza*", "cotizacion*", "sube", "suben", "subio", "subida", "cae", "caen", "cayo",
           "caida", "baja", "repunta*", "rebota*", "desploma*", "desplome", "supera*", "toca", "maximo*", "minimo*",
           "record", "rally", "retrocede*", "alza", "nivel*"]
+
+# Las etapas de un préstamo, una ley o una obra ([general] etapas): una historia que ya salió vuelve si avanza.
+# Pedir y dictaminar mandan sobre lo que se pide: «Gobierno pide ratificar…» está en la etapa del pedido.
+etapa_pedido = ["pide", "piden", "pidio", "pidieron", "solicita*", "solicitud*", "ingresa*", "presenta*", "propone*",
+                "propuesta*", "iniciativa*", "gestiona*", "negocia*"]
+etapa_dictamen = ["dictamen*", "dictamina*", "dictaminan", "dictamino"]
+etapa_aprobacion = ["aprueba*", "aprobo", "aprobaron", "aprobad*", "aprobacion", "autoriza*", "autorizo", "autorizaron",
+                    "ratific*", "avala*", "avalo", "luz verde"]
+etapa_firma = ["firma", "firman", "firmo", "firmaron", "suscribe*", "suscribio", "suscribieron", "rubrica*"]
+etapa_ejecucion = ["desembols*", "inicia", "inician", "iniciaron", "iniciara", "iniciaran", "arranca*", "comienza*",
+                   "inaugura*", "licita*", "adjudica*", "entrega*", "concluye*", "finaliza*"]
 
 # Una nota que cita al BCR trae un dato oficial: en sus reportes van con su gráfica (reservas, cotizantes de
 # pensiones, déficit de vivienda).
