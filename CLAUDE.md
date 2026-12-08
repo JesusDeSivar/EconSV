@@ -230,3 +230,27 @@ dashboard back until the next push. After any push to `main`, look at the live s
 Develop on a branch and open a pull request only when asked. The news workflow commits to `main` as
 `github-actions[bot]` every morning and the scheduled BCR task pushes there in the afternoon, so
 `git pull --rebase` before pushing to `main`.
+
+## Open checks for the next development session
+
+Left on 2026-12-08, when the model pass went live. This is for a development session, not for the
+scheduled tasks: they follow their own prompts. Delete each item once it is settled.
+
+1. **The first scored 7:05 run (2026-12-08).** Read it: `RemoteTrigger list_runs` for
+   `trig_01VMVyTuk9Ms5CQ8fbn5xWLc`, then `get_run_log` of that day's session. Confirm that the dry-run
+   allowed the push; that `pendientes` listed notes and `puntuar` accepted them (it prints F, N and X
+   counts); that `verificar.py` passed; and that the commit «Noticias: edición del 2026-12-08» on `main`
+   carries `lago/plata/noticias_modelo.csv` with one row per scored note and `modelo` filled. Then look at
+   the live news page. If `puntuar` kept refusing lines, compare what the session wrote with
+   `leer_puntajes` and fix the brief or the prompt, not the check. The same run re-ranks the whole
+   stored base under the 2026-12-08 rules, so older editions may have reordered: that is expected.
+2. **The next few mornings.** Each run should score only that day's new notes (a few dozen), not the
+   whole window again. If a day's run did not score, its edition went out with the rules: see why in its
+   log. The owner judges the order against his own reports; his picks never come into this repository.
+3. **Open idea: an «international» section.** Today `X` means «not in the national part», and a note
+   the words filed as national stays national with puntaje 0 (a World Bank global-poverty note from a
+   Salvadoran outlet ends under Fiscales' «Más notas»). A fourth code, I, could move it abroad. Careful:
+   the gate fails if a note that names El Salvador lands in an international category.
+4. **Running the gate on Windows.** `verificar.py` decodes its child processes with the locale code
+   page and crashes on UTF-8 output unless run with `PYTHONUTF8=1`; it also needs `requests` and, in a
+   fresh virtualenv, `tzdata`. GitHub's Linux runners and the cloud tasks are not affected.
