@@ -41,12 +41,12 @@ ipc_divisiones,Recreación y cultura,var_anual,precios,Inflación por división 
 ipc_divisiones,Educación,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7368,2010-12,2026-11,0.7944,Variación anual del último mes publicado.
 ipc_divisiones,Restaurantes y hoteles,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7369,2010-12,2026-11,4.4974,Variación anual del último mes publicado.
 ipc_divisiones,Bienes y servicios diversos,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7370,2010-12,2026-11,2.4243,Variación anual del último mes publicado.
-ipp,IPP general,var_anual,precios,Inflación al productor,M,%,indice,lineas,ipp,7371,2010-12,2026-10,4.0444,"Índice de Precios al Productor (IPP), base diciembre 2009 = 100."
-ipp,IPP general,var_periodo,precios,Inflación al productor,M,%,indice,lineas,ipp,7371,2010-01,2026-10,0.1997,"Índice de Precios al Productor (IPP), base diciembre 2009 = 100."
-ipp,IPP general,nivel,precios,Inflación al productor,M,Índice,indice,lineas,ipp,7371,2009-12,2026-10,140.46,"Índice de Precios al Productor (IPP), base diciembre 2009 = 100."
-ipp,Industrias manufactureras,var_anual,precios,Inflación al productor,M,%,indice,lineas,ipp,7372,2010-12,2026-10,3.2801,"Índice de Precios al Productor (IPP), base diciembre 2009 = 100."
-ipp,Industrias manufactureras,var_periodo,precios,Inflación al productor,M,%,indice,lineas,ipp,7372,2010-01,2026-10,0.2214,"Índice de Precios al Productor (IPP), base diciembre 2009 = 100."
-ipp,Industrias manufactureras,nivel,precios,Inflación al productor,M,Índice,indice,lineas,ipp,7372,2009-12,2026-10,144.84,"Índice de Precios al Productor (IPP), base diciembre 2009 = 100."
+ipp,IPP general,var_anual,precios,Inflación al productor,M,%,indice,lineas,ipp,7371,2010-12,2026-11,3.7236,"Índice de Precios al Productor (IPP), base diciembre 2009 = 100."
+ipp,IPP general,var_periodo,precios,Inflación al productor,M,%,indice,lineas,ipp,7371,2010-01,2026-11,0.3489,"Índice de Precios al Productor (IPP), base diciembre 2009 = 100."
+ipp,IPP general,nivel,precios,Inflación al productor,M,Índice,indice,lineas,ipp,7371,2009-12,2026-11,140.95,"Índice de Precios al Productor (IPP), base diciembre 2009 = 100."
+ipp,Industrias manufactureras,var_anual,precios,Inflación al productor,M,%,indice,lineas,ipp,7372,2010-12,2026-11,3.2063,"Índice de Precios al Productor (IPP), base diciembre 2009 = 100."
+ipp,Industrias manufactureras,var_periodo,precios,Inflación al productor,M,%,indice,lineas,ipp,7372,2010-01,2026-11,0.0069,"Índice de Precios al Productor (IPP), base diciembre 2009 = 100."
+ipp,Industrias manufactureras,nivel,precios,Inflación al productor,M,Índice,indice,lineas,ipp,7372,2009-12,2026-11,144.85,"Índice de Precios al Productor (IPP), base diciembre 2009 = 100."
 remesas,Remesas,suma_anual,externo,Remesas familiares,M,"Millones de US$, suma de 12 meses",flujo,lineas,remesas,7607,1991-12,2026-10,10260.86,
 remesas,Remesas,nivel,externo,Remesas familiares,M,Millones de US$,flujo,lineas,remesas,7607,1991-01,2026-10,865,
 remesas,Remesas,var_anual,externo,Remesas familiares,M,%,flujo,lineas,remesas,7607,1992-01,2026-10,1.408,

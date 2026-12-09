@@ -7558,6 +7558,7 @@ ipp,IPP general,var_anual,2026-07-01,2026-07,3.5381
 ipp,IPP general,var_anual,2026-08-01,2026-08,3.5181
 ipp,IPP general,var_anual,2026-09-01,2026-09,3.4157
 ipp,IPP general,var_anual,2026-10-01,2026-10,4.0444
+ipp,IPP general,var_anual,2026-11-01,2026-11,3.7236
 ipp,IPP general,var_periodo,2010-01-01,2010-01,-0.06
 ipp,IPP general,var_periodo,2010-02-01,2010-02,0.0901
 ipp,IPP general,var_periodo,2010-03-01,2010-03,0.3499
@@ -7760,6 +7761,7 @@ ipp,IPP general,var_periodo,2026-07-01,2026-07,0.1862
 ipp,IPP general,var_periodo,2026-08-01,2026-08,0.1287
 ipp,IPP general,var_periodo,2026-09-01,2026-09,0.0857
 ipp,IPP general,var_periodo,2026-10-01,2026-10,0.1997
+ipp,IPP general,var_periodo,2026-11-01,2026-11,0.3489
 ipp,IPP general,nivel,2009-12-01,2009-12,100
 ipp,IPP general,nivel,2010-01-01,2010-01,99.94
 ipp,IPP general,nivel,2010-02-01,2010-02,100.03
@@ -7963,6 +7965,7 @@ ipp,IPP general,nivel,2026-07-01,2026-07,139.88
 ipp,IPP general,nivel,2026-08-01,2026-08,140.06
 ipp,IPP general,nivel,2026-09-01,2026-09,140.18
 ipp,IPP general,nivel,2026-10-01,2026-10,140.46
+ipp,IPP general,nivel,2026-11-01,2026-11,140.95
 ipp,Industrias manufactureras,var_anual,2010-12-01,2010-12,3.57
 ipp,Industrias manufactureras,var_anual,2011-01-01,2011-01,4.5007
 ipp,Industrias manufactureras,var_anual,2011-02-01,2011-02,5.6981
@@ -8154,6 +8157,7 @@ ipp,Industrias manufactureras,var_anual,2026-07-01,2026-07,3.1355
 ipp,Industrias manufactureras,var_anual,2026-08-01,2026-08,3.0011
 ipp,Industrias manufactureras,var_anual,2026-09-01,2026-09,2.7223
 ipp,Industrias manufactureras,var_anual,2026-10-01,2026-10,3.2801
+ipp,Industrias manufactureras,var_anual,2026-11-01,2026-11,3.2063
 ipp,Industrias manufactureras,var_periodo,2010-01-01,2010-01,0.65
 ipp,Industrias manufactureras,var_periodo,2010-02-01,2010-02,-0.0894
 ipp,Industrias manufactureras,var_periodo,2010-03-01,2010-03,1.0342
@@ -8356,6 +8360,7 @@ ipp,Industrias manufactureras,var_periodo,2026-07-01,2026-07,0.2499
 ipp,Industrias manufactureras,var_periodo,2026-08-01,2026-08,0.0623
 ipp,Industrias manufactureras,var_periodo,2026-09-01,2026-09,0.0208
 ipp,Industrias manufactureras,var_periodo,2026-10-01,2026-10,0.2214
+ipp,Industrias manufactureras,var_periodo,2026-11-01,2026-11,0.0069
 ipp,Industrias manufactureras,nivel,2009-12-01,2009-12,100
 ipp,Industrias manufactureras,nivel,2010-01-01,2010-01,100.65
 ipp,Industrias manufactureras,nivel,2010-02-01,2010-02,100.56
@@ -8559,6 +8564,7 @@ ipp,Industrias manufactureras,nivel,2026-07-01,2026-07,144.4
 ipp,Industrias manufactureras,nivel,2026-08-01,2026-08,144.49
 ipp,Industrias manufactureras,nivel,2026-09-01,2026-09,144.52
 ipp,Industrias manufactureras,nivel,2026-10-01,2026-10,144.84
+ipp,Industrias manufactureras,nivel,2026-11-01,2026-11,144.85
 remesas,Remesas,suma_anual,1991-12-01,1991-12,790.1
 remesas,Remesas,suma_anual,1992-01-01,1992-01,792
 remesas,Remesas,suma_anual,1992-02-01,1992-02,799.6

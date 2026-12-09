@@ -69,20 +69,20 @@
   "ipp": {
    "url": "https://estadisticas.bcr.gob.sv/serie/indice-de-precios-al-productor-ipp",
    "archivo": "ipp.json",
-   "sha256": "a9271d872aa9682d691ceb28c97d4b7a756fd779152eef4e442942d98fd14e9c",
-   "bytes": 33096,
+   "sha256": "858b92a55a4f5abb6cc838d28a40f848d457db1631c9cb5c8d127803835ac1de",
+   "bytes": 33366,
    "modo": "tabla",
    "variables": 14,
-   "periodos": 214,
-   "observaciones": 2842,
+   "periodos": 215,
+   "observaciones": 2856,
    "desde": "2009-12",
-   "hasta": "2026-10",
-   "tomado": "2026-11-12"
+   "hasta": "2026-11",
+   "tomado": "2026-12-09"
   },
   "isi": {
    "url": "https://estadisticas.bcr.gob.sv/serie/indice-subyacente-de-inflacion-isi-base-dic-2009",
    "archivo": "isi.json",
-   "sha256": "dcbe98032aecc81b55c8450cb39eb48e95e0dde79b576799f545ad59ee91a37c",
+   "sha256": "ef80735f89c632b044e393338e13ff34c6e7d8c685dbc16c04fc97a85af9989b",
    "bytes": 5180,
    "modo": "tabla",
    "variables": 1,
@@ -90,7 +90,7 @@
    "observaciones": 178,
    "desde": "2012-01",
    "hasta": "2026-10",
-   "tomado": "2026-11-12"
+   "tomado": "2026-12-09"
   },
   "ivae": {
    "url": "https://estadisticas.bcr.gob.sv/serie/indice-de-volumen-de-la-actividad-economica-ivae-serie-original",

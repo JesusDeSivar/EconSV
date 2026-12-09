@@ -220,20 +220,20 @@ ipc,11,7368,1.10,Educación,Índice general › Educación,Indice Diciembre 2009
 ipc,12,7369,1.11,Restaurantes y hoteles,Índice general › Restaurantes y hoteles,Indice Diciembre 2009=100,M,2009-12,2026-11,204
 ipc,13,7370,1.12,Bienes y servicios diversos,Índice general › Bienes y servicios diversos,Indice Diciembre 2009=100,M,2009-12,2026-11,204
 isi,1,17698,1,Índice Subyacente de Inflación,Índice Subyacente de Inflación,Índice,M,2012-01,2026-10,178
-ipp,1,7371,,Índice general,Índice general,Indice Diciembre 2009=100,M,2009-12,2026-10,203
-ipp,2,7372,,Industrias manufactureras,Industrias manufactureras,Indice Diciembre 2009=100,M,2009-12,2026-10,203
-ipp,3,7373,,"Suministros de electricidad, gas, vapor y aire acondicionado","Suministros de electricidad, gas, vapor y aire acondicionado",Indice Diciembre 2009=100,M,2009-12,2026-10,203
-ipp,4,7374,,"Suministro de agua, alcantarillado, gestión de desechos y actividades de saneamiento","Suministro de agua, alcantarillado, gestión de desechos y actividades de saneamiento",Indice Diciembre 2009=100,M,2009-12,2026-10,203
-ipp,5,7375,,Transporte y almacenamiento,Transporte y almacenamiento,Indice Diciembre 2009=100,M,2009-12,2026-10,203
-ipp,6,7376,,Actividades de alojamiento y servicios de comidas,Actividades de alojamiento y servicios de comidas,Indice Diciembre 2009=100,M,2009-12,2026-10,203
-ipp,7,7377,,Información y telecomunicaciones,Información y telecomunicaciones,Indice Diciembre 2009=100,M,2009-12,2026-10,203
-ipp,8,7378,,Actividades inmobiliarias,Actividades inmobiliarias,Indice Diciembre 2009=100,M,2009-12,2026-10,203
-ipp,9,7379,,"Actividades profesionales, científicas y técnicas","Actividades profesionales, científicas y técnicas",Indice Diciembre 2009=100,M,2009-12,2026-10,203
-ipp,10,7380,,Actividades de servicios administrativos y de apoyo,Actividades de servicios administrativos y de apoyo,Indice Diciembre 2009=100,M,2009-12,2026-10,203
-ipp,11,7381,,Enseñanza,Enseñanza,Indice Diciembre 2009=100,M,2009-12,2026-10,203
-ipp,12,7382,,Actividades de atención a la salud humana y de asistencia social,Actividades de atención a la salud humana y de asistencia social,Indice Diciembre 2009=100,M,2009-12,2026-10,203
-ipp,13,7383,,"Actividades artísticas, de entretenimiento y recreativas","Actividades artísticas, de entretenimiento y recreativas",Indice Diciembre 2009=100,M,2009-12,2026-10,203
-ipp,14,7384,,Otras actividades de servicio,Otras actividades de servicio,Indice Diciembre 2009=100,M,2009-12,2026-10,203
+ipp,1,7371,,Índice general,Índice general,Indice Diciembre 2009=100,M,2009-12,2026-11,204
+ipp,2,7372,,Industrias manufactureras,Industrias manufactureras,Indice Diciembre 2009=100,M,2009-12,2026-11,204
+ipp,3,7373,,"Suministros de electricidad, gas, vapor y aire acondicionado","Suministros de electricidad, gas, vapor y aire acondicionado",Indice Diciembre 2009=100,M,2009-12,2026-11,204
+ipp,4,7374,,"Suministro de agua, alcantarillado, gestión de desechos y actividades de saneamiento","Suministro de agua, alcantarillado, gestión de desechos y actividades de saneamiento",Indice Diciembre 2009=100,M,2009-12,2026-11,204
+ipp,5,7375,,Transporte y almacenamiento,Transporte y almacenamiento,Indice Diciembre 2009=100,M,2009-12,2026-11,204
+ipp,6,7376,,Actividades de alojamiento y servicios de comidas,Actividades de alojamiento y servicios de comidas,Indice Diciembre 2009=100,M,2009-12,2026-11,204
+ipp,7,7377,,Información y telecomunicaciones,Información y telecomunicaciones,Indice Diciembre 2009=100,M,2009-12,2026-11,204
+ipp,8,7378,,Actividades inmobiliarias,Actividades inmobiliarias,Indice Diciembre 2009=100,M,2009-12,2026-11,204
+ipp,9,7379,,"Actividades profesionales, científicas y técnicas","Actividades profesionales, científicas y técnicas",Indice Diciembre 2009=100,M,2009-12,2026-11,204
+ipp,10,7380,,Actividades de servicios administrativos y de apoyo,Actividades de servicios administrativos y de apoyo,Indice Diciembre 2009=100,M,2009-12,2026-11,204
+ipp,11,7381,,Enseñanza,Enseñanza,Indice Diciembre 2009=100,M,2009-12,2026-11,204
+ipp,12,7382,,Actividades de atención a la salud humana y de asistencia social,Actividades de atención a la salud humana y de asistencia social,Indice Diciembre 2009=100,M,2009-12,2026-11,204
+ipp,13,7383,,"Actividades artísticas, de entretenimiento y recreativas","Actividades artísticas, de entretenimiento y recreativas",Indice Diciembre 2009=100,M,2009-12,2026-11,204
+ipp,14,7384,,Otras actividades de servicio,Otras actividades de servicio,Indice Diciembre 2009=100,M,2009-12,2026-11,204
 remesas,1,7607,,Ingresos mensuales de remesas familiares,Ingresos mensuales de remesas familiares,Millones de US$,M,1991-01,2026-10,430
 balanza_comercial,1,8618,1,Exportaciones (FOB),Exportaciones (FOB),Millones de US$,M,1994-01,2026-10,394
 balanza_comercial,2,8628,2,Importaciones (CIF),Importaciones (CIF),Millones de US$,M,1994-01,2026-10,394
