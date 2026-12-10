@@ -4708,6 +4708,7 @@ inflacion,Subyacente (ISI),var_anual,2026-07-01,2026-07,1.4503
 inflacion,Subyacente (ISI),var_anual,2026-08-01,2026-08,1.5503
 inflacion,Subyacente (ISI),var_anual,2026-09-01,2026-09,1.6665
 inflacion,Subyacente (ISI),var_anual,2026-10-01,2026-10,1.6899
+inflacion,Subyacente (ISI),var_anual,2026-11-01,2026-11,1.7224
 inflacion,Subyacente (ISI),var_periodo,2012-02-01,2012-02,0.1545
 inflacion,Subyacente (ISI),var_periodo,2012-03-01,2012-03,0.1061
 inflacion,Subyacente (ISI),var_periodo,2012-04-01,2012-04,0.3275
@@ -4885,6 +4886,7 @@ inflacion,Subyacente (ISI),var_periodo,2026-07-01,2026-07,0.1415
 inflacion,Subyacente (ISI),var_periodo,2026-08-01,2026-08,0.1745
 inflacion,Subyacente (ISI),var_periodo,2026-09-01,2026-09,0.2157
 inflacion,Subyacente (ISI),var_periodo,2026-10-01,2026-10,0.1325
+inflacion,Subyacente (ISI),var_periodo,2026-11-01,2026-11,0.0992
 inflacion,Subyacente (ISI),nivel,2012-01-01,2012-01,103.54
 inflacion,Subyacente (ISI),nivel,2012-02-01,2012-02,103.7
 inflacion,Subyacente (ISI),nivel,2012-03-01,2012-03,103.81
@@ -5063,6 +5065,7 @@ inflacion,Subyacente (ISI),nivel,2026-07-01,2026-07,120.32
 inflacion,Subyacente (ISI),nivel,2026-08-01,2026-08,120.53
 inflacion,Subyacente (ISI),nivel,2026-09-01,2026-09,120.79
 inflacion,Subyacente (ISI),nivel,2026-10-01,2026-10,120.95
+inflacion,Subyacente (ISI),nivel,2026-11-01,2026-11,121.07
 ipc_divisiones,Alimentos y bebidas no alcohólicas,var_anual,2010-12-01,2010-12,7.88
 ipc_divisiones,Alimentos y bebidas no alcohólicas,var_anual,2011-01-01,2011-01,6.7404
 ipc_divisiones,Alimentos y bebidas no alcohólicas,var_anual,2011-02-01,2011-02,6.3707

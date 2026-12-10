@@ -82,15 +82,15 @@
   "isi": {
    "url": "https://estadisticas.bcr.gob.sv/serie/indice-subyacente-de-inflacion-isi-base-dic-2009",
    "archivo": "isi.json",
-   "sha256": "ef80735f89c632b044e393338e13ff34c6e7d8c685dbc16c04fc97a85af9989b",
-   "bytes": 5180,
+   "sha256": "7c5273b57db6794cd0d376e164a898f5206b493a5452ec8d63b2da968ca89b12",
+   "bytes": 5218,
    "modo": "tabla",
    "variables": 1,
-   "periodos": 178,
-   "observaciones": 178,
+   "periodos": 179,
+   "observaciones": 179,
    "desde": "2012-01",
-   "hasta": "2026-10",
-   "tomado": "2026-12-09"
+   "hasta": "2026-11",
+   "tomado": "2026-12-10"
   },
   "ivae": {
    "url": "https://estadisticas.bcr.gob.sv/serie/indice-de-volumen-de-la-actividad-economica-ivae-serie-original",

@@ -26,9 +26,9 @@ ivae_sectores,"Administración pública, enseñanza y salud",var_anual,actividad
 inflacion,IPC general,var_anual,precios,Inflación al consumidor,M,%,indice,lineas,ipc,7358,2010-12,2026-11,4.0332,IPC base diciembre 2009 = 100 e Índice Subyacente de Inflación (ISI).
 inflacion,IPC general,var_periodo,precios,Inflación al consumidor,M,%,indice,lineas,ipc,7358,2010-01,2026-11,0.2346,IPC base diciembre 2009 = 100 e Índice Subyacente de Inflación (ISI).
 inflacion,IPC general,nivel,precios,Inflación al consumidor,M,Índice,indice,lineas,ipc,7358,2009-12,2026-11,136.71,IPC base diciembre 2009 = 100 e Índice Subyacente de Inflación (ISI).
-inflacion,Subyacente (ISI),var_anual,precios,Inflación al consumidor,M,%,indice,lineas,isi,17698,2013-01,2026-10,1.6899,IPC base diciembre 2009 = 100 e Índice Subyacente de Inflación (ISI).
-inflacion,Subyacente (ISI),var_periodo,precios,Inflación al consumidor,M,%,indice,lineas,isi,17698,2012-02,2026-10,0.1325,IPC base diciembre 2009 = 100 e Índice Subyacente de Inflación (ISI).
-inflacion,Subyacente (ISI),nivel,precios,Inflación al consumidor,M,Índice,indice,lineas,isi,17698,2012-01,2026-10,120.95,IPC base diciembre 2009 = 100 e Índice Subyacente de Inflación (ISI).
+inflacion,Subyacente (ISI),var_anual,precios,Inflación al consumidor,M,%,indice,lineas,isi,17698,2013-01,2026-11,1.7224,IPC base diciembre 2009 = 100 e Índice Subyacente de Inflación (ISI).
+inflacion,Subyacente (ISI),var_periodo,precios,Inflación al consumidor,M,%,indice,lineas,isi,17698,2012-02,2026-11,0.0992,IPC base diciembre 2009 = 100 e Índice Subyacente de Inflación (ISI).
+inflacion,Subyacente (ISI),nivel,precios,Inflación al consumidor,M,Índice,indice,lineas,isi,17698,2012-01,2026-11,121.07,IPC base diciembre 2009 = 100 e Índice Subyacente de Inflación (ISI).
 ipc_divisiones,Alimentos y bebidas no alcohólicas,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7359,2010-12,2026-11,4.729,Variación anual del último mes publicado.
 ipc_divisiones,Bebidas alcohólicas y tabaco,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7360,2010-12,2026-11,2.8418,Variación anual del último mes publicado.
 ipc_divisiones,Prendas de vestir y calzado,var_anual,precios,Inflación por división del IPC,M,%,indice,ranking,ipc,7361,2010-12,2026-11,-0.7694,Variación anual del último mes publicado.
